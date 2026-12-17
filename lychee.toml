@@ -9,6 +9,7 @@ exclude = [
   "https://www.babcockinternational.com/*",
   "https://www.unf.edu/*",
   "https://www.iec.ch/*",
+  "https://www.lbl.gov/*",
 ]
 
 max_retries = 3
