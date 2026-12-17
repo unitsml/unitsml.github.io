@@ -60,7 +60,7 @@ The schema is designed to be used **in combination with other specific schemas**
 | UnitsML-Lite | Deprecated | Simplified subset |
 
 ::: info Generated from UnitsDB
-The enumerated lists in the UnitsML 1.0 XSD are **generated from UnitsDB** — the single source of truth for unit definitions. The root units of `EnumeratedRootUnit/@unit` (`meter`, `degree_Celsius`, `knot`, …) and the enumerated prefix symbols (`Y`–`y`, `Ki`–`Yi`) are built directly from UnitsDB's `units.yaml` and `prefixes.yaml` at schema build time. When UnitsDB is updated, the schema is regenerated from the database, so the XSD enumeration never drifts from the [UnitsDB unit entries](/unitsdb/units) it draws from.
+The enumerated lists in the UnitsML 1.0 XSD are **generated from UnitsDB** — the single source of truth for unit definitions. The root units of `EnumeratedRootUnit/@unit` (`meter`, `degree_Celsius`, `knot`, …) and the enumerated prefix symbols (`Y`–`y`, `Ki`–`Yi`) are built directly from UnitsDB's `units.yaml` and `prefixes.yaml` at schema build time. When UnitsDB is updated, the schema is regenerated from the database, so the XSD enumeration never drifts from the [UnitsDB unit entries](https://www.unitsdb.org/units) it draws from.
 :::
 
 ## UnitsDB YAML Schemas
@@ -70,7 +70,7 @@ The enumerated lists in the UnitsML 1.0 XSD are **generated from UnitsDB** — t
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
     <span>View schemas on GitHub</span>
   </a>
-  <a href="/unitsdb/" class="link-card teal">
+  <a href="https://www.unitsdb.org/" class="link-card teal">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
     <span>Browse UnitsDB data</span>
   </a>
@@ -99,7 +99,7 @@ Unit, Prefix, and Dimension schemas include **6-format symbol representations**:
 
 ## Related resources
 
-- [UnitsDB](/unitsdb/) — browse the complete database with 716 entities
+- [UnitsDB](https://www.unitsdb.org/) — browse the complete database with 964 entries
 - [How UnitsML Works](/learn/how-it-works) — technical architecture overview
 - [UnitsML Guide](/learn/guide) — usage guide with examples
 - [unitsml-ruby](/software/unitsml-ruby) — Ruby gem for programmatic access

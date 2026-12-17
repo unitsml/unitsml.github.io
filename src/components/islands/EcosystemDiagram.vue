@@ -14,7 +14,7 @@ interface DiagramNode {
 
 const nodes: DiagramNode[] = [
   { id: 'schema', label: 'UnitsML\nXML Schema', x: 300, y: 80, icon: 'schema', color: '#2d2c69', desc: 'Authoritative XML schemas for\nunits of measure', link: '/schemas' },
-  { id: 'unitsdb', label: 'UnitsDB', x: 300, y: 260, icon: 'db', color: '#14b8a6', desc: 'Extensive database of\nunits, quantities, dimensions', link: '/unitsdb/' },
+  { id: 'unitsdb', label: 'UnitsDB', x: 300, y: 260, icon: 'db', color: '#14b8a6', desc: 'Extensive database of\nunits, quantities, dimensions', link: 'https://www.unitsdb.org/' },
   { id: 'ruby', label: 'unitsml-ruby', x: 530, y: 260, icon: 'lib', color: '#57a0fe', desc: 'Ruby gem for\nprogrammatic access', link: '/software/unitsml-ruby' },
   { id: 'xml', label: 'XML\nDocuments', x: 80, y: 80, icon: 'doc', color: '#6b7280', desc: 'Scientific data\nwith units markup' },
   { id: 'otherml', label: 'Other Markup\nLanguages', x: 300, y: 440, icon: 'lang', color: '#6b7280', desc: 'MatML, CML, custom\nXML vocabularies' },

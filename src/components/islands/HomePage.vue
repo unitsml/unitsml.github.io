@@ -496,7 +496,7 @@ onUnmounted(() => {
         Learn about UnitsML
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
-      <a href="/unitsdb/" class="btn btn-teal">Explore UnitsDB</a>
+      <a href="https://www.unitsdb.org/" class="btn btn-teal">Explore UnitsDB</a>
     </div>
 
     <!-- Static unit pills -->
@@ -551,7 +551,7 @@ onUnmounted(() => {
           <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 3)" data-count="33">0</strong> Prefixes</span>
           <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 4)" data-count="7">0</strong> Systems</span>
         </div>
-        <a href="/unitsdb/" class="btn btn-teal" style="margin-top: 1.25rem;">
+        <a href="https://www.unitsdb.org/" class="btn btn-teal" style="margin-top: 1.25rem;">
           Open UnitsDB
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
