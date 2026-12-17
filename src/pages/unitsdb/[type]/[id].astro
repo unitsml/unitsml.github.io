@@ -1,5 +1,5 @@
 ---
-import ContentLayout from '@layouts/ContentLayout.astro';
+import Redirect from '@layouts/Redirect.astro';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
@@ -18,34 +18,13 @@ export async function getStaticPaths() {
     const data = JSON.parse(readFileSync(resolve(`src/data/unitsdb/${fileMap[type]}.json`), 'utf-8'));
     for (const item of data) {
       const id = item.unitsml_id?.replace(/[^a-zA-Z0-9._-]/g, '_') || item.id;
-      paths.push({
-        params: { type, id },
-        props: { item, type },
-      });
+      paths.push({ params: { type, id } });
     }
   }
   return paths;
 }
 
-const { item, type } = Astro.props;
-
-const sidebarItems = [
-  { text: 'UnitsDB', link: '/unitsdb' },
-  { text: 'Schemas', link: '/schemas' },
-];
+const { type, id } = Astro.params;
 ---
 
-<ContentLayout title={`${item.name} — ${type}`} sidebarTitle="UnitsDB" sidebarItems={sidebarItems}>
-  <div class="entity-detail">
-    <h1>{item.name}</h1>
-    <pre>{JSON.stringify(item, null, 2)}</pre>
-  </div>
-</ContentLayout>
-
-<style>
-  .entity-detail {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 2rem 1rem;
-  }
-</style>
+<Redirect to={`https://www.unitsdb.org/${type}/${id}/`} />

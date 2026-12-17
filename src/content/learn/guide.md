@@ -234,8 +234,8 @@ UnitsDB provides authoritative definitions for over 380 units and 180 quantities
 
 ### Accessing UnitsDB
 
-- **Interactive browser**: [UnitsDB](/unitsdb/) — search, browse, and download entities as JSON-LD
-- **JSON index**: [`/unitsdb/index.json`](/unitsdb/index.json) — machine-readable index of all 716 entities
+- **Interactive browser**: [UnitsDB](https://www.unitsdb.org/) — search, browse, and download entities as JSON-LD
+- **JSON index**: [`/unitsdb/index.json`](https://www.unitsdb.org/index.json) — machine-readable index of all 964 entries
 - **Programmatic**: [unitsml-ruby](/software/unitsml-ruby) — Ruby gem for querying UnitsDB
 - **Raw data**: [GitHub](https://github.com/unitsml/unitsdb) — YAML source files and schemas
 

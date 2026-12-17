@@ -48,4 +48,4 @@ Established in September 2022 as a standing committee, TC UNITS represents a sig
 
 - [CalConnect TC UNITS announcement](https://www.calconnect.org/news/2022-09-11-establishing-tc-units-adopting-unitsml/)
 - [What is UnitsML](/learn/what-is-unitsml) — learn about the UnitsML data model
-- [UnitsDB](/unitsdb/) — browse the authoritative database of scientific units
+- [UnitsDB](https://www.unitsdb.org/) — browse the authoritative database of scientific units

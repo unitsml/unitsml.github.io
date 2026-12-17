@@ -51,6 +51,6 @@ Following the SciDataCon 2022 presentation, the CalConnect TC UNITS committee co
 ## Learn more
 
 - [What is UnitsML](/learn/what-is-unitsml) — comprehensive introduction
-- [UnitsDB](/unitsdb/) — browse the interactive units database
+- [UnitsDB](https://www.unitsdb.org/) — browse the interactive units database
 - [Resources](/resources) — presentations, publications, and documentation
 - [About](/about) — history, governance, and people behind UnitsML

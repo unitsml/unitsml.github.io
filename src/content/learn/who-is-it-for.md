@@ -38,7 +38,7 @@ If you're building software that handles scientific measurements, UnitsML provid
 **Benefits:**
 - Precise unit definitions with symbols in 6 representations (ASCII, Unicode, HTML, LaTeX, MathML, id)
 - Built-in conversion algorithms via linear equation factors
-- Integration with [UnitsDB](/unitsdb/) for comprehensive unit data
+- Integration with [UnitsDB](https://www.unitsdb.org/) for comprehensive unit data
 - Programmatic access via the [unitsml-ruby](/software/unitsml-ruby) gem
 
 **Examples:** Scientific computing libraries, measurement instrument software, data validation tools, laboratory automation systems.
@@ -134,7 +134,7 @@ UnitsML underpins unit representation in ECLASS, which provides semantic identif
     <div class="entry-arrow">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </div>
-    <div class="entry-action">Browse units interactively at <a href="/unitsdb/">UnitsDB</a>; use software that supports UnitsML natively</div>
+    <div class="entry-action">Browse units interactively at <a href="https://www.unitsdb.org/">UnitsDB</a>; use software that supports UnitsML natively</div>
   </div>
 </div>
 
@@ -168,5 +168,5 @@ Many organizations adopt UnitsML incrementally:
 - [What is UnitsML?](/learn/what-is-unitsml) — understand the core concepts
 - [How UnitsML works](/learn/how-it-works) — see the technical architecture in detail
 - [Incorporating UnitsML](/learn/incorporating-unitsml) — four methods of integration
-- [UnitsDB](/unitsdb/) — browse the complete interactive database
+- [UnitsDB](https://www.unitsdb.org/) — browse the complete interactive database
 - [Get started](/get-started) — begin using UnitsML in your projects

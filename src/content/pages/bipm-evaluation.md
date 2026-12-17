@@ -235,7 +235,7 @@ strengths of the representation system.
 
 <div class="eval-cta">
   <a href="/learn/what-is-unitsml" class="btn btn-brand">Learn about UnitsML</a>
-  <a href="/unitsdb/" class="btn btn-outline">Explore UnitsDB</a>
+  <a href="https://www.unitsdb.org/" class="btn btn-outline">Explore UnitsDB</a>
 </div>
 
 <style scoped>

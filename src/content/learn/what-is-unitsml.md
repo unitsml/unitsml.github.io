@@ -177,7 +177,7 @@ UnitsDB is a comprehensive database of scientific units of measure, originally d
 - **Quantities** — over 180 quantities with unit associations
 - **Conversion factors** between units
 
-Browse the full interactive database at [unitsml.org/unitsdb](/unitsdb/). The [unitsml-ruby](/software/unitsml-ruby) gem provides programmatic access.
+Browse the full interactive database at [www.unitsdb.org](https://www.unitsdb.org/). The [unitsml-ruby](/software/unitsml-ruby) gem provides programmatic access.
 
 ## Relationship to the International System of Units (SI)
 
@@ -222,5 +222,5 @@ UnitsML was originally hosted at `unitsml.nist.gov`. An OASIS Technical Committe
 - [Who is UnitsML for?](/learn/who-is-it-for) — understand the target audiences and use cases
 - [How UnitsML works](/learn/how-it-works) — dive into the technical architecture
 - [Incorporating UnitsML](/learn/incorporating-unitsml) — learn how to add UnitsML to your XML formats
-- [UnitsDB](/unitsdb/) — browse the complete interactive database
+- [UnitsDB](https://www.unitsdb.org/) — browse the complete interactive database
 - [Get started](/get-started) — start using UnitsML in your projects

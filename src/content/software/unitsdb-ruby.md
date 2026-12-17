@@ -55,7 +55,7 @@ db.unit_systems.each { |sys| puts sys.name }
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
     </div>
     <h4>Full Database API</h4>
-    <p>Programmatic access to all 716 entities — units, quantities, dimensions, prefixes, scales, and unit systems.</p>
+    <p>Programmatic access to all 964 entries — units, quantities, dimensions, prefixes, scales, and unit systems.</p>
   </div>
   <div class="ruby-feature">
     <div class="ruby-icon">

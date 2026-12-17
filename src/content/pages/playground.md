@@ -48,7 +48,7 @@ Parse unit expressions and see them rendered in multiple formats — MathML, LaT
   </div>
 
   <div id="playground-fallback" class="playground-fallback" style="display: none;">
-    <p>The full parser requires the <code>@unitsml/unitsml</code> JavaScript package, which is currently being published. For now, use the <a href="/unitsdb/">UnitsDB browser</a> to explore units.</p>
+    <p>The full parser requires the <code>@unitsml/unitsml</code> JavaScript package, which is currently being published. For now, use the <a href="https://www.unitsdb.org/">UnitsDB browser</a> to explore units.</p>
   </div>
 </div>
 
