@@ -2,6 +2,10 @@
 title: About UnitsML
 ---
 
+import EcosystemDiagram from '../../components/islands/EcosystemDiagram.vue';
+import TimelineSection from '../../components/islands/TimelineSection.vue';
+import FAQAccordion from '../../components/islands/FAQAccordion.vue';
+
 # About UnitsML
 
 <div class="about-lead">
@@ -39,7 +43,7 @@ UnitsML is under active development and its documentation may change frequently.
 
 UnitsML consists of interconnected components that together form a complete system for encoding, storing, and accessing scientific units:
 
-<EcosystemDiagram />
+<EcosystemDiagram client:load />
 
 <div class="ecosystem-details">
   <div class="ecosystem-item">
@@ -100,7 +104,7 @@ UnitsML is developed through an open standards process:
 
 UnitsML since 2003 — 23 strong years and counting. A continuous journey of standards development from LBNL to NIST, OASIS, and now CalConnect. For the full interactive timeline, see the [History](/history) page.
 
-<TimelineSection />
+<TimelineSection client:load />
 
 ## People
 
@@ -193,4 +197,4 @@ UnitsML has been shaped by contributors across government, academia, and industr
 
 ## Frequently Asked Questions
 
-<FAQAccordion />
+<FAQAccordion client:load />
