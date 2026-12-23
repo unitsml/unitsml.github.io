@@ -35,6 +35,26 @@
         "symbol": "m"
       },
       {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
+      },
+      {
         "id": "NISTu122",
         "name": "micron",
         "symbol": "μ"
@@ -193,9 +213,64 @@
         "id": "NISTu84",
         "name": "yard",
         "symbol": "yd"
+      },
+      {
+        "id": "u:scandinavian_mile",
+        "name": "Scandinavian mile",
+        "symbol": "mil"
+      },
+      {
+        "id": "u:em",
+        "name": "em",
+        "symbol": "em"
+      },
+      {
+        "id": "u:jo",
+        "name": "jo",
+        "symbol": "丈"
+      },
+      {
+        "id": "u:ken",
+        "name": "ken",
+        "symbol": "間"
+      },
+      {
+        "id": "u:ri",
+        "name": "ri",
+        "symbol": "里"
+      },
+      {
+        "id": "u:rin",
+        "name": "rin",
+        "symbol": "厘"
+      },
+      {
+        "id": "u:shaku",
+        "name": "shaku",
+        "symbol": "尺"
+      },
+      {
+        "id": "u:sun",
+        "name": "sun",
+        "symbol": "寸"
+      },
+      {
+        "id": "u:shaku_cloth",
+        "name": "shaku (cloth)",
+        "symbol": "鯨尺"
+      },
+      {
+        "id": "u:earth_radius",
+        "name": "Earth radius",
+        "symbol": "R⊕"
+      },
+      {
+        "id": "u:solar_radius",
+        "name": "solar radius",
+        "symbol": "R☉"
       }
     ],
-    "unit_count": 33,
+    "unit_count": 48,
     "identifiers": [
       {
         "type": "nist",
@@ -408,9 +483,89 @@
         "id": "NISTu57",
         "name": "acre-foot (based on US survey foot)",
         "symbol": "ac·ft"
+      },
+      {
+        "id": "u:cup_jp",
+        "name": "Japanese cup",
+        "symbol": "カップ"
+      },
+      {
+        "id": "u:koku",
+        "name": "koku",
+        "symbol": "石"
+      },
+      {
+        "id": "u:kosaji",
+        "name": "kosaji",
+        "symbol": "小さじ"
+      },
+      {
+        "id": "u:osaji",
+        "name": "osaji",
+        "symbol": "大さじ"
+      },
+      {
+        "id": "u:sai",
+        "name": "sai",
+        "symbol": "才"
+      },
+      {
+        "id": "u:shaku_volume",
+        "name": "shaku",
+        "symbol": "勺"
+      },
+      {
+        "id": "u:to",
+        "name": "to",
+        "symbol": "斗"
+      },
+      {
+        "id": "u:imperial_cup",
+        "name": "imperial cup",
+        "symbol": "cup (UK)"
+      },
+      {
+        "id": "u:metric_cup",
+        "name": "metric cup",
+        "symbol": "cup (metric)"
+      },
+      {
+        "id": "u:metric_pint",
+        "name": "metric pint",
+        "symbol": "pt (metric)"
+      },
+      {
+        "id": "u:metric_fluid_ounce",
+        "name": "metric fluid ounce",
+        "symbol": "fl oz (metric)"
+      },
+      {
+        "id": "u:dessert_spoon",
+        "name": "dessert spoon",
+        "symbol": "dsp"
+      },
+      {
+        "id": "u:dessert_spoon_imperial",
+        "name": "imperial dessert spoon",
+        "symbol": "dsp (UK)"
+      },
+      {
+        "id": "u:drop",
+        "name": "drop",
+        "symbol": "drop"
+      },
+      {
+        "id": "u:jigger",
+        "name": "jigger",
+        "symbol": "jigger"
+      },
+      {
+        "id": "u:pinch",
+        "name": "pinch",
+        "symbol": "pinch"
       }
     ],
-    "unit_count": 32,
+    "unit_count": 48,
     "identifiers": [
       {
         "type": "nist",
@@ -464,9 +619,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -515,9 +690,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -560,9 +755,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -611,9 +826,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -662,9 +897,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -713,9 +968,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -929,10 +1204,20 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "″"
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1960",
+        "name": "second (1960)",
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1967",
+        "name": "second (1967)",
+        "symbol": "s"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -1040,10 +1325,20 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "″"
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1960",
+        "name": "second (1960)",
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1967",
+        "name": "second (1967)",
+        "symbol": "s"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -1232,9 +1527,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -1466,6 +1781,76 @@
     "references": []
   },
   {
+    "id": "q:loudness_level",
+    "unitsml_id": "q:loudness_level",
+    "name": "loudness level",
+    "names": [
+      {
+        "value": "loudness level",
+        "lang": "en"
+      }
+    ],
+    "short": "loudness_level",
+    "type": "derived",
+    "dimension": {
+      "id": "NISTd83",
+      "name": "level of field quantity",
+      "expression": "1",
+      "components": [],
+      "dimensionless": true
+    },
+    "units": [
+      {
+        "id": "u:phon",
+        "name": "phon",
+        "symbol": "phon"
+      }
+    ],
+    "unit_count": 1,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:loudness_level"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:loudness",
+    "unitsml_id": "q:loudness",
+    "name": "loudness",
+    "names": [
+      {
+        "value": "loudness",
+        "lang": "en"
+      }
+    ],
+    "short": "loudness",
+    "type": "derived",
+    "dimension": {
+      "id": "NISTd80",
+      "name": "ratio quantity",
+      "expression": "1",
+      "components": [],
+      "dimensionless": true
+    },
+    "units": [
+      {
+        "id": "u:sone",
+        "name": "sone",
+        "symbol": "sone"
+      }
+    ],
+    "unit_count": 1,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:loudness"
+      }
+    ],
+    "references": []
+  },
+  {
     "id": "NISTq119",
     "unitsml_id": "q:level_of_a_power_quantity",
     "name": "level of a power quantity",
@@ -1571,7 +1956,7 @@
       {
         "id": "NISTu110",
         "name": "mile per hour",
-        "symbol": "mi·h⁻¹"
+        "symbol": "mph"
       },
       {
         "id": "NISTu111",
@@ -1602,9 +1987,14 @@
         "id": "NISTu294",
         "name": "atomic unit of velocity",
         "symbol": "𝑎₀𝐸ₕ/ℏ"
+      },
+      {
+        "id": "u:speed_of_light",
+        "name": "speed of light",
+        "symbol": "c"
       }
     ],
-    "unit_count": 11,
+    "unit_count": 12,
     "identifiers": [
       {
         "type": "nist",
@@ -3341,14 +3731,14 @@
     },
     "units": [
       {
+        "id": "NISTu168",
+        "name": "cubic inch",
+        "symbol": "in³"
+      },
+      {
         "id": "NISTu1e3/1",
         "name": "cubic meter",
         "symbol": "m³"
-      },
-      {
-        "id": "NISTu209",
-        "name": "inch cubed",
-        "symbol": "in³"
       }
     ],
     "unit_count": 2,
@@ -5136,6 +5526,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -5146,7 +5541,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 18,
+    "unit_count": 19,
     "identifiers": [
       {
         "type": "nist",
@@ -5755,6 +6150,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -5765,7 +6165,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 13,
+    "unit_count": 14,
     "identifiers": [
       {
         "type": "nist",
@@ -5993,6 +6393,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -6003,7 +6408,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 12,
+    "unit_count": 13,
     "identifiers": [
       {
         "type": "nist",
@@ -6109,6 +6514,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -6119,7 +6529,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 12,
+    "unit_count": 13,
     "identifiers": [
       {
         "type": "nist",
@@ -6308,9 +6718,34 @@
         "id": "NISTu400",
         "name": "parts per million",
         "symbol": "ppm"
+      },
+      {
+        "id": "u:percent",
+        "name": "percent",
+        "symbol": "%"
+      },
+      {
+        "id": "u:permille",
+        "name": "permille",
+        "symbol": "‰"
+      },
+      {
+        "id": "u:permyriad",
+        "name": "permyriad",
+        "symbol": "‱"
+      },
+      {
+        "id": "u:parts_per_billion",
+        "name": "parts per billion",
+        "symbol": "ppb"
+      },
+      {
+        "id": "u:karat",
+        "name": "karat",
+        "symbol": "kt"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 6,
     "identifiers": [
       {
         "type": "nist",
@@ -6600,6 +7035,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -6610,7 +7050,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 17,
+    "unit_count": 18,
     "identifiers": [
       {
         "type": "nist",
@@ -6843,9 +7283,14 @@
         "id": "NISTu5",
         "name": "kelvin",
         "symbol": "°K"
+      },
+      {
+        "id": "u:kelvin_1967",
+        "name": "kelvin (1967)",
+        "symbol": "°K"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -7018,9 +7463,14 @@
         "id": "NISTu5",
         "name": "kelvin",
         "symbol": "°K"
+      },
+      {
+        "id": "u:kelvin_1967",
+        "name": "kelvin (1967)",
+        "symbol": "°K"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -7249,6 +7699,11 @@
         "symbol": "kg"
       },
       {
+        "id": "u:kilogram_1901",
+        "name": "kilogram (1901)",
+        "symbol": "kg"
+      },
+      {
         "id": "NISTu201",
         "name": "pound (avoirdupois)",
         "symbol": "lb"
@@ -7362,9 +7817,29 @@
         "id": "NISTu88",
         "name": "tonne",
         "symbol": "t"
+      },
+      {
+        "id": "u:stone",
+        "name": "stone",
+        "symbol": "st"
+      },
+      {
+        "id": "u:fun",
+        "name": "fun",
+        "symbol": "分"
+      },
+      {
+        "id": "u:earth_mass",
+        "name": "Earth mass",
+        "symbol": "M⊕"
+      },
+      {
+        "id": "u:solar_mass",
+        "name": "solar mass",
+        "symbol": "M☉"
       }
     ],
-    "unit_count": 25,
+    "unit_count": 30,
     "identifiers": [
       {
         "type": "nist",
@@ -7502,9 +7977,14 @@
         "id": "NISTu89",
         "name": "erg per second",
         "symbol": "erg·s⁻¹"
+      },
+      {
+        "id": "u:solar_luminosity",
+        "name": "solar luminosity",
+        "symbol": "L☉"
       }
     ],
-    "unit_count": 15,
+    "unit_count": 16,
     "identifiers": [
       {
         "type": "nist",
@@ -8470,7 +8950,7 @@
       {
         "id": "NISTu106",
         "name": "year (365 days)",
-        "symbol": "a"
+        "symbol": "a₃₆₅"
       },
       {
         "id": "NISTu245",
@@ -8485,17 +8965,27 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "″"
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1960",
+        "name": "second (1960)",
+        "symbol": "s"
+      },
+      {
+        "id": "u:second_1967",
+        "name": "second (1967)",
+        "symbol": "s"
       },
       {
         "id": "NISTu338",
         "name": "year, tropical",
-        "symbol": "a"
+        "symbol": "aₜ"
       },
       {
         "id": "NISTu339",
         "name": "year, sidereal",
-        "symbol": "a"
+        "symbol": "a{sidereal}"
       },
       {
         "id": "NISTu340",
@@ -8525,7 +9015,7 @@
       {
         "id": "NISTu36",
         "name": "minute",
-        "symbol": "′"
+        "symbol": "min"
       },
       {
         "id": "NISTu37",
@@ -8536,9 +9026,29 @@
         "id": "NISTu38",
         "name": "day",
         "symbol": "d"
+      },
+      {
+        "id": "u:week",
+        "name": "week",
+        "symbol": "wk"
+      },
+      {
+        "id": "u:fortnight",
+        "name": "fortnight",
+        "symbol": "fn"
+      },
+      {
+        "id": "u:century",
+        "name": "century",
+        "symbol": "c."
+      },
+      {
+        "id": "u:julian_year",
+        "name": "Julian year",
+        "symbol": "a"
       }
     ],
-    "unit_count": 14,
+    "unit_count": 20,
     "identifiers": [
       {
         "type": "nist",
@@ -9288,6 +9798,11 @@
         "symbol": "A"
       },
       {
+        "id": "u:ampere_1948",
+        "name": "ampere (1948)",
+        "symbol": "A"
+      },
+      {
         "id": "NISTu47",
         "name": "abampere",
         "symbol": "abA"
@@ -9298,7 +9813,7 @@
         "symbol": "Bi"
       }
     ],
-    "unit_count": 4,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -9790,6 +10305,26 @@
         "symbol": "m"
       },
       {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
+      },
+      {
         "id": "NISTu122",
         "name": "micron",
         "symbol": "μ"
@@ -9845,7 +10380,7 @@
         "symbol": "yd"
       }
     ],
-    "unit_count": 12,
+    "unit_count": 16,
     "identifiers": [
       {
         "type": "nist",
@@ -9913,9 +10448,19 @@
         "id": "NISTu167",
         "name": "foot per second squared",
         "symbol": "ft/s²"
+      },
+      {
+        "id": "u:standard_gravity",
+        "name": "standard gravity",
+        "symbol": "g₀"
+      },
+      {
+        "id": "u:g_force",
+        "name": "g-force",
+        "symbol": "g"
       }
     ],
-    "unit_count": 3,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -9978,9 +10523,14 @@
         "id": "NISTu5",
         "name": "kelvin",
         "symbol": "°K"
+      },
+      {
+        "id": "u:kelvin_1967",
+        "name": "kelvin (1967)",
+        "symbol": "°K"
       }
     ],
-    "unit_count": 2,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -10754,9 +11304,14 @@
         "id": "NISTu6",
         "name": "mole",
         "symbol": "mol"
+      },
+      {
+        "id": "u:mole_1971",
+        "name": "mole (1971)",
+        "symbol": "mol"
       }
     ],
-    "unit_count": 2,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -11534,9 +12089,24 @@
         "id": "NISTu7",
         "name": "candela",
         "symbol": "cd"
+      },
+      {
+        "id": "u:candela_1948",
+        "name": "candela (1948)",
+        "symbol": "cd"
+      },
+      {
+        "id": "u:candela_1967",
+        "name": "candela (1967)",
+        "symbol": "cd"
+      },
+      {
+        "id": "u:candela_1979",
+        "name": "candela (1979)",
+        "symbol": "cd"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 4,
     "identifiers": [
       {
         "type": "nist",
@@ -12157,6 +12727,11 @@
         "symbol": "kcal_th"
       },
       {
+        "id": "u:mean_kg_calorie",
+        "name": "kilocalorie (mean)",
+        "symbol": "kcal"
+      },
+      {
         "id": "NISTu65",
         "name": "kilowatt hour",
         "symbol": "kW·h"
@@ -12167,7 +12742,7 @@
         "symbol": "W·h"
       }
     ],
-    "unit_count": 12,
+    "unit_count": 13,
     "identifiers": [
       {
         "type": "nist",
@@ -12387,9 +12962,34 @@
         "id": "NISTu46",
         "name": "square inch",
         "symbol": "in²"
+      },
+      {
+        "id": "u:dunam",
+        "name": "dunam",
+        "symbol": "dunam"
+      },
+      {
+        "id": "u:bu",
+        "name": "bu",
+        "symbol": "歩"
+      },
+      {
+        "id": "u:cho",
+        "name": "cho",
+        "symbol": "町"
+      },
+      {
+        "id": "u:se",
+        "name": "se",
+        "symbol": "畝"
+      },
+      {
+        "id": "u:acre",
+        "name": "acre",
+        "symbol": "ac"
       }
     ],
-    "unit_count": 10,
+    "unit_count": 15,
     "identifiers": [
       {
         "type": "nist",
@@ -13080,9 +13680,14 @@
         "id": "NISTu9",
         "name": "radian",
         "symbol": "rad"
+      },
+      {
+        "id": "u:revolution",
+        "name": "revolution",
+        "symbol": "rev"
       }
     ],
-    "unit_count": 6,
+    "unit_count": 7,
     "identifiers": [
       {
         "type": "nist",
@@ -13409,9 +14014,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -13460,9 +14085,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -13511,9 +14156,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -13562,9 +14227,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -13613,9 +14298,29 @@
         "id": "NISTu1",
         "name": "metre",
         "symbol": "m"
+      },
+      {
+        "id": "u:meter_1889",
+        "name": "metre (1889)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1927",
+        "name": "metre (1927)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1960",
+        "name": "metre (1960)",
+        "symbol": "m"
+      },
+      {
+        "id": "u:meter_1983",
+        "name": "metre (1983)",
+        "symbol": "m"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -13633,5 +14338,34 @@
         "uri": "http://qudt.org/vocab/quantitykind/RadialDistance"
       }
     ]
+  },
+  {
+    "id": "q:monetary_value",
+    "unitsml_id": "q:monetary_value",
+    "name": "monetary value",
+    "names": [
+      {
+        "value": "monetary value",
+        "lang": "en"
+      }
+    ],
+    "short": "monetary_value",
+    "type": "base",
+    "dimension": {
+      "id": "d:currency",
+      "name": "currency",
+      "expression": "—",
+      "components": [],
+      "dimensionless": false
+    },
+    "units": [],
+    "unit_count": 0,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:monetary_value"
+      }
+    ],
+    "references": []
   }
 ]

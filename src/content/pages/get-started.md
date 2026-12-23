@@ -29,7 +29,7 @@ Everything you need to start using UnitsML in your projects — whether you're e
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
     </div>
     <h3>Programmatic Access</h3>
-    <p>Use the unitsml-ruby gem to query UnitsDB from your applications.</p>
+    <p>Use the unitsml and unitsdb Ruby gems from your applications.</p>
   </a>
 </div>
 
@@ -89,26 +89,28 @@ The interactive schema browser provides documentation for all UnitsML schema com
 
 ## Programmatic Access {#programmatic-access}
 
-Use the **unitsml-ruby** gem to query UnitsDB from Ruby applications:
+Use the **unitsml** gem to parse and render UnitsML expressions, and the **unitsdb** gem to query UnitsDB data, from Ruby applications:
 
 ### Install
 
 ```bash
-gem install unitsml-ruby
+gem install unitsml   # UnitsML expressions (MathML, LaTeX, XML)
+gem install unitsdb   # UnitsDB data (units, quantities, dimensions, …)
 ```
 
-### Query units
+### Parse a unit expression
 
 ```ruby
 require 'unitsml'
 
-# Find a specific unit
-unit = Unitsml::Units.find("m")
-puts unit.name    # => "metre"
-puts unit.symbol  # => "m"
+# Parse a UnitsML expression into a Formula
+formula = Unitsml.parse("unitsml(m/s^2)")
+
+puts formula.to_mathml
+puts formula.to_latex
 ```
 
-See the [unitsml-ruby page](/software/unitsml-ruby) for full API documentation.
+See the [unitsml-ruby page](/software/unitsml-ruby) and the [unitsdb-ruby page](/software/unitsdb-ruby) for the full APIs.
 
 ## Next steps
 

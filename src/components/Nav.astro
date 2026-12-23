@@ -36,12 +36,22 @@ const navItems = [
       <img src="/symbol.svg" alt="UnitsML" width="28" height="32" />
       <span>UnitsML</span>
     </a>
-    <nav class="nav-menu">
-      {navItems.map(item => (
+    <nav class="nav-menu" aria-label="Main navigation">
+      {navItems.map((item, i) => (
         item.items ? (
-          <div class="nav-dropdown">
-            <button class="nav-link">{item.text}</button>
-            <div class="nav-dropdown-menu">
+          <div class="nav-dropdown" data-nav-dropdown>
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls={`nav-dropdown-${i}`}
+              data-nav-dropdown-toggle
+            >
+              {item.text}
+              <svg class="nav-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-dropdown-menu" id={`nav-dropdown-${i}`}>
               {item.items.map(sub => (
                 <a href={sub.link} class="nav-dropdown-link">{sub.text}</a>
               ))}
@@ -82,8 +92,40 @@ const navItems = [
           <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" fill="currentColor" />
         </svg>
       </a>
+      <button
+        type="button"
+        class="nav-burger"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-mobile"
+        data-nav-burger
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
     </div>
   </div>
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile navigation" hidden>
+    <div class="nav-mobile-inner">
+      {navItems.map(item => (
+        item.items ? (
+          <details class="nav-mobile-group">
+            <summary class="nav-mobile-link">{item.text}</summary>
+            <div class="nav-mobile-sub">
+              {item.items.map(sub => (
+                <a href={sub.link} class="nav-mobile-link">{sub.text}</a>
+              ))}
+            </div>
+          </details>
+        ) : (
+          <a href={item.link} class="nav-mobile-link">{item.text}</a>
+        )
+      ))}
+    </div>
+  </nav>
 </header>
 
 <style>
@@ -117,6 +159,9 @@ const navItems = [
     align-items: center;
   }
   .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
     text-decoration: none;
     color: var(--vp-c-text-2);
     font-size: 0.875rem;
@@ -130,6 +175,10 @@ const navItems = [
   .nav-link:hover {
     color: var(--vp-c-brand-1);
     background: var(--vp-c-bg-soft);
+  }
+  .nav-caret {
+    display: block;
+    transition: transform 0.2s ease;
   }
   .nav-dropdown {
     position: relative;
@@ -146,8 +195,12 @@ const navItems = [
     min-width: 200px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.1);
   }
-  .nav-dropdown:hover .nav-dropdown-menu {
+  .nav-dropdown:hover .nav-dropdown-menu,
+  .nav-dropdown.is-open .nav-dropdown-menu {
     display: block;
+  }
+  .nav-dropdown.is-open .nav-caret {
+    transform: rotate(180deg);
   }
   .nav-dropdown-link {
     display: block;
@@ -240,8 +293,92 @@ const navItems = [
     transform: translateY(0) rotate(0deg);
     opacity: 1;
   }
+
+  /* ── Mobile menu ── */
+  .nav-burger {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    color: var(--vp-c-text-2);
+    background: var(--vp-c-bg-soft);
+    border: 1px solid var(--vp-c-divider);
+    cursor: pointer;
+  }
+  .nav-burger:hover {
+    color: var(--vp-c-brand-1);
+    border-color: var(--vp-c-brand-1);
+  }
+  .nav-mobile {
+    border-top: 1px solid var(--vp-c-divider);
+    background: var(--vp-c-bg);
+  }
+  .nav-mobile[hidden] {
+    display: none;
+  }
+  .nav-mobile-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+  .nav-mobile-link {
+    display: block;
+    width: 100%;
+    padding: 0.625rem 0.5rem;
+    border-radius: 6px;
+    color: var(--vp-c-text-2);
+    font-size: 0.9375rem;
+    font-family: inherit;
+    text-align: left;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .nav-mobile-link:hover {
+    color: var(--vp-c-brand-1);
+    background: var(--vp-c-bg-soft);
+  }
+  .nav-mobile-group summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-mobile-group summary::-webkit-details-marker {
+    display: none;
+  }
+  .nav-mobile-group summary::after {
+    content: '▾';
+    font-size: 0.75rem;
+    transition: transform 0.2s ease;
+  }
+  .nav-mobile-group[open] summary::after {
+    transform: rotate(180deg);
+  }
+  .nav-mobile-sub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    padding-left: 1rem;
+  }
   @media (max-width: 768px) {
     .nav-menu {
+      display: none;
+    }
+    .nav-burger {
+      display: inline-flex;
+    }
+  }
+  @media (min-width: 769px) {
+    .nav-mobile {
       display: none;
     }
   }
@@ -249,6 +386,7 @@ const navItems = [
 
 <script is:inline>
   (function () {
+    // ── Theme toggle ──
     document.addEventListener('click', function (e) {
       var btn = e.target instanceof Element ? e.target.closest('[data-theme-toggle]') : null;
       if (!btn) return;
@@ -260,6 +398,93 @@ const navItems = [
       // Update the meta theme-color to match
       var meta = document.querySelector('meta[name="theme-color"]');
       if (meta) meta.setAttribute('content', isDark ? '#0f1020' : '#2d2c69');
+    });
+
+    // ── Mobile menu + accessible dropdowns ──
+    function closeDropdown(dd) {
+      if (!dd) return;
+      dd.classList.remove('is-open');
+      var btn = dd.querySelector('[data-nav-dropdown-toggle]');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+    function closeDropdowns(except) {
+      document.querySelectorAll('[data-nav-dropdown].is-open').forEach(function (dd) {
+        if (dd !== except) closeDropdown(dd);
+      });
+    }
+    function getMobileMenu() {
+      return document.getElementById('nav-mobile');
+    }
+    function getBurger() {
+      return document.querySelector('[data-nav-burger]');
+    }
+    function setMobileOpen(open) {
+      var menu = getMobileMenu();
+      var burger = getBurger();
+      if (!menu || !burger) return;
+      if (open) {
+        menu.removeAttribute('hidden');
+      } else {
+        menu.setAttribute('hidden', '');
+      }
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    }
+
+    document.addEventListener('click', function (e) {
+      var t = e.target instanceof Element ? e.target : null;
+      if (!t) return;
+
+      var toggle = t.closest('[data-nav-dropdown-toggle]');
+      if (toggle) {
+        var dd = toggle.closest('[data-nav-dropdown]');
+        if (!dd) return;
+        var willOpen = !dd.classList.contains('is-open');
+        closeDropdowns(dd);
+        if (willOpen) {
+          dd.classList.add('is-open');
+          toggle.setAttribute('aria-expanded', 'true');
+        } else {
+          closeDropdown(dd);
+        }
+        return;
+      }
+
+      if (t.closest('[data-nav-burger]')) {
+        var menu = getMobileMenu();
+        if (!menu) return;
+        var opening = menu.hasAttribute('hidden');
+        setMobileOpen(opening);
+        if (!opening) closeDropdowns(null);
+        return;
+      }
+
+      if (!t.closest('[data-nav-dropdown]')) closeDropdowns(null);
+      if (t.closest('#nav-mobile a')) setMobileOpen(false);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var openDd = document.querySelector('[data-nav-dropdown].is-open');
+      if (openDd) {
+        var toggle = openDd.querySelector('[data-nav-dropdown-toggle]');
+        closeDropdowns(null);
+        if (toggle && toggle instanceof HTMLElement) toggle.focus();
+        return;
+      }
+      var menu = getMobileMenu();
+      if (menu && !menu.hasAttribute('hidden')) {
+        var burger = getBurger();
+        setMobileOpen(false);
+        if (burger && burger instanceof HTMLElement) burger.focus();
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 768) {
+        setMobileOpen(false);
+        closeDropdowns(null);
+      }
     });
   })();
 </script>

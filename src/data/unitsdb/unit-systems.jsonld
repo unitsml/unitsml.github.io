@@ -133,6 +133,20 @@
         }
       ],
       "short": "nonsi-unacceptable"
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit-system/us:iso-4217",
+      "@type": "UnitSystem",
+      "name": "ISO 4217 currency codes",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "us:iso-4217"
+        }
+      ],
+      "short": "iso-4217"
     }
   ]
 }

@@ -4,6 +4,12 @@ import WappiMascot from './WappiMascot.vue'
 import LiquidLogo from './LiquidLogo.vue'
 import Logo3DWireframe from './Logo3DWireframe.vue'
 import EcosystemDiagram from './EcosystemDiagram.vue'
+import unitsdbStats from '../../data/unitsdb/stats.json'
+
+// UnitsDB entity counts are generated from the pinned unitsdb release
+// (scripts/generate-unitsdb.ts → src/data/unitsdb/stats.json), never hardcoded.
+const stats = unitsdbStats.stats
+
 // ── Steps ──
 const steps = [
   {
@@ -492,7 +498,7 @@ onUnmounted(() => {
       improving interoperability across information systems and scientific disciplines.
     </p>
     <div class="home-hero-actions">
-      <a href="/learn/what-is-unitsml.html" class="btn btn-brand">
+      <a href="/learn/what-is-unitsml" class="btn btn-brand">
         Learn about UnitsML
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
@@ -533,7 +539,7 @@ onUnmounted(() => {
         </div>
       </a>
     </div>
-    <a href="/who-uses-unitsml.html" class="adopters-cta">See all adopters &rarr;</a>
+    <a href="/who-uses-unitsml" class="adopters-cta">See all adopters &rarr;</a>
   </div>
 
   <!-- ═══════════════════════════════════════════════════════
@@ -543,13 +549,14 @@ onUnmounted(() => {
     <div class="unitsdb-cta-card">
       <div class="cta-text">
         <h2>Browse UnitsDB</h2>
-        <p>Explore the complete database of <strong>380+ units</strong>, 199 quantities, 92 dimensions, and more — all with interactive search, cross-linking, and JSON-LD downloads.</p>
+        <p>Explore the complete database of <strong>{{ stats.units }} units</strong>, {{ stats.quantities }} quantities, {{ stats.dimensions }} dimensions, and more — all with interactive search, cross-linking, and JSON-LD downloads.</p>
         <div class="cta-types">
-          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 0)" data-count="380">0</strong> Units</span>
-          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 1)" data-count="199">0</strong> Quantities</span>
-          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 2)" data-count="92">0</strong> Dimensions</span>
-          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 3)" data-count="33">0</strong> Prefixes</span>
-          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 4)" data-count="7">0</strong> Systems</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 0)" :data-count="stats.units">0</strong> Units</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 1)" :data-count="stats.quantities">0</strong> Quantities</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 2)" :data-count="stats.dimensions">0</strong> Dimensions</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 3)" :data-count="stats.prefixes">0</strong> Prefixes</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 4)" :data-count="stats.scales">0</strong> Scales</span>
+          <span class="cta-type-chip"><strong :ref="(el) => setStatRef(el, 5)" :data-count="stats.unit_systems">0</strong> Systems</span>
         </div>
         <a href="https://www.unitsdb.org/" class="btn btn-teal" style="margin-top: 1.25rem;">
           Open UnitsDB
@@ -650,10 +657,10 @@ onUnmounted(() => {
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
         </div>
         <h4>Software</h4>
-        <p>Ruby gems and libraries for programmatic access to UnitsDB and UnitsML data.</p>
+        <p>Libraries for Ruby, TypeScript/JavaScript, and Python — UnitsDB data access and UnitsML expression parsing.</p>
         <span class="cta-strip-link">View software →</span>
       </a>
-      <a href="/learn/what-is-unitsml.html" class="cta-strip-card">
+      <a href="/learn/what-is-unitsml" class="cta-strip-card">
         <div class="cta-strip-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
         </div>

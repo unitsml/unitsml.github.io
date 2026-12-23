@@ -21,7 +21,10 @@ const sidebarItems = [
         <a href={`/blog/${post.id}/`} class="blog-post-card">
           <h3>{post.data.title}</h3>
           {post.data.description && <p>{post.data.description}</p>}
-          {post.data.date && <time>{post.data.date.toISOString().split('T')[0]}</time>}
+          <div class="blog-post-meta">
+            {post.data.authors?.length && <span>By {post.data.authors.join(', ')}</span>}
+            {post.data.date && <time>{post.data.date.toISOString().split('T')[0]}</time>}
+          </div>
         </a>
       ))}
     </div>
@@ -67,6 +70,14 @@ const sidebarItems = [
     font-size: 0.875rem;
   }
   .blog-post-card time {
+    font-size: 0.75rem;
+    color: var(--vp-c-text-3);
+  }
+  .blog-post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: baseline;
     font-size: 0.75rem;
     color: var(--vp-c-text-3);
   }

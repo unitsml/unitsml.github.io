@@ -1,22 +1,24 @@
 {
   "meta": {
     "source": "https://github.com/unitsml/unitsdb",
-    "version": "2.0.0",
+    "ref": "v2.2.7",
+    "version": "2.2.7",
+    "schema_version": "2.2.0",
     "schema_site": "https://schema.unitsml.org",
-    "generated": "2026-07-19"
+    "generated": "2026-12-21"
   },
   "stats": {
-    "units": 380,
-    "quantities": 199,
-    "dimensions": 92,
+    "units": 445,
+    "quantities": 202,
+    "dimensions": 93,
     "prefixes": 33,
     "scales": 5,
-    "unit_systems": 7,
-    "total": 716,
-    "units_root": 255,
-    "units_composite": 146,
-    "quantities_base": 8,
-    "quantities_derived": 191,
+    "unit_systems": 8,
+    "total": 786,
+    "units_root": 320,
+    "units_composite": 145,
+    "quantities_base": 9,
+    "quantities_derived": 193,
     "prefixes_decimal": 25,
     "prefixes_binary": 8
   },
@@ -72,9 +74,570 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/M"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/metre2018"
         }
       ],
       "short": "meter",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        },
+        {
+          "id": "NISTq100",
+          "name": "diameter",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq101",
+          "name": "length of path",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq102",
+          "name": "cartesian coordinates",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq103",
+          "name": "position vector",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq104",
+          "name": "displacement",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq105",
+          "name": "radius of curvature",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq114",
+          "name": "wavelength",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq48",
+          "name": "distance",
+          "type": "base"
+        },
+        {
+          "id": "NISTq95",
+          "name": "breadth",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq96",
+          "name": "height",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq97",
+          "name": "thickness",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq98",
+          "name": "radius",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq99",
+          "name": "radial distance",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:meter_1889",
+      "unitsml_id": "u:meter_1889",
+      "name": "metre (1889)",
+      "names": [
+        {
+          "value": "metre (1889)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "m",
+        "ascii": "m",
+        "html": "m",
+        "latex": "\\ensuremath{\\mathrm{m}}",
+        "id": "m",
+        "mathml": "<mi mathvariant='normal'>m</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:meter_1889"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/metre1889"
+        }
+      ],
+      "short": "meter_1889",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        },
+        {
+          "id": "NISTq100",
+          "name": "diameter",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq101",
+          "name": "length of path",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq102",
+          "name": "cartesian coordinates",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq103",
+          "name": "position vector",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq104",
+          "name": "displacement",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq105",
+          "name": "radius of curvature",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq114",
+          "name": "wavelength",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq48",
+          "name": "distance",
+          "type": "base"
+        },
+        {
+          "id": "NISTq95",
+          "name": "breadth",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq96",
+          "name": "height",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq97",
+          "name": "thickness",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq98",
+          "name": "radius",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq99",
+          "name": "radial distance",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:meter_1927",
+      "unitsml_id": "u:meter_1927",
+      "name": "metre (1927)",
+      "names": [
+        {
+          "value": "metre (1927)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "m",
+        "ascii": "m",
+        "html": "m",
+        "latex": "\\ensuremath{\\mathrm{m}}",
+        "id": "m",
+        "mathml": "<mi mathvariant='normal'>m</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:meter_1927"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/metre1927"
+        }
+      ],
+      "short": "meter_1927",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        },
+        {
+          "id": "NISTq100",
+          "name": "diameter",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq101",
+          "name": "length of path",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq102",
+          "name": "cartesian coordinates",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq103",
+          "name": "position vector",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq104",
+          "name": "displacement",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq105",
+          "name": "radius of curvature",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq114",
+          "name": "wavelength",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq48",
+          "name": "distance",
+          "type": "base"
+        },
+        {
+          "id": "NISTq95",
+          "name": "breadth",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq96",
+          "name": "height",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq97",
+          "name": "thickness",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq98",
+          "name": "radius",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq99",
+          "name": "radial distance",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:meter_1960",
+      "unitsml_id": "u:meter_1960",
+      "name": "metre (1960)",
+      "names": [
+        {
+          "value": "metre (1960)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "m",
+        "ascii": "m",
+        "html": "m",
+        "latex": "\\ensuremath{\\mathrm{m}}",
+        "id": "m",
+        "mathml": "<mi mathvariant='normal'>m</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:meter_1960"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/metre1960"
+        }
+      ],
+      "short": "meter_1960",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        },
+        {
+          "id": "NISTq100",
+          "name": "diameter",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq101",
+          "name": "length of path",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq102",
+          "name": "cartesian coordinates",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq103",
+          "name": "position vector",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq104",
+          "name": "displacement",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq105",
+          "name": "radius of curvature",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq114",
+          "name": "wavelength",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq48",
+          "name": "distance",
+          "type": "base"
+        },
+        {
+          "id": "NISTq95",
+          "name": "breadth",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq96",
+          "name": "height",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq97",
+          "name": "thickness",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq98",
+          "name": "radius",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq99",
+          "name": "radial distance",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:meter_1983",
+      "unitsml_id": "u:meter_1983",
+      "name": "metre (1983)",
+      "names": [
+        {
+          "value": "metre (1983)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "m",
+        "ascii": "m",
+        "html": "m",
+        "latex": "\\ensuremath{\\mathrm{m}}",
+        "id": "m",
+        "mathml": "<mi mathvariant='normal'>m</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:meter_1983"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/metre1983"
+        }
+      ],
+      "short": "meter_1983",
       "root": true,
       "composite": false,
       "quantities": [
@@ -278,7 +841,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -388,7 +951,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -603,12 +1166,12 @@
         }
       ],
       "symbols": {
-        "unicode": "a",
-        "ascii": "a",
-        "html": "a",
-        "latex": "\\ensuremath{\\mathrm{a}}",
+        "unicode": "a₃₆₅",
+        "ascii": "a_365",
+        "html": "a<sub>365</sub>",
+        "latex": "\\ensuremath{\\mathrm{a_{365}}}",
         "id": "a_year",
-        "mathml": "<mi mathvariant='normal'>a</mi>"
+        "mathml": "<msub><mi mathvariant='normal'>a</mi><mn>365</mn></msub>"
       },
       "identifiers": [
         {
@@ -759,7 +1322,7 @@
           "unit": {
             "id": "NISTu36",
             "name": "minute",
-            "symbol": "′"
+            "symbol": "min"
           },
           "prefix": null
         }
@@ -855,7 +1418,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -951,7 +1514,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -1085,7 +1648,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -1318,7 +1881,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -1647,7 +2210,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -1664,12 +2227,12 @@
         }
       ],
       "symbols": {
-        "unicode": "mi·h⁻¹",
-        "ascii": "mi*h^-1",
-        "html": "mi/h",
-        "latex": "\\ensuremath{\\mathrm{mi/h}}",
-        "id": "mi*h^-1",
-        "mathml": "<mrow><mi mathvariant='normal'>mi</mi></mrow><mo>/</mo><mrow><mi mathvariant='normal'>h</mi></mrow>"
+        "unicode": "mph",
+        "ascii": "mph",
+        "html": "mph",
+        "latex": "\\ensuremath{\\mathrm{mph}}",
+        "id": "mph",
+        "mathml": "<mi mathvariant='normal'>mph</mi>"
       },
       "identifiers": [
         {
@@ -1839,7 +2402,7 @@
           "unit": {
             "id": "NISTu36",
             "name": "minute",
-            "symbol": "′"
+            "symbol": "min"
           },
           "prefix": null
         }
@@ -1935,7 +2498,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -2569,7 +3132,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -2676,7 +3239,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -3316,7 +3879,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -3976,7 +4539,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -4421,7 +4984,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -5335,7 +5898,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -5895,7 +6458,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -7331,11 +7894,6 @@
       "references": [
         {
           "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:d"
-        },
-        {
-          "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/DARCY"
         }
@@ -7617,7 +8175,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -7934,7 +8492,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -8058,11 +8616,6 @@
       "references": [
         {
           "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:us-lengths:code:[smi_us]"
-        },
-        {
-          "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/MI2"
         }
@@ -8124,7 +8677,7 @@
           "lang": "en"
         },
         {
-          "value": "ton",
+          "value": "ton of TNT",
           "lang": "en"
         }
       ],
@@ -8290,7 +8843,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -8320,6 +8873,10 @@
           "id": "NISTu168"
         },
         {
+          "type": "nist",
+          "id": "NISTu209"
+        },
+        {
           "type": "unitsml",
           "id": "u:cubic_inch"
         }
@@ -8343,6 +8900,11 @@
         {
           "id": "NISTq10",
           "name": "volume",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq146",
+          "name": "section modulus",
           "type": "derived"
         }
       ],
@@ -8516,7 +9078,7 @@
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/F"
+          "uri": "http://qudt.org/vocab/unit/FARAD"
         }
       ],
       "short": "farad",
@@ -8603,7 +9165,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -8938,7 +9500,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[pt_us]"
+          "uri": "ucum:unit:brit-volumes:code:[pt_br]"
         },
         {
           "type": "informative",
@@ -9023,7 +9585,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[foz_us]"
+          "uri": "ucum:unit:brit-volumes:code:[foz_br]"
         },
         {
           "type": "informative",
@@ -9104,7 +9666,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:brit-volumes:code:[gal_br]"
+          "uri": "ucum:unit:us-volumes:code:[gal_us]"
         }
       ],
       "short": "us_gallon",
@@ -9595,7 +10157,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -9646,7 +10208,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[pt_us]"
+          "uri": "ucum:unit:us-volumes:code:[dpt_us]"
         }
       ],
       "short": "us_dry_pint",
@@ -10337,7 +10899,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -10394,7 +10956,7 @@
       ],
       "short": "gram_force",
       "root": false,
-      "composite": true,
+      "composite": false,
       "quantities": [
         {
           "id": "NISTq13",
@@ -10437,21 +10999,7 @@
           "acceptable": false
         }
       ],
-      "root_units": [
-        {
-          "power": 1,
-          "unit": {
-            "id": "NISTu196",
-            "name": "gram-force",
-            "symbol": "gf"
-          },
-          "prefix": {
-            "id": "NISTp10_3",
-            "name": "kilo",
-            "symbol": "k"
-          }
-        }
-      ]
+      "root_units": null
     },
     {
       "id": "NISTu1e-1/1",
@@ -10744,7 +11292,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -10934,7 +11482,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -11229,7 +11777,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -11277,9 +11825,102 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/KiloGM"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/kilogram2018"
         }
       ],
       "short": "kilogram",
+      "root": false,
+      "composite": true,
+      "quantities": [
+        {
+          "id": "NISTq2",
+          "name": "mass",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd2",
+        "name": "mass",
+        "expression": "M",
+        "components": [
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": [
+        {
+          "power": 1,
+          "unit": {
+            "id": "NISTu27",
+            "name": "gram",
+            "symbol": "g"
+          },
+          "prefix": {
+            "id": "NISTp10_3",
+            "name": "kilo",
+            "symbol": "k"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u:kilogram_1901",
+      "unitsml_id": "u:kilogram_1901",
+      "name": "kilogram (1901)",
+      "names": [
+        {
+          "value": "kilogram (1901)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "kg",
+        "ascii": "kg",
+        "html": "kg",
+        "latex": "\\ensuremath{\\mathrm{kg}}",
+        "id": "kg",
+        "mathml": "<mi mathvariant='normal'>kg</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:kilogram_1901"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/kilogram1901"
+        }
+      ],
+      "short": "kilogram_1901",
       "root": false,
       "composite": true,
       "quantities": [
@@ -11469,7 +12110,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -11609,7 +12250,7 @@
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/OZ-FT"
+          "uri": "http://qudt.org/vocab/unit/OZ"
         }
       ],
       "short": "av_ounce",
@@ -12232,88 +12873,6 @@
       ]
     },
     {
-      "id": "NISTu209",
-      "unitsml_id": "u:inch_cubed",
-      "name": "inch cubed",
-      "names": [
-        {
-          "value": "inch cubed",
-          "lang": "en"
-        }
-      ],
-      "symbols": {
-        "unicode": "in³",
-        "ascii": "in^3",
-        "html": "in<sup>3</sup>",
-        "latex": "\\ensuremath{\\mathrm{in^3}}",
-        "id": "in^3_section_modulus",
-        "mathml": "<msup><mrow><mi mathvariant='normal'>in</mi></mrow><mrow><mn>3</mn></mrow></msup>"
-      },
-      "identifiers": [
-        {
-          "type": "nist",
-          "id": "NISTu209"
-        },
-        {
-          "type": "unitsml",
-          "id": "u:inch_cubed"
-        }
-      ],
-      "references": [
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/IN3"
-        }
-      ],
-      "short": "inch_cubed",
-      "root": false,
-      "composite": true,
-      "quantities": [
-        {
-          "id": "NISTq146",
-          "name": "section modulus",
-          "type": "derived"
-        }
-      ],
-      "dimension": {
-        "id": "NISTd10",
-        "name": "volume",
-        "expression": "L3",
-        "components": [
-          {
-            "key": "length",
-            "symbol": "L",
-            "power": 3
-          }
-        ],
-        "dimensionless": false
-      },
-      "scale": {
-        "id": "continuous_ratio",
-        "name": "continuous ratio scale"
-      },
-      "systems": [
-        {
-          "id": "non-SI_not_acceptable",
-          "name": "non-SI and not acceptable",
-          "short": "nonsi-unacceptable",
-          "acceptable": false
-        }
-      ],
-      "root_units": [
-        {
-          "power": 3,
-          "unit": {
-            "id": "NISTu8",
-            "name": "inch",
-            "symbol": "″"
-          },
-          "prefix": null
-        }
-      ]
-    },
-    {
       "id": "NISTu21",
       "unitsml_id": "u:tesla",
       "name": "tesla",
@@ -12432,7 +12991,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -12537,7 +13096,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -12647,7 +13206,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -13174,7 +13733,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -13399,7 +13958,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -14473,11 +15032,15 @@
         {
           "power": 1,
           "unit": {
-            "id": "NISTu203",
-            "name": "hundredweight (long, 112 lb)",
-            "symbol": "cwt (UK)"
+            "id": "NISTu201",
+            "name": "pound (avoirdupois)",
+            "symbol": "lb"
           },
-          "prefix": null
+          "prefix": {
+            "id": "NISTp10_2",
+            "name": "hecto",
+            "symbol": "h"
+          }
         }
       ]
     },
@@ -14521,12 +15084,12 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:avoirdupois:code:[oz_av]"
+          "uri": "ucum:unit:troy:code:[oz_tr]"
         },
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/OZ"
+          "uri": "http://qudt.org/vocab/unit/OZ_TROY"
         }
       ],
       "short": "troy_ounce",
@@ -14606,7 +15169,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:avoirdupois:code:[lb_av]"
+          "uri": "ucum:unit:troy:code:[lb_tr]"
         }
       ],
       "short": "troy_pound",
@@ -14763,7 +15326,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:avoirdupois:code:[dr_av]"
+          "uri": "ucum:unit:apoth:code:[dr_ap]"
         }
       ],
       "short": "apothecaries_dram",
@@ -15402,13 +15965,7 @@
           "id": "u:natural_unit_of_velocity"
         }
       ],
-      "references": [
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/C"
-        }
-      ],
+      "references": [],
       "short": "natural_unit_of_velocity",
       "root": true,
       "composite": false,
@@ -15692,6 +16249,11 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/E"
+        },
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?e"
         }
       ],
       "short": "atomic_unit_of_charge",
@@ -15764,7 +16326,13 @@
           "id": "u:atomic_unit_of_mass"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?me"
+        }
+      ],
       "short": "atomic_unit_of_mass",
       "root": true,
       "composite": false,
@@ -15830,7 +16398,13 @@
           "id": "u:atomic_unit_of_action"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?hbar"
+        }
+      ],
       "short": "atomic_unit_of_action",
       "root": true,
       "composite": false,
@@ -15906,7 +16480,13 @@
           "id": "u:atomic_unit_of_length"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+        }
+      ],
       "short": "atomic_unit_of_length",
       "root": true,
       "composite": false,
@@ -16040,7 +16620,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -16074,7 +16654,13 @@
           "id": "u:atomic_unit_of_energy"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?eh"
+        }
+      ],
       "short": "atomic_unit_of_energy",
       "root": true,
       "composite": false,
@@ -16150,7 +16736,13 @@
           "id": "u:atomic_unit_of_time"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "nist",
+          "uri": "https://physics.nist.gov/cgi-bin/cuu/Value?taut"
+        }
+      ],
       "short": "atomic_unit_of_time",
       "root": true,
       "composite": false,
@@ -18494,12 +19086,12 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:pc"
+          "uri": "ucum:unit:typeset:code:[pca]"
         },
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/PARSEC"
+          "uri": "http://qudt.org/vocab/unit/PCA"
         }
       ],
       "short": "computer_pica",
@@ -18576,12 +19168,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:pc"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/PARSEC"
+          "uri": "ucum:unit:typeset:code:[pca_pr]"
         }
       ],
       "short": "printers_pica",
@@ -18729,7 +19316,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -19201,11 +19788,6 @@
           "id": "NISTq132",
           "name": "moment of momentum",
           "type": "derived"
-        },
-        {
-          "id": "NISTq132",
-          "name": "moment of momentum",
-          "type": "derived"
         }
       ],
       "dimension": {
@@ -19277,7 +19859,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -19383,7 +19965,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -19616,7 +20198,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -19653,8 +20235,13 @@
       "references": [
         {
           "type": "informative",
+          "authority": "ucum",
+          "uri": "ucum:unit:typeset:code:[pnt]"
+        },
+        {
+          "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/PT"
+          "uri": "http://qudt.org/vocab/unit/PT_BIG"
         }
       ],
       "short": "computer_point",
@@ -19736,11 +20323,6 @@
           "type": "informative",
           "authority": "ucum",
           "uri": "ucum:unit:us-lengths:code:[rd_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/ROD"
         }
       ],
       "short": "us_survey_rod",
@@ -19816,12 +20398,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[fth_i]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/FATH"
+          "uri": "ucum:unit:us-lengths:code:[fth_us]"
         }
       ],
       "short": "us_survey_fathom",
@@ -20557,7 +21134,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -21338,12 +21915,12 @@
         }
       ],
       "symbols": {
-        "unicode": "″",
-        "ascii": "\"",
-        "html": "&#8243;",
-        "latex": "\\ensuremath{\\mathrm{''}}",
-        "id": "dprime_s",
-        "mathml": "<mi mathvariant='normal'>&#8243;</mi>"
+        "unicode": "s",
+        "ascii": "s",
+        "html": "s",
+        "latex": "\\ensuremath{\\mathrm{s}}",
+        "id": "s",
+        "mathml": "<mi mathvariant='normal'>s</mi>"
       },
       "identifiers": [
         {
@@ -21370,9 +21947,182 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/SEC"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/second2018"
         }
       ],
       "short": "second",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq109",
+          "name": "period duration",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq110",
+          "name": "time constant",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:second_1960",
+      "unitsml_id": "u:second_1960",
+      "name": "second (1960)",
+      "names": [
+        {
+          "value": "second (1960)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "s",
+        "ascii": "s",
+        "html": "s",
+        "latex": "\\ensuremath{\\mathrm{s}}",
+        "id": "s",
+        "mathml": "<mi mathvariant='normal'>s</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:second_1960"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/second1960"
+        }
+      ],
+      "short": "second_1960",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq109",
+          "name": "period duration",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq110",
+          "name": "time constant",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:second_1967",
+      "unitsml_id": "u:second_1967",
+      "name": "second (1967)",
+      "names": [
+        {
+          "value": "second (1967)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "s",
+        "ascii": "s",
+        "html": "s",
+        "latex": "\\ensuremath{\\mathrm{s}}",
+        "id": "s",
+        "mathml": "<mi mathvariant='normal'>s</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:second_1967"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/second1967"
+        }
+      ],
+      "short": "second_1967",
       "root": true,
       "composite": false,
       "quantities": [
@@ -21526,7 +22276,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -21684,7 +22434,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[qt_us]"
+          "uri": "ucum:unit:brit-volumes:code:[qt_br]"
         },
         {
           "type": "informative",
@@ -21765,7 +22515,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[qt_us]"
+          "uri": "ucum:unit:us-volumes:code:[dqt_us]"
         }
       ],
       "short": "us_dry_quart",
@@ -22043,10 +22793,6 @@
         {
           "value": "tablespoon (FDA)",
           "lang": "en"
-        },
-        {
-          "value": "teaspoon",
-          "lang": "en"
         }
       ],
       "symbols": {
@@ -22071,12 +22817,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[tsp_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/TBSP"
+          "uri": "ucum:unit:us-volumes:code:[tbs_m]"
         }
       ],
       "short": "us_label_tablespoon",
@@ -22152,12 +22893,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[tsp_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/TSP"
+          "uri": "ucum:unit:us-volumes:code:[tsp_m]"
         }
       ],
       "short": "us_label_teaspoon",
@@ -22233,12 +22969,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[cup_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/CUP"
+          "uri": "ucum:unit:us-volumes:code:[cup_m]"
         }
       ],
       "short": "us_label_cup",
@@ -22318,7 +23049,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[foz_us]"
+          "uri": "ucum:unit:us-volumes:code:[foz_m]"
         }
       ],
       "short": "us_label_fluid_ounce",
@@ -22390,13 +23121,7 @@
           "id": "u:us_label_ounce"
         }
       ],
-      "references": [
-        {
-          "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:avoirdupois:code:[oz_av]"
-        }
-      ],
+      "references": [],
       "short": "us_label_ounce",
       "root": true,
       "composite": false,
@@ -22530,7 +23255,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -22585,7 +23310,7 @@
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/CH"
+          "uri": "http://qudt.org/vocab/unit/CHAIN_US"
         }
       ],
       "short": "us_survey_chain",
@@ -22740,11 +23465,6 @@
           "type": "informative",
           "authority": "ucum",
           "uri": "ucum:unit:us-lengths:code:[fur_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/FUR"
         }
       ],
       "short": "us_survey_furlong",
@@ -22824,7 +23544,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[mi_i]"
+          "uri": "ucum:unit:us-lengths:code:[mi_us]"
         },
         {
           "type": "informative",
@@ -22905,12 +23625,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[yd_i]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/YD"
+          "uri": "ucum:unit:us-lengths:code:[yd_us]"
         }
       ],
       "short": "us_survey_yard",
@@ -22990,7 +23705,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[ft_i]"
+          "uri": "ucum:unit:us-lengths:code:[ft_us]"
         },
         {
           "type": "informative",
@@ -23071,12 +23786,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[in_i]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/IN"
+          "uri": "ucum:unit:us-lengths:code:[in_us]"
         }
       ],
       "short": "us_survey_inch",
@@ -23153,11 +23863,6 @@
           "type": "informative",
           "authority": "ucum",
           "uri": "ucum:unit:us-lengths:code:[acr_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/AC"
         }
       ],
       "short": "us_acre",
@@ -24454,7 +25159,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         },
@@ -24782,7 +25487,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:heat:code:[Btu]"
+          "uri": "ucum:unit:heat:code:[Btu_IT]"
         }
       ],
       "short": "table_btu",
@@ -25161,12 +25866,12 @@
         }
       ],
       "symbols": {
-        "unicode": "a",
-        "ascii": "a",
-        "html": "a",
-        "latex": "\\ensuremath{\\mathrm{a}}",
+        "unicode": "aₜ",
+        "ascii": "a_t",
+        "html": "a<sub>t</sub>",
+        "latex": "\\ensuremath{\\mathrm{a_{t}}}",
         "id": "a_tropical_year",
-        "mathml": "<mi mathvariant='normal'>a</mi>"
+        "mathml": "<msub><mi mathvariant='normal'>a</mi><mi mathvariant='normal'>t</mi></msub>"
       },
       "identifiers": [
         {
@@ -25246,12 +25951,12 @@
         }
       ],
       "symbols": {
-        "unicode": "a",
-        "ascii": "a",
-        "html": "a",
-        "latex": "\\ensuremath{\\mathrm{a}}",
+        "unicode": "a{sidereal}",
+        "ascii": "a{sidereal}",
+        "html": "a{sidereal}",
+        "latex": "\\ensuremath{\\mathrm{a}\\{\\mathrm{sidereal}\\}}",
         "id": "a_sidereal_year",
-        "mathml": "<mi mathvariant='normal'>a</mi>"
+        "mathml": "<mrow><mi mathvariant='normal'>a</mi><mo>{</mo><mi mathvariant='normal'>sidereal</mi><mo>}</mo></mrow>"
       },
       "identifiers": [
         {
@@ -25264,11 +25969,6 @@
         }
       ],
       "references": [
-        {
-          "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:a"
-        },
         {
           "type": "informative",
           "authority": "qudt",
@@ -25351,11 +26051,6 @@
       "references": [
         {
           "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:d"
-        },
-        {
-          "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/DAY_Sidereal"
         }
@@ -25434,11 +26129,6 @@
         }
       ],
       "references": [
-        {
-          "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:h"
-        },
         {
           "type": "informative",
           "authority": "qudt",
@@ -25521,11 +26211,6 @@
       "references": [
         {
           "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:'"
-        },
-        {
-          "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/MIN_Sidereal"
         }
@@ -25603,18 +26288,7 @@
           "id": "u:sidereal_second"
         }
       ],
-      "references": [
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/S"
-        },
-        {
-          "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:base-unit:code:s"
-        }
-      ],
+      "references": [],
       "short": "sidereal_second",
       "root": true,
       "composite": false,
@@ -25683,8 +26357,13 @@
       "references": [
         {
           "type": "informative",
+          "authority": "ucum",
+          "uri": "ucum:unit:typeset:code:[pnt_pr]"
+        },
+        {
+          "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/PT_BIG"
+          "uri": "http://qudt.org/vocab/unit/PT"
         }
       ],
       "short": "printers_point",
@@ -25917,13 +26596,8 @@
       "references": [
         {
           "type": "informative",
-          "authority": "ucum",
-          "uri": "ucum:unit:intcust:code:[mil_i]"
-        },
-        {
-          "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/MilLength"
+          "uri": "http://qudt.org/vocab/unit/MIL_Angle"
         }
       ],
       "short": "nato_mil",
@@ -26161,7 +26835,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:infotech:code:bit_s"
+          "uri": "ucum:unit:infotech:code:bit"
         },
         {
           "type": "informative",
@@ -26376,11 +27050,6 @@
           "type": "informative",
           "authority": "ucum",
           "uri": "ucum:unit:us-volumes:code:[min_us]"
-        },
-        {
-          "type": "informative",
-          "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/MIN"
         }
       ],
       "short": "us_minim",
@@ -26702,7 +27371,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:us-volumes:code:[gil_us]"
+          "uri": "ucum:unit:brit-volumes:code:[gil_br]"
         }
       ],
       "short": "imperial_gill",
@@ -26832,7 +27501,7 @@
           "unit": {
             "id": "NISTu36",
             "name": "minute",
-            "symbol": "′"
+            "symbol": "min"
           },
           "prefix": null
         }
@@ -26928,7 +27597,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -26949,12 +27618,12 @@
         }
       ],
       "symbols": {
-        "unicode": "′",
-        "ascii": "'",
-        "html": "&#8242;",
-        "latex": "\\ensuremath{\\mathrm{'}}",
-        "id": "prime_min",
-        "mathml": "<mi mathvariant='normal'>&#8242;</mi>"
+        "unicode": "min",
+        "ascii": "min",
+        "html": "min",
+        "latex": "\\ensuremath{\\mathrm{min}}",
+        "id": "min",
+        "mathml": "<mi mathvariant='normal'>min</mi>"
       },
       "identifiers": [
         {
@@ -26975,7 +27644,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:iso1000:code:'"
+          "uri": "ucum:unit:iso1000:code:min"
         },
         {
           "type": "informative",
@@ -27110,7 +27779,7 @@
           "unit": {
             "id": "NISTu36",
             "name": "minute",
-            "symbol": "′"
+            "symbol": "min"
           },
           "prefix": null
         }
@@ -27480,7 +28149,7 @@
           "unit": {
             "id": "NISTu36",
             "name": "minute",
-            "symbol": "′"
+            "symbol": "min"
           },
           "prefix": null
         }
@@ -28729,6 +29398,118 @@
       "root_units": null
     },
     {
+      "id": "u:phon",
+      "unitsml_id": "u:phon",
+      "name": "phon",
+      "names": [
+        {
+          "value": "phon",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "phon",
+        "ascii": "phon",
+        "html": "phon",
+        "latex": "\\ensuremath{\\mathrm{phon}}",
+        "id": "phon",
+        "mathml": "<mi mathvariant='normal'>phon</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:phon"
+        }
+      ],
+      "references": [],
+      "short": "phon",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "q:loudness_level",
+          "name": "loudness level",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd83",
+        "name": "level of field quantity",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "logarithmic_field",
+        "name": "logarithmic field scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:sone",
+      "unitsml_id": "u:sone",
+      "name": "sone",
+      "names": [
+        {
+          "value": "sone",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "sone",
+        "ascii": "sone",
+        "html": "sone",
+        "latex": "\\ensuremath{\\mathrm{sone}}",
+        "id": "sone",
+        "mathml": "<mi mathvariant='normal'>sone</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:sone"
+        }
+      ],
+      "references": [],
+      "short": "sone",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "q:loudness",
+          "name": "loudness",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd80",
+        "name": "ratio quantity",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
       "id": "NISTu39",
       "unitsml_id": "u:angstrom",
       "name": "ångström",
@@ -28901,7 +29682,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -28954,9 +29735,88 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/A"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/ampere2018"
         }
       ],
       "short": "ampere",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq4",
+          "name": "electric current",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd4",
+        "name": "electric current",
+        "expression": "I",
+        "components": [
+          {
+            "key": "electric_current",
+            "symbol": "I",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:ampere_1948",
+      "unitsml_id": "u:ampere_1948",
+      "name": "ampere (1948)",
+      "names": [
+        {
+          "value": "ampere (1948)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "A",
+        "ascii": "A",
+        "html": "A",
+        "latex": "\\ensuremath{\\mathrm{A}}",
+        "id": "A",
+        "mathml": "<mi mathvariant='normal'>A</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:ampere_1948"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/ampere1948"
+        }
+      ],
+      "short": "ampere_1948",
       "root": true,
       "composite": false,
       "quantities": [
@@ -30080,9 +30940,98 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/K"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/kelvin2018"
         }
       ],
       "short": "kelvin",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq193",
+          "name": "ITS-90 temperature (K)",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq196",
+          "name": "PLTS-2000 temperature (K)",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq5",
+          "name": "thermodynamic temperature",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd5",
+        "name": "temperature",
+        "expression": "Theta",
+        "components": [
+          {
+            "key": "thermodynamic_temperature",
+            "symbol": "Theta",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:kelvin_1967",
+      "unitsml_id": "u:kelvin_1967",
+      "name": "kelvin (1967)",
+      "names": [
+        {
+          "value": "kelvin (1967)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "°K",
+        "ascii": "degK",
+        "html": "&#176;K",
+        "latex": "\\ensuremath{\\mathrm{^{\\circ}K}}",
+        "id": "degK",
+        "mathml": "<mi mathvariant='normal'>&#176;K</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:kelvin_1967"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/kelvin1967"
+        }
+      ],
+      "short": "kelvin_1967",
       "root": true,
       "composite": false,
       "quantities": [
@@ -30723,7 +31672,7 @@
         {
           "type": "informative",
           "authority": "qudt",
-          "uri": "http://qudt.org/vocab/unit/AC-FT"
+          "uri": "http://qudt.org/vocab/unit/AC-FT_US"
         }
       ],
       "short": "us_survey_acre_foot",
@@ -31013,9 +31962,88 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/MOL"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/mole2018"
         }
       ],
       "short": "mole",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq6",
+          "name": "amount of substance",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd6",
+        "name": "substance amount",
+        "expression": "N",
+        "components": [
+          {
+            "key": "amount_of_substance",
+            "symbol": "N",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:mole_1971",
+      "unitsml_id": "u:mole_1971",
+      "name": "mole (1971)",
+      "names": [
+        {
+          "value": "mole (1971)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "mol",
+        "ascii": "mol",
+        "html": "mol",
+        "latex": "\\ensuremath{\\mathrm{mol}}",
+        "id": "mol",
+        "mathml": "<mi mathvariant='normal'>mol</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:mole_1971"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/mole1971"
+        }
+      ],
+      "short": "mole_1971",
       "root": true,
       "composite": false,
       "quantities": [
@@ -31300,7 +32328,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:unit:heat:code:cal"
+          "uri": "ucum:unit:heat:code:cal_IT"
         }
       ],
       "short": "table_calorie",
@@ -31812,6 +32840,107 @@
       "root_units": null
     },
     {
+      "id": "u:mean_kg_calorie",
+      "unitsml_id": "u:mean_kg_calorie",
+      "name": "kilocalorie (mean)",
+      "names": [
+        {
+          "value": "kilocalorie (mean)",
+          "lang": "en"
+        },
+        {
+          "value": "kilocalorie",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "kcal",
+        "ascii": "kcal",
+        "html": "kcal",
+        "latex": "\\ensuremath{\\mathrm{kcal}}",
+        "id": "kcal",
+        "mathml": "<mi mathvariant='normal'>kcal</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:mean_kg_calorie"
+        }
+      ],
+      "references": [],
+      "short": "mean_kg_calorie",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq17",
+          "name": "energy",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq18",
+          "name": "work",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq182",
+          "name": "kinetic energy",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq183",
+          "name": "mechanical energy",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq19",
+          "name": "amount of heat",
+          "type": "derived"
+        },
+        {
+          "id": "NISTq77",
+          "name": "potential energy",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd15",
+        "name": "energy",
+        "expression": "L2·M·T-2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          },
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          },
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": -2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
       "id": "NISTu65",
       "unitsml_id": "u:kilowatt_hour",
       "name": "kilowatt hour",
@@ -32114,9 +33243,236 @@
           "type": "informative",
           "authority": "qudt",
           "uri": "http://qudt.org/vocab/unit/CD"
+        },
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/candela2018"
         }
       ],
       "short": "candela",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq7",
+          "name": "luminous intensity",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd7",
+        "name": "luminous intensity",
+        "expression": "J",
+        "components": [
+          {
+            "key": "luminous_intensity",
+            "symbol": "J",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:candela_1948",
+      "unitsml_id": "u:candela_1948",
+      "name": "candela (1948)",
+      "names": [
+        {
+          "value": "candela (1948)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "cd",
+        "ascii": "cd",
+        "html": "cd",
+        "latex": "\\ensuremath{\\mathrm{cd}}",
+        "id": "cd",
+        "mathml": "<mi mathvariant='normal'>cd</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:candela_1948"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/candela1948"
+        }
+      ],
+      "short": "candela_1948",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq7",
+          "name": "luminous intensity",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd7",
+        "name": "luminous intensity",
+        "expression": "J",
+        "components": [
+          {
+            "key": "luminous_intensity",
+            "symbol": "J",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:candela_1967",
+      "unitsml_id": "u:candela_1967",
+      "name": "candela (1967)",
+      "names": [
+        {
+          "value": "candela (1967)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "cd",
+        "ascii": "cd",
+        "html": "cd",
+        "latex": "\\ensuremath{\\mathrm{cd}}",
+        "id": "cd",
+        "mathml": "<mi mathvariant='normal'>cd</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:candela_1967"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/candela1967"
+        }
+      ],
+      "short": "candela_1967",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq7",
+          "name": "luminous intensity",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd7",
+        "name": "luminous intensity",
+        "expression": "J",
+        "components": [
+          {
+            "key": "luminous_intensity",
+            "symbol": "J",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_base",
+          "name": "SI base units",
+          "short": "si-base",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:candela_1979",
+      "unitsml_id": "u:candela_1979",
+      "name": "candela (1979)",
+      "names": [
+        {
+          "value": "candela (1979)",
+          "lang": "en"
+        }
+      ],
+      "symbols": {
+        "unicode": "cd",
+        "ascii": "cd",
+        "html": "cd",
+        "latex": "\\ensuremath{\\mathrm{cd}}",
+        "id": "cd",
+        "mathml": "<mi mathvariant='normal'>cd</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:candela_1979"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "si-digital-framework",
+          "uri": "http://si-digital-framework.org/SI/units/candela1979"
+        }
+      ],
+      "short": "candela_1979",
       "root": true,
       "composite": false,
       "quantities": [
@@ -32526,7 +33882,11 @@
             "name": "gram-force",
             "symbol": "gf"
           },
-          "prefix": null
+          "prefix": {
+            "id": "NISTp10_3",
+            "name": "kilo",
+            "symbol": "k"
+          }
         }
       ]
     },
@@ -32624,7 +33984,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -32728,7 +34088,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -33427,7 +34787,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -33742,7 +35102,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -33839,7 +35199,7 @@
           "unit": {
             "id": "NISTu3",
             "name": "second",
-            "symbol": "″"
+            "symbol": "s"
           },
           "prefix": null
         }
@@ -34676,7 +36036,7 @@
         {
           "type": "informative",
           "authority": "ucum",
-          "uri": "ucum:base-unit:code:rad"
+          "uri": "ucum:unit:cgs:code:RAD"
         },
         {
           "type": "informative",
@@ -34731,6 +36091,3656 @@
         }
       ],
       "root_units": null
+    },
+    {
+      "id": "u:week",
+      "unitsml_id": "u:week",
+      "name": "week",
+      "names": [
+        {
+          "value": "week",
+          "lang": "en"
+        },
+        {
+          "value": "semaine",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "wk",
+        "ascii": "wk",
+        "html": "wk",
+        "latex": "\\mathrm{wk}",
+        "id": "wk",
+        "mathml": "<mi mathvariant='normal'>wk</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:week"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        },
+        {
+          "type": "informative",
+          "authority": "ucum",
+          "uri": "ucum:unit:iso1000:code:wk"
+        }
+      ],
+      "short": "week",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_acceptable",
+          "name": "non-SI but acceptable",
+          "short": "nonsi-acceptable",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:fortnight",
+      "unitsml_id": "u:fortnight",
+      "name": "fortnight",
+      "names": [
+        {
+          "value": "fortnight",
+          "lang": "en"
+        },
+        {
+          "value": "quinzaine",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "fn",
+        "ascii": "fn",
+        "html": "fn",
+        "latex": "\\mathrm{fn}",
+        "id": "fn",
+        "mathml": "<mi mathvariant='normal'>fn</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:fortnight"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "fortnight",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:century",
+      "unitsml_id": "u:century",
+      "name": "century",
+      "names": [
+        {
+          "value": "century",
+          "lang": "en"
+        },
+        {
+          "value": "siècle",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "c.",
+        "ascii": "c.",
+        "html": "c.",
+        "latex": "\\mathrm{c.}",
+        "id": "c.",
+        "mathml": "<mi mathvariant='normal'>c.</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:century"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "century",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:stone",
+      "unitsml_id": "u:stone",
+      "name": "stone",
+      "names": [
+        {
+          "value": "stone",
+          "lang": "en"
+        },
+        {
+          "value": "stone",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "st",
+        "ascii": "st",
+        "html": "st",
+        "latex": "\\mathrm{st}",
+        "id": "stone",
+        "mathml": "<mi mathvariant='normal'>st</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:stone"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "stone",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq2",
+          "name": "mass",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd2",
+        "name": "mass",
+        "expression": "M",
+        "components": [
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:dunam",
+      "unitsml_id": "u:dunam",
+      "name": "dunam",
+      "names": [
+        {
+          "value": "dunam",
+          "lang": "en"
+        },
+        {
+          "value": "dounam",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "dunam",
+        "ascii": "dunam",
+        "html": "dunam",
+        "latex": "\\mathrm{dunam}",
+        "id": "dunam",
+        "mathml": "<mi mathvariant='normal'>dunam</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:dunam"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "dunam",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq8",
+          "name": "area",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd8",
+        "name": "area",
+        "expression": "L2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:scandinavian_mile",
+      "unitsml_id": "u:scandinavian_mile",
+      "name": "Scandinavian mile",
+      "names": [
+        {
+          "value": "Scandinavian mile",
+          "lang": "en"
+        },
+        {
+          "value": "mil scandinave",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "mil",
+        "ascii": "mil",
+        "html": "mil",
+        "latex": "\\mathrm{mil}",
+        "id": "scandinavian_mile",
+        "mathml": "<mi mathvariant='normal'>mil</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:scandinavian_mile"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "scandinavian_mile",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:revolution",
+      "unitsml_id": "u:revolution",
+      "name": "revolution",
+      "names": [
+        {
+          "value": "revolution",
+          "lang": "en"
+        },
+        {
+          "value": "turn",
+          "lang": "en"
+        },
+        {
+          "value": "tour",
+          "lang": "fr"
+        },
+        {
+          "value": "révolution",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "rev",
+        "ascii": "rev",
+        "html": "rev",
+        "latex": "\\mathrm{rev}",
+        "id": "rev",
+        "mathml": "<mi mathvariant='normal'>rev</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:revolution"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "revolution",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq9",
+          "name": "plane angle",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd9",
+        "name": "plane angle",
+        "expression": "1",
+        "components": [
+          {
+            "key": "plane_angle",
+            "symbol": "phi",
+            "power": 1
+          }
+        ],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:em",
+      "unitsml_id": "u:em",
+      "name": "em",
+      "names": [
+        {
+          "value": "em",
+          "lang": "en"
+        },
+        {
+          "value": "cadratin",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "em",
+        "ascii": "em",
+        "html": "em",
+        "latex": "\\mathrm{em}",
+        "id": "em",
+        "mathml": "<mi mathvariant='normal'>em</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:em"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "em",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:bu",
+      "unitsml_id": "u:bu",
+      "name": "bu",
+      "names": [
+        {
+          "value": "bu",
+          "lang": "en"
+        },
+        {
+          "value": "歩",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "歩",
+        "ascii": "bu",
+        "html": "歩",
+        "latex": "\\mathrm{bu}",
+        "id": "bu",
+        "mathml": "<mi mathvariant='normal'>歩</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:bu"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "bu",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq8",
+          "name": "area",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd8",
+        "name": "area",
+        "expression": "L2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:cho",
+      "unitsml_id": "u:cho",
+      "name": "cho",
+      "names": [
+        {
+          "value": "cho",
+          "lang": "en"
+        },
+        {
+          "value": "町",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "町",
+        "ascii": "cho",
+        "html": "町",
+        "latex": "\\mathrm{cho}",
+        "id": "cho",
+        "mathml": "<mi mathvariant='normal'>町</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:cho"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "cho",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq8",
+          "name": "area",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd8",
+        "name": "area",
+        "expression": "L2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:se",
+      "unitsml_id": "u:se",
+      "name": "se",
+      "names": [
+        {
+          "value": "se",
+          "lang": "en"
+        },
+        {
+          "value": "畝",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "畝",
+        "ascii": "se",
+        "html": "畝",
+        "latex": "\\mathrm{se}",
+        "id": "se",
+        "mathml": "<mi mathvariant='normal'>畝</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:se"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "se",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq8",
+          "name": "area",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd8",
+        "name": "area",
+        "expression": "L2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:jo",
+      "unitsml_id": "u:jo",
+      "name": "jo",
+      "names": [
+        {
+          "value": "jo",
+          "lang": "en"
+        },
+        {
+          "value": "丈",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "丈",
+        "ascii": "jo",
+        "html": "丈",
+        "latex": "\\mathrm{jo}",
+        "id": "jo",
+        "mathml": "<mi mathvariant='normal'>丈</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:jo"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "jo",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:ken",
+      "unitsml_id": "u:ken",
+      "name": "ken",
+      "names": [
+        {
+          "value": "ken",
+          "lang": "en"
+        },
+        {
+          "value": "間",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "間",
+        "ascii": "ken",
+        "html": "間",
+        "latex": "\\mathrm{ken}",
+        "id": "ken",
+        "mathml": "<mi mathvariant='normal'>間</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:ken"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "ken",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:ri",
+      "unitsml_id": "u:ri",
+      "name": "ri",
+      "names": [
+        {
+          "value": "ri",
+          "lang": "en"
+        },
+        {
+          "value": "里",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "里",
+        "ascii": "ri",
+        "html": "里",
+        "latex": "\\mathrm{ri}",
+        "id": "ri",
+        "mathml": "<mi mathvariant='normal'>里</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:ri"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "ri",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:rin",
+      "unitsml_id": "u:rin",
+      "name": "rin",
+      "names": [
+        {
+          "value": "rin",
+          "lang": "en"
+        },
+        {
+          "value": "厘",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "厘",
+        "ascii": "rin",
+        "html": "厘",
+        "latex": "\\mathrm{rin}",
+        "id": "rin",
+        "mathml": "<mi mathvariant='normal'>厘</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:rin"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "rin",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:shaku",
+      "unitsml_id": "u:shaku",
+      "name": "shaku",
+      "names": [
+        {
+          "value": "shaku",
+          "lang": "en"
+        },
+        {
+          "value": "尺",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "尺",
+        "ascii": "shaku",
+        "html": "尺",
+        "latex": "\\mathrm{shaku}",
+        "id": "shaku",
+        "mathml": "<mi mathvariant='normal'>尺</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:shaku"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "shaku",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:sun",
+      "unitsml_id": "u:sun",
+      "name": "sun",
+      "names": [
+        {
+          "value": "sun",
+          "lang": "en"
+        },
+        {
+          "value": "寸",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "寸",
+        "ascii": "sun",
+        "html": "寸",
+        "latex": "\\mathrm{sun}",
+        "id": "sun",
+        "mathml": "<mi mathvariant='normal'>寸</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:sun"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "sun",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:fun",
+      "unitsml_id": "u:fun",
+      "name": "fun",
+      "names": [
+        {
+          "value": "fun",
+          "lang": "en"
+        },
+        {
+          "value": "分",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "分",
+        "ascii": "fun",
+        "html": "分",
+        "latex": "\\mathrm{fun}",
+        "id": "fun",
+        "mathml": "<mi mathvariant='normal'>分</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:fun"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "fun",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq2",
+          "name": "mass",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd2",
+        "name": "mass",
+        "expression": "M",
+        "components": [
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:cup_jp",
+      "unitsml_id": "u:cup_jp",
+      "name": "Japanese cup",
+      "names": [
+        {
+          "value": "Japanese cup",
+          "lang": "en"
+        },
+        {
+          "value": "カップ",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "カップ",
+        "ascii": "cup",
+        "html": "カップ",
+        "latex": "\\mathrm{cup}",
+        "id": "cup_jp",
+        "mathml": "<mi mathvariant='normal'>カップ</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:cup_jp"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "cup_jp",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:koku",
+      "unitsml_id": "u:koku",
+      "name": "koku",
+      "names": [
+        {
+          "value": "koku",
+          "lang": "en"
+        },
+        {
+          "value": "石",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "石",
+        "ascii": "koku",
+        "html": "石",
+        "latex": "\\mathrm{koku}",
+        "id": "koku",
+        "mathml": "<mi mathvariant='normal'>石</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:koku"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "koku",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:kosaji",
+      "unitsml_id": "u:kosaji",
+      "name": "kosaji",
+      "names": [
+        {
+          "value": "kosaji",
+          "lang": "en"
+        },
+        {
+          "value": "小さじ",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "小さじ",
+        "ascii": "kosaji",
+        "html": "小さじ",
+        "latex": "\\mathrm{kosaji}",
+        "id": "kosaji",
+        "mathml": "<mi mathvariant='normal'>小さじ</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:kosaji"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "kosaji",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:osaji",
+      "unitsml_id": "u:osaji",
+      "name": "osaji",
+      "names": [
+        {
+          "value": "osaji",
+          "lang": "en"
+        },
+        {
+          "value": "大さじ",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "大さじ",
+        "ascii": "osaji",
+        "html": "大さじ",
+        "latex": "\\mathrm{osaji}",
+        "id": "osaji",
+        "mathml": "<mi mathvariant='normal'>大さじ</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:osaji"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "osaji",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:sai",
+      "unitsml_id": "u:sai",
+      "name": "sai",
+      "names": [
+        {
+          "value": "sai",
+          "lang": "en"
+        },
+        {
+          "value": "才",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "才",
+        "ascii": "sai",
+        "html": "才",
+        "latex": "\\mathrm{sai}",
+        "id": "sai",
+        "mathml": "<mi mathvariant='normal'>才</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:sai"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "sai",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:shaku_volume",
+      "unitsml_id": "u:shaku_volume",
+      "name": "shaku",
+      "names": [
+        {
+          "value": "shaku",
+          "lang": "en"
+        },
+        {
+          "value": "勺",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "勺",
+        "ascii": "shaku",
+        "html": "勺",
+        "latex": "\\mathrm{shaku}",
+        "id": "shaku_volume",
+        "mathml": "<mi mathvariant='normal'>勺</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:shaku_volume"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "shaku_volume",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:to",
+      "unitsml_id": "u:to",
+      "name": "to",
+      "names": [
+        {
+          "value": "to",
+          "lang": "en"
+        },
+        {
+          "value": "斗",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "斗",
+        "ascii": "to",
+        "html": "斗",
+        "latex": "\\mathrm{to}",
+        "id": "to",
+        "mathml": "<mi mathvariant='normal'>斗</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:to"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "to",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:imperial_cup",
+      "unitsml_id": "u:imperial_cup",
+      "name": "imperial cup",
+      "names": [
+        {
+          "value": "imperial cup",
+          "lang": "en"
+        },
+        {
+          "value": "tasse impériale",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "cup (UK)",
+        "ascii": "cup (UK)",
+        "html": "cup (UK)",
+        "latex": "\\mathrm{cup (UK)}",
+        "id": "cup (UK)",
+        "mathml": "<mi mathvariant='normal'>cup (UK)</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:imperial_cup"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "imperial_cup",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:metric_cup",
+      "unitsml_id": "u:metric_cup",
+      "name": "metric cup",
+      "names": [
+        {
+          "value": "metric cup",
+          "lang": "en"
+        },
+        {
+          "value": "tasse métrique",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "cup (metric)",
+        "ascii": "cup (metric)",
+        "html": "cup (metric)",
+        "latex": "\\mathrm{cup (metric)}",
+        "id": "cup (metric)",
+        "mathml": "<mi mathvariant='normal'>cup (metric)</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:metric_cup"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "metric_cup",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:metric_pint",
+      "unitsml_id": "u:metric_pint",
+      "name": "metric pint",
+      "names": [
+        {
+          "value": "metric pint",
+          "lang": "en"
+        },
+        {
+          "value": "pinte métrique",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "pt (metric)",
+        "ascii": "pt (metric)",
+        "html": "pt (metric)",
+        "latex": "\\mathrm{pt (metric)}",
+        "id": "pt (metric)",
+        "mathml": "<mi mathvariant='normal'>pt (metric)</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:metric_pint"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "metric_pint",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:metric_fluid_ounce",
+      "unitsml_id": "u:metric_fluid_ounce",
+      "name": "metric fluid ounce",
+      "names": [
+        {
+          "value": "metric fluid ounce",
+          "lang": "en"
+        },
+        {
+          "value": "once liquide métrique",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "fl oz (metric)",
+        "ascii": "fl oz (metric)",
+        "html": "fl oz (metric)",
+        "latex": "\\mathrm{fl oz (metric)}",
+        "id": "fl oz (metric)",
+        "mathml": "<mi mathvariant='normal'>fl oz (metric)</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:metric_fluid_ounce"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "metric_fluid_ounce",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:dessert_spoon",
+      "unitsml_id": "u:dessert_spoon",
+      "name": "dessert spoon",
+      "names": [
+        {
+          "value": "dessert spoon",
+          "lang": "en"
+        },
+        {
+          "value": "cuillère à dessert",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "dsp",
+        "ascii": "dsp",
+        "html": "dsp",
+        "latex": "\\mathrm{dsp}",
+        "id": "dsp",
+        "mathml": "<mi mathvariant='normal'>dsp</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:dessert_spoon"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "dessert_spoon",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:dessert_spoon_imperial",
+      "unitsml_id": "u:dessert_spoon_imperial",
+      "name": "imperial dessert spoon",
+      "names": [
+        {
+          "value": "imperial dessert spoon",
+          "lang": "en"
+        },
+        {
+          "value": "cuillère à dessert impériale",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "dsp (UK)",
+        "ascii": "dsp (UK)",
+        "html": "dsp (UK)",
+        "latex": "\\mathrm{dsp (UK)}",
+        "id": "dsp (UK)",
+        "mathml": "<mi mathvariant='normal'>dsp (UK)</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:dessert_spoon_imperial"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "dessert_spoon_imperial",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:drop",
+      "unitsml_id": "u:drop",
+      "name": "drop",
+      "names": [
+        {
+          "value": "drop",
+          "lang": "en"
+        },
+        {
+          "value": "goutte",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "drop",
+        "ascii": "drop",
+        "html": "drop",
+        "latex": "\\mathrm{drop}",
+        "id": "drop",
+        "mathml": "<mi mathvariant='normal'>drop</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:drop"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "drop",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:jigger",
+      "unitsml_id": "u:jigger",
+      "name": "jigger",
+      "names": [
+        {
+          "value": "jigger",
+          "lang": "en"
+        },
+        {
+          "value": "jigger",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "jigger",
+        "ascii": "jigger",
+        "html": "jigger",
+        "latex": "\\mathrm{jigger}",
+        "id": "jigger",
+        "mathml": "<mi mathvariant='normal'>jigger</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:jigger"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "jigger",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:pinch",
+      "unitsml_id": "u:pinch",
+      "name": "pinch",
+      "names": [
+        {
+          "value": "pinch",
+          "lang": "en"
+        },
+        {
+          "value": "pincée",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "pinch",
+        "ascii": "pinch",
+        "html": "pinch",
+        "latex": "\\mathrm{pinch}",
+        "id": "pinch",
+        "mathml": "<mi mathvariant='normal'>pinch</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:pinch"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+        }
+      ],
+      "short": "pinch",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq10",
+          "name": "volume",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd10",
+        "name": "volume",
+        "expression": "L3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:shaku_cloth",
+      "unitsml_id": "u:shaku_cloth",
+      "name": "shaku (cloth)",
+      "names": [
+        {
+          "value": "shaku (cloth)",
+          "lang": "en"
+        },
+        {
+          "value": "鯨尺",
+          "lang": "ja"
+        }
+      ],
+      "symbols": {
+        "unicode": "鯨尺",
+        "ascii": "shaku",
+        "html": "鯨尺",
+        "latex": "\\mathrm{shaku}",
+        "id": "shaku_cloth",
+        "mathml": "<mi mathvariant=\"normal\">鯨尺</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:shaku_cloth"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "shaku_cloth",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:percent",
+      "unitsml_id": "u:percent",
+      "name": "percent",
+      "names": [
+        {
+          "value": "percent",
+          "lang": "en"
+        },
+        {
+          "value": "pour cent",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "%",
+        "ascii": "%",
+        "html": "%",
+        "latex": "\\mathrm{%}",
+        "id": "percent",
+        "mathml": "<mi mathvariant=\"normal\">%</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:percent"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "percent",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq186",
+          "name": "mass fraction",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd85",
+        "name": "mass mole fraction",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:permille",
+      "unitsml_id": "u:permille",
+      "name": "permille",
+      "names": [
+        {
+          "value": "permille",
+          "lang": "en"
+        },
+        {
+          "value": "pour mille",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "‰",
+        "ascii": "‰",
+        "html": "‰",
+        "latex": "\\mathrm{‰}",
+        "id": "permille",
+        "mathml": "<mi mathvariant=\"normal\">‰</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:permille"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "permille",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq186",
+          "name": "mass fraction",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd85",
+        "name": "mass mole fraction",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:permyriad",
+      "unitsml_id": "u:permyriad",
+      "name": "permyriad",
+      "names": [
+        {
+          "value": "permyriad",
+          "lang": "en"
+        },
+        {
+          "value": "pour dix mille",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "‱",
+        "ascii": "‱",
+        "html": "‱",
+        "latex": "\\mathrm{‱}",
+        "id": "permyriad",
+        "mathml": "<mi mathvariant=\"normal\">‱</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:permyriad"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "permyriad",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq186",
+          "name": "mass fraction",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd85",
+        "name": "mass mole fraction",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:parts_per_billion",
+      "unitsml_id": "u:parts_per_billion",
+      "name": "parts per billion",
+      "names": [
+        {
+          "value": "parts per billion",
+          "lang": "en"
+        },
+        {
+          "value": "parties par milliard",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "ppb",
+        "ascii": "ppb",
+        "html": "ppb",
+        "latex": "\\mathrm{ppb}",
+        "id": "ppb",
+        "mathml": "<mi mathvariant=\"normal\">ppb</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:parts_per_billion"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "parts_per_billion",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq186",
+          "name": "mass fraction",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd85",
+        "name": "mass mole fraction",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:karat",
+      "unitsml_id": "u:karat",
+      "name": "karat",
+      "names": [
+        {
+          "value": "karat",
+          "lang": "en"
+        },
+        {
+          "value": "carat",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "kt",
+        "ascii": "kt",
+        "html": "kt",
+        "latex": "\\mathrm{kt}",
+        "id": "karat",
+        "mathml": "<mi mathvariant=\"normal\">kt</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:karat"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "karat",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq186",
+          "name": "mass fraction",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd85",
+        "name": "mass mole fraction",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:speed_of_light",
+      "unitsml_id": "u:speed_of_light",
+      "name": "speed of light",
+      "names": [
+        {
+          "value": "speed of light",
+          "lang": "en"
+        },
+        {
+          "value": "vitesse de la lumière",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "c",
+        "ascii": "c",
+        "html": "c",
+        "latex": "\\mathrm{c}",
+        "id": "speed_of_light",
+        "mathml": "<mi mathvariant=\"normal\">c</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:speed_of_light"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "speed_of_light",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq12",
+          "name": "velocity",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd11",
+        "name": "velocity",
+        "expression": "L·T-1",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          },
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": -1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:standard_gravity",
+      "unitsml_id": "u:standard_gravity",
+      "name": "standard gravity",
+      "names": [
+        {
+          "value": "standard gravity",
+          "lang": "en"
+        },
+        {
+          "value": "gravitation standard",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "g₀",
+        "ascii": "g₀",
+        "html": "g₀",
+        "latex": "\\mathrm{g₀}",
+        "id": "standard_gravity",
+        "mathml": "<mi mathvariant=\"normal\">g₀</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:standard_gravity"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "standard_gravity",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq49",
+          "name": "acceleration",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd28",
+        "name": "acceleration",
+        "expression": "L·T-2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          },
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": -2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "SI_derived_non-special",
+          "name": "SI-derived units non-special",
+          "short": "si-derived-nonspecial",
+          "acceptable": true
+        },
+        {
+          "id": "SI_compatible",
+          "name": "Units compatible with SI",
+          "short": "si-compatible",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:g_force",
+      "unitsml_id": "u:g_force",
+      "name": "g-force",
+      "names": [
+        {
+          "value": "g-force",
+          "lang": "en"
+        },
+        {
+          "value": "g",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "g",
+        "ascii": "g",
+        "html": "g",
+        "latex": "\\mathrm{g}",
+        "id": "g_force",
+        "mathml": "<mi mathvariant=\"normal\">g</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:g_force"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "g_force",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq49",
+          "name": "acceleration",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd28",
+        "name": "acceleration",
+        "expression": "L·T-2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          },
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": -2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:earth_radius",
+      "unitsml_id": "u:earth_radius",
+      "name": "Earth radius",
+      "names": [
+        {
+          "value": "Earth radius",
+          "lang": "en"
+        },
+        {
+          "value": "rayon terrestre",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "R⊕",
+        "ascii": "R⊕",
+        "html": "R⊕",
+        "latex": "\\mathrm{R⊕}",
+        "id": "earth_radius",
+        "mathml": "<mi mathvariant=\"normal\">R⊕</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:earth_radius"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "earth_radius",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:solar_radius",
+      "unitsml_id": "u:solar_radius",
+      "name": "solar radius",
+      "names": [
+        {
+          "value": "solar radius",
+          "lang": "en"
+        },
+        {
+          "value": "rayon solaire",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "R☉",
+        "ascii": "R☉",
+        "html": "R☉",
+        "latex": "\\mathrm{R☉}",
+        "id": "solar_radius",
+        "mathml": "<mi mathvariant=\"normal\">R☉</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:solar_radius"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "solar_radius",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq1",
+          "name": "length",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd1",
+        "name": "length",
+        "expression": "L",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:earth_mass",
+      "unitsml_id": "u:earth_mass",
+      "name": "Earth mass",
+      "names": [
+        {
+          "value": "Earth mass",
+          "lang": "en"
+        },
+        {
+          "value": "masse de la Terre",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "M⊕",
+        "ascii": "M⊕",
+        "html": "M⊕",
+        "latex": "\\mathrm{M⊕}",
+        "id": "earth_mass",
+        "mathml": "<mi mathvariant=\"normal\">M⊕</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:earth_mass"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "earth_mass",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq2",
+          "name": "mass",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd2",
+        "name": "mass",
+        "expression": "M",
+        "components": [
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:solar_mass",
+      "unitsml_id": "u:solar_mass",
+      "name": "solar mass",
+      "names": [
+        {
+          "value": "solar mass",
+          "lang": "en"
+        },
+        {
+          "value": "masse du Soleil",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "M☉",
+        "ascii": "M☉",
+        "html": "M☉",
+        "latex": "\\mathrm{M☉}",
+        "id": "solar_mass",
+        "mathml": "<mi mathvariant=\"normal\">M☉</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:solar_mass"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "solar_mass",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq2",
+          "name": "mass",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd2",
+        "name": "mass",
+        "expression": "M",
+        "components": [
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:solar_luminosity",
+      "unitsml_id": "u:solar_luminosity",
+      "name": "solar luminosity",
+      "names": [
+        {
+          "value": "solar luminosity",
+          "lang": "en"
+        },
+        {
+          "value": "luminosité solaire",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "L☉",
+        "ascii": "L☉",
+        "html": "L☉",
+        "latex": "\\mathrm{L☉}",
+        "id": "solar_luminosity",
+        "mathml": "<mi mathvariant=\"normal\">L☉</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:solar_luminosity"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "solar_luminosity",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq20",
+          "name": "power",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd16",
+        "name": "power",
+        "expression": "L2·M·T-3",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          },
+          {
+            "key": "mass",
+            "symbol": "M",
+            "power": 1
+          },
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": -3
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:acre",
+      "unitsml_id": "u:acre",
+      "name": "acre",
+      "names": [
+        {
+          "value": "acre",
+          "lang": "en"
+        },
+        {
+          "value": "acre",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "ac",
+        "ascii": "ac",
+        "html": "ac",
+        "latex": "\\mathrm{ac}",
+        "id": "acre",
+        "mathml": "<mi mathvariant=\"normal\">ac</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:acre"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "acre",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq8",
+          "name": "area",
+          "type": "derived"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd8",
+        "name": "area",
+        "expression": "L2",
+        "components": [
+          {
+            "key": "length",
+            "symbol": "L",
+            "power": 2
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_not_acceptable",
+          "name": "non-SI and not acceptable",
+          "short": "nonsi-unacceptable",
+          "acceptable": false
+        }
+      ],
+      "root_units": null
+    },
+    {
+      "id": "u:julian_year",
+      "unitsml_id": "u:julian_year",
+      "name": "Julian year",
+      "names": [
+        {
+          "value": "Julian year",
+          "lang": "en"
+        },
+        {
+          "value": "année julienne",
+          "lang": "fr"
+        }
+      ],
+      "symbols": {
+        "unicode": "a",
+        "ascii": "a",
+        "html": "a",
+        "latex": "\\mathrm{a}",
+        "id": "julian_year",
+        "mathml": "<mi mathvariant=\"normal\">a</mi>"
+      },
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "u:julian_year"
+        }
+      ],
+      "references": [
+        {
+          "type": "informative",
+          "authority": "cldr",
+          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+        }
+      ],
+      "short": "julian_year",
+      "root": true,
+      "composite": false,
+      "quantities": [
+        {
+          "id": "NISTq3",
+          "name": "time",
+          "type": "base"
+        }
+      ],
+      "dimension": {
+        "id": "NISTd3",
+        "name": "time",
+        "expression": "T",
+        "components": [
+          {
+            "key": "time",
+            "symbol": "T",
+            "power": 1
+          }
+        ],
+        "dimensionless": false
+      },
+      "scale": {
+        "id": "continuous_ratio",
+        "name": "continuous ratio scale"
+      },
+      "systems": [
+        {
+          "id": "non-SI_acceptable",
+          "name": "non-SI but acceptable",
+          "short": "nonsi-acceptable",
+          "acceptable": true
+        }
+      ],
+      "root_units": null
     }
   ],
   "quantities": [
@@ -34767,6 +39777,26 @@
         {
           "id": "NISTu1",
           "name": "metre",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
           "symbol": "m"
         },
         {
@@ -34928,9 +39958,64 @@
           "id": "NISTu84",
           "name": "yard",
           "symbol": "yd"
+        },
+        {
+          "id": "u:scandinavian_mile",
+          "name": "Scandinavian mile",
+          "symbol": "mil"
+        },
+        {
+          "id": "u:em",
+          "name": "em",
+          "symbol": "em"
+        },
+        {
+          "id": "u:jo",
+          "name": "jo",
+          "symbol": "丈"
+        },
+        {
+          "id": "u:ken",
+          "name": "ken",
+          "symbol": "間"
+        },
+        {
+          "id": "u:ri",
+          "name": "ri",
+          "symbol": "里"
+        },
+        {
+          "id": "u:rin",
+          "name": "rin",
+          "symbol": "厘"
+        },
+        {
+          "id": "u:shaku",
+          "name": "shaku",
+          "symbol": "尺"
+        },
+        {
+          "id": "u:sun",
+          "name": "sun",
+          "symbol": "寸"
+        },
+        {
+          "id": "u:shaku_cloth",
+          "name": "shaku (cloth)",
+          "symbol": "鯨尺"
+        },
+        {
+          "id": "u:earth_radius",
+          "name": "Earth radius",
+          "symbol": "R⊕"
+        },
+        {
+          "id": "u:solar_radius",
+          "name": "solar radius",
+          "symbol": "R☉"
         }
       ],
-      "unit_count": 33,
+      "unit_count": 48,
       "identifiers": [
         {
           "type": "nist",
@@ -35143,9 +40228,89 @@
           "id": "NISTu57",
           "name": "acre-foot (based on US survey foot)",
           "symbol": "ac·ft"
+        },
+        {
+          "id": "u:cup_jp",
+          "name": "Japanese cup",
+          "symbol": "カップ"
+        },
+        {
+          "id": "u:koku",
+          "name": "koku",
+          "symbol": "石"
+        },
+        {
+          "id": "u:kosaji",
+          "name": "kosaji",
+          "symbol": "小さじ"
+        },
+        {
+          "id": "u:osaji",
+          "name": "osaji",
+          "symbol": "大さじ"
+        },
+        {
+          "id": "u:sai",
+          "name": "sai",
+          "symbol": "才"
+        },
+        {
+          "id": "u:shaku_volume",
+          "name": "shaku",
+          "symbol": "勺"
+        },
+        {
+          "id": "u:to",
+          "name": "to",
+          "symbol": "斗"
+        },
+        {
+          "id": "u:imperial_cup",
+          "name": "imperial cup",
+          "symbol": "cup (UK)"
+        },
+        {
+          "id": "u:metric_cup",
+          "name": "metric cup",
+          "symbol": "cup (metric)"
+        },
+        {
+          "id": "u:metric_pint",
+          "name": "metric pint",
+          "symbol": "pt (metric)"
+        },
+        {
+          "id": "u:metric_fluid_ounce",
+          "name": "metric fluid ounce",
+          "symbol": "fl oz (metric)"
+        },
+        {
+          "id": "u:dessert_spoon",
+          "name": "dessert spoon",
+          "symbol": "dsp"
+        },
+        {
+          "id": "u:dessert_spoon_imperial",
+          "name": "imperial dessert spoon",
+          "symbol": "dsp (UK)"
+        },
+        {
+          "id": "u:drop",
+          "name": "drop",
+          "symbol": "drop"
+        },
+        {
+          "id": "u:jigger",
+          "name": "jigger",
+          "symbol": "jigger"
+        },
+        {
+          "id": "u:pinch",
+          "name": "pinch",
+          "symbol": "pinch"
         }
       ],
-      "unit_count": 32,
+      "unit_count": 48,
       "identifiers": [
         {
           "type": "nist",
@@ -35199,9 +40364,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35250,9 +40435,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35295,9 +40500,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35346,9 +40571,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35397,9 +40642,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35448,9 +40713,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -35664,10 +40949,20 @@
         {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "″"
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1960",
+          "name": "second (1960)",
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1967",
+          "name": "second (1967)",
+          "symbol": "s"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 3,
       "identifiers": [
         {
           "type": "nist",
@@ -35775,10 +41070,20 @@
         {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "″"
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1960",
+          "name": "second (1960)",
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1967",
+          "name": "second (1967)",
+          "symbol": "s"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 3,
       "identifiers": [
         {
           "type": "nist",
@@ -35967,9 +41272,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -36201,6 +41526,76 @@
       "references": []
     },
     {
+      "id": "q:loudness_level",
+      "unitsml_id": "q:loudness_level",
+      "name": "loudness level",
+      "names": [
+        {
+          "value": "loudness level",
+          "lang": "en"
+        }
+      ],
+      "short": "loudness_level",
+      "type": "derived",
+      "dimension": {
+        "id": "NISTd83",
+        "name": "level of field quantity",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "units": [
+        {
+          "id": "u:phon",
+          "name": "phon",
+          "symbol": "phon"
+        }
+      ],
+      "unit_count": 1,
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "q:loudness_level"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "q:loudness",
+      "unitsml_id": "q:loudness",
+      "name": "loudness",
+      "names": [
+        {
+          "value": "loudness",
+          "lang": "en"
+        }
+      ],
+      "short": "loudness",
+      "type": "derived",
+      "dimension": {
+        "id": "NISTd80",
+        "name": "ratio quantity",
+        "expression": "1",
+        "components": [],
+        "dimensionless": true
+      },
+      "units": [
+        {
+          "id": "u:sone",
+          "name": "sone",
+          "symbol": "sone"
+        }
+      ],
+      "unit_count": 1,
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "q:loudness"
+        }
+      ],
+      "references": []
+    },
+    {
       "id": "NISTq119",
       "unitsml_id": "q:level_of_a_power_quantity",
       "name": "level of a power quantity",
@@ -36306,7 +41701,7 @@
         {
           "id": "NISTu110",
           "name": "mile per hour",
-          "symbol": "mi·h⁻¹"
+          "symbol": "mph"
         },
         {
           "id": "NISTu111",
@@ -36337,9 +41732,14 @@
           "id": "NISTu294",
           "name": "atomic unit of velocity",
           "symbol": "𝑎₀𝐸ₕ/ℏ"
+        },
+        {
+          "id": "u:speed_of_light",
+          "name": "speed of light",
+          "symbol": "c"
         }
       ],
-      "unit_count": 11,
+      "unit_count": 12,
       "identifiers": [
         {
           "type": "nist",
@@ -38076,14 +43476,14 @@
       },
       "units": [
         {
+          "id": "NISTu168",
+          "name": "cubic inch",
+          "symbol": "in³"
+        },
+        {
           "id": "NISTu1e3/1",
           "name": "cubic meter",
           "symbol": "m³"
-        },
-        {
-          "id": "NISTu209",
-          "name": "inch cubed",
-          "symbol": "in³"
         }
       ],
       "unit_count": 2,
@@ -39871,6 +45271,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -39881,7 +45286,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 18,
+      "unit_count": 19,
       "identifiers": [
         {
           "type": "nist",
@@ -40490,6 +45895,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -40500,7 +45910,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 13,
+      "unit_count": 14,
       "identifiers": [
         {
           "type": "nist",
@@ -40728,6 +46138,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -40738,7 +46153,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 12,
+      "unit_count": 13,
       "identifiers": [
         {
           "type": "nist",
@@ -40844,6 +46259,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -40854,7 +46274,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 12,
+      "unit_count": 13,
       "identifiers": [
         {
           "type": "nist",
@@ -41043,9 +46463,34 @@
           "id": "NISTu400",
           "name": "parts per million",
           "symbol": "ppm"
+        },
+        {
+          "id": "u:percent",
+          "name": "percent",
+          "symbol": "%"
+        },
+        {
+          "id": "u:permille",
+          "name": "permille",
+          "symbol": "‰"
+        },
+        {
+          "id": "u:permyriad",
+          "name": "permyriad",
+          "symbol": "‱"
+        },
+        {
+          "id": "u:parts_per_billion",
+          "name": "parts per billion",
+          "symbol": "ppb"
+        },
+        {
+          "id": "u:karat",
+          "name": "karat",
+          "symbol": "kt"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 6,
       "identifiers": [
         {
           "type": "nist",
@@ -41335,6 +46780,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -41345,7 +46795,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 17,
+      "unit_count": 18,
       "identifiers": [
         {
           "type": "nist",
@@ -41578,9 +47028,14 @@
           "id": "NISTu5",
           "name": "kelvin",
           "symbol": "°K"
+        },
+        {
+          "id": "u:kelvin_1967",
+          "name": "kelvin (1967)",
+          "symbol": "°K"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 2,
       "identifiers": [
         {
           "type": "nist",
@@ -41753,9 +47208,14 @@
           "id": "NISTu5",
           "name": "kelvin",
           "symbol": "°K"
+        },
+        {
+          "id": "u:kelvin_1967",
+          "name": "kelvin (1967)",
+          "symbol": "°K"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 2,
       "identifiers": [
         {
           "type": "nist",
@@ -41984,6 +47444,11 @@
           "symbol": "kg"
         },
         {
+          "id": "u:kilogram_1901",
+          "name": "kilogram (1901)",
+          "symbol": "kg"
+        },
+        {
           "id": "NISTu201",
           "name": "pound (avoirdupois)",
           "symbol": "lb"
@@ -42097,9 +47562,29 @@
           "id": "NISTu88",
           "name": "tonne",
           "symbol": "t"
+        },
+        {
+          "id": "u:stone",
+          "name": "stone",
+          "symbol": "st"
+        },
+        {
+          "id": "u:fun",
+          "name": "fun",
+          "symbol": "分"
+        },
+        {
+          "id": "u:earth_mass",
+          "name": "Earth mass",
+          "symbol": "M⊕"
+        },
+        {
+          "id": "u:solar_mass",
+          "name": "solar mass",
+          "symbol": "M☉"
         }
       ],
-      "unit_count": 25,
+      "unit_count": 30,
       "identifiers": [
         {
           "type": "nist",
@@ -42237,9 +47722,14 @@
           "id": "NISTu89",
           "name": "erg per second",
           "symbol": "erg·s⁻¹"
+        },
+        {
+          "id": "u:solar_luminosity",
+          "name": "solar luminosity",
+          "symbol": "L☉"
         }
       ],
-      "unit_count": 15,
+      "unit_count": 16,
       "identifiers": [
         {
           "type": "nist",
@@ -43205,7 +48695,7 @@
         {
           "id": "NISTu106",
           "name": "year (365 days)",
-          "symbol": "a"
+          "symbol": "a₃₆₅"
         },
         {
           "id": "NISTu245",
@@ -43220,17 +48710,27 @@
         {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "″"
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1960",
+          "name": "second (1960)",
+          "symbol": "s"
+        },
+        {
+          "id": "u:second_1967",
+          "name": "second (1967)",
+          "symbol": "s"
         },
         {
           "id": "NISTu338",
           "name": "year, tropical",
-          "symbol": "a"
+          "symbol": "aₜ"
         },
         {
           "id": "NISTu339",
           "name": "year, sidereal",
-          "symbol": "a"
+          "symbol": "a{sidereal}"
         },
         {
           "id": "NISTu340",
@@ -43260,7 +48760,7 @@
         {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "′"
+          "symbol": "min"
         },
         {
           "id": "NISTu37",
@@ -43271,9 +48771,29 @@
           "id": "NISTu38",
           "name": "day",
           "symbol": "d"
+        },
+        {
+          "id": "u:week",
+          "name": "week",
+          "symbol": "wk"
+        },
+        {
+          "id": "u:fortnight",
+          "name": "fortnight",
+          "symbol": "fn"
+        },
+        {
+          "id": "u:century",
+          "name": "century",
+          "symbol": "c."
+        },
+        {
+          "id": "u:julian_year",
+          "name": "Julian year",
+          "symbol": "a"
         }
       ],
-      "unit_count": 14,
+      "unit_count": 20,
       "identifiers": [
         {
           "type": "nist",
@@ -44023,6 +49543,11 @@
           "symbol": "A"
         },
         {
+          "id": "u:ampere_1948",
+          "name": "ampere (1948)",
+          "symbol": "A"
+        },
+        {
           "id": "NISTu47",
           "name": "abampere",
           "symbol": "abA"
@@ -44033,7 +49558,7 @@
           "symbol": "Bi"
         }
       ],
-      "unit_count": 4,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -44525,6 +50050,26 @@
           "symbol": "m"
         },
         {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
+        },
+        {
           "id": "NISTu122",
           "name": "micron",
           "symbol": "μ"
@@ -44580,7 +50125,7 @@
           "symbol": "yd"
         }
       ],
-      "unit_count": 12,
+      "unit_count": 16,
       "identifiers": [
         {
           "type": "nist",
@@ -44648,9 +50193,19 @@
           "id": "NISTu167",
           "name": "foot per second squared",
           "symbol": "ft/s²"
+        },
+        {
+          "id": "u:standard_gravity",
+          "name": "standard gravity",
+          "symbol": "g₀"
+        },
+        {
+          "id": "u:g_force",
+          "name": "g-force",
+          "symbol": "g"
         }
       ],
-      "unit_count": 3,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -44713,9 +50268,14 @@
           "id": "NISTu5",
           "name": "kelvin",
           "symbol": "°K"
+        },
+        {
+          "id": "u:kelvin_1967",
+          "name": "kelvin (1967)",
+          "symbol": "°K"
         }
       ],
-      "unit_count": 2,
+      "unit_count": 3,
       "identifiers": [
         {
           "type": "nist",
@@ -45489,9 +51049,14 @@
           "id": "NISTu6",
           "name": "mole",
           "symbol": "mol"
+        },
+        {
+          "id": "u:mole_1971",
+          "name": "mole (1971)",
+          "symbol": "mol"
         }
       ],
-      "unit_count": 2,
+      "unit_count": 3,
       "identifiers": [
         {
           "type": "nist",
@@ -46269,9 +51834,24 @@
           "id": "NISTu7",
           "name": "candela",
           "symbol": "cd"
+        },
+        {
+          "id": "u:candela_1948",
+          "name": "candela (1948)",
+          "symbol": "cd"
+        },
+        {
+          "id": "u:candela_1967",
+          "name": "candela (1967)",
+          "symbol": "cd"
+        },
+        {
+          "id": "u:candela_1979",
+          "name": "candela (1979)",
+          "symbol": "cd"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 4,
       "identifiers": [
         {
           "type": "nist",
@@ -46892,6 +52472,11 @@
           "symbol": "kcal_th"
         },
         {
+          "id": "u:mean_kg_calorie",
+          "name": "kilocalorie (mean)",
+          "symbol": "kcal"
+        },
+        {
           "id": "NISTu65",
           "name": "kilowatt hour",
           "symbol": "kW·h"
@@ -46902,7 +52487,7 @@
           "symbol": "W·h"
         }
       ],
-      "unit_count": 12,
+      "unit_count": 13,
       "identifiers": [
         {
           "type": "nist",
@@ -47122,9 +52707,34 @@
           "id": "NISTu46",
           "name": "square inch",
           "symbol": "in²"
+        },
+        {
+          "id": "u:dunam",
+          "name": "dunam",
+          "symbol": "dunam"
+        },
+        {
+          "id": "u:bu",
+          "name": "bu",
+          "symbol": "歩"
+        },
+        {
+          "id": "u:cho",
+          "name": "cho",
+          "symbol": "町"
+        },
+        {
+          "id": "u:se",
+          "name": "se",
+          "symbol": "畝"
+        },
+        {
+          "id": "u:acre",
+          "name": "acre",
+          "symbol": "ac"
         }
       ],
-      "unit_count": 10,
+      "unit_count": 15,
       "identifiers": [
         {
           "type": "nist",
@@ -47815,9 +53425,14 @@
           "id": "NISTu9",
           "name": "radian",
           "symbol": "rad"
+        },
+        {
+          "id": "u:revolution",
+          "name": "revolution",
+          "symbol": "rev"
         }
       ],
-      "unit_count": 6,
+      "unit_count": 7,
       "identifiers": [
         {
           "type": "nist",
@@ -48144,9 +53759,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -48195,9 +53830,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -48246,9 +53901,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -48297,9 +53972,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -48348,9 +54043,29 @@
           "id": "NISTu1",
           "name": "metre",
           "symbol": "m"
+        },
+        {
+          "id": "u:meter_1889",
+          "name": "metre (1889)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1927",
+          "name": "metre (1927)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1960",
+          "name": "metre (1960)",
+          "symbol": "m"
+        },
+        {
+          "id": "u:meter_1983",
+          "name": "metre (1983)",
+          "symbol": "m"
         }
       ],
-      "unit_count": 1,
+      "unit_count": 5,
       "identifiers": [
         {
           "type": "nist",
@@ -48368,6 +54083,35 @@
           "uri": "http://qudt.org/vocab/quantitykind/RadialDistance"
         }
       ]
+    },
+    {
+      "id": "q:monetary_value",
+      "unitsml_id": "q:monetary_value",
+      "name": "monetary value",
+      "names": [
+        {
+          "value": "monetary value",
+          "lang": "en"
+        }
+      ],
+      "short": "monetary_value",
+      "type": "base",
+      "dimension": {
+        "id": "d:currency",
+        "name": "currency",
+        "expression": "—",
+        "components": [],
+        "dimensionless": false
+      },
+      "units": [],
+      "unit_count": 0,
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "q:monetary_value"
+        }
+      ],
+      "references": []
     }
   ],
   "dimensions": [
@@ -52819,6 +58563,10 @@
           "name": "rotation"
         },
         {
+          "id": "q:loudness",
+          "name": "loudness"
+        },
+        {
           "id": "NISTq125",
           "name": "relative mass density"
         },
@@ -52894,6 +58642,10 @@
         {
           "id": "NISTq118",
           "name": "level of a field quantity"
+        },
+        {
+          "id": "q:loudness_level",
+          "name": "loudness level"
         }
       ],
       "identifiers": [
@@ -53281,6 +59033,33 @@
           "uri": "http://qudt.org/vocab/dimensionvector/A0E0L-2I0M0H0T0D0"
         }
       ]
+    },
+    {
+      "id": "d:currency",
+      "unitsml_id": "d:currency",
+      "name": "currency",
+      "names": [
+        {
+          "value": "currency",
+          "lang": "en"
+        }
+      ],
+      "expression": "—",
+      "dimensionless": false,
+      "components": [],
+      "quantities": [
+        {
+          "id": "q:monetary_value",
+          "name": "monetary value"
+        }
+      ],
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "d:currency"
+        }
+      ],
+      "references": []
     }
   ],
   "prefixes": [
@@ -54139,7 +59918,13 @@
       "base": 10,
       "power": 2,
       "value": 100,
-      "units": [],
+      "units": [
+        {
+          "id": "NISTu230",
+          "name": "hundredweight (short, 100 lb)",
+          "symbol": "cwt (US)"
+        }
+      ],
       "identifiers": [
         {
           "type": "nist",
@@ -54400,11 +60185,6 @@
           "symbol": "S"
         },
         {
-          "id": "NISTu196",
-          "name": "gram-force",
-          "symbol": "gf"
-        },
-        {
           "id": "NISTu1e3/1.u27p10'3",
           "name": "cubic meter per kilogram",
           "symbol": "m³·kg"
@@ -54412,6 +60192,11 @@
         {
           "id": "NISTu2",
           "name": "kilogram",
+          "symbol": "kg"
+        },
+        {
+          "id": "u:kilogram_1901",
+          "name": "kilogram (1901)",
           "symbol": "kg"
         },
         {
@@ -54488,6 +60273,11 @@
           "id": "NISTu72",
           "name": "kilogram-force",
           "symbol": "kgf"
+        },
+        {
+          "id": "NISTu73",
+          "name": "kilopond",
+          "symbol": "kp"
         },
         {
           "id": "NISTu75",
@@ -54995,7 +60785,7 @@
       "description": [
         "A measurement scale with continuous values and a true zero point, allowing for ratio comparisons"
       ],
-      "unit_count": 367,
+      "unit_count": 431,
       "identifiers": [
         {
           "type": "unitsml",
@@ -55073,7 +60863,7 @@
       "description": [
         "A logarithmic scale used for field quantities that uses natural logarithms"
       ],
-      "unit_count": 2,
+      "unit_count": 3,
       "identifiers": [
         {
           "type": "unitsml",
@@ -55119,7 +60909,7 @@
       "name": "SI base units",
       "short": "si-base",
       "acceptable": true,
-      "unit_count": 8,
+      "unit_count": 21,
       "identifiers": [
         {
           "type": "nist",
@@ -55138,7 +60928,7 @@
       "name": "Units compatible with SI",
       "short": "si-compatible",
       "acceptable": true,
-      "unit_count": 88,
+      "unit_count": 108,
       "identifiers": [
         {
           "type": "nist",
@@ -55157,7 +60947,7 @@
       "name": "SI-derived units non-special",
       "short": "si-derived-nonspecial",
       "acceptable": true,
-      "unit_count": 58,
+      "unit_count": 65,
       "identifiers": [
         {
           "type": "nist",
@@ -55195,7 +60985,7 @@
       "name": "non-SI but acceptable",
       "short": "nonsi-acceptable",
       "acceptable": true,
-      "unit_count": 33,
+      "unit_count": 35,
       "identifiers": [
         {
           "type": "nist",
@@ -55233,7 +61023,7 @@
       "name": "non-SI and not acceptable",
       "short": "nonsi-unacceptable",
       "acceptable": false,
-      "unit_count": 259,
+      "unit_count": 302,
       "identifiers": [
         {
           "type": "nist",
@@ -55242,6 +61032,21 @@
         {
           "type": "unitsml",
           "id": "us:nonsi-unacceptable"
+        }
+      ],
+      "base_units": []
+    },
+    {
+      "id": "us:iso-4217",
+      "unitsml_id": "us:iso-4217",
+      "name": "ISO 4217 currency codes",
+      "short": "iso-4217",
+      "acceptable": false,
+      "unit_count": 0,
+      "identifiers": [
+        {
+          "type": "unitsml",
+          "id": "us:iso-4217"
         }
       ],
       "base_units": []

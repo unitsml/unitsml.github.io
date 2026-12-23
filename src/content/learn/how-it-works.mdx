@@ -20,7 +20,7 @@ UnitsML operates across three layers:
   <div class="layer-card layer-db">
     <span class="layer-num">2</span>
     <h3>UnitsDB</h3>
-    <p>A pre-built database of 964 commonly used units, quantities, dimensions, prefixes, scales, and systems. Provides ready-to-use definitions with cross-references to BIPM, UCUM, and QUDT.</p>
+    <p>A pre-built database of @@unitsdb.total@@ commonly used units, quantities, dimensions, prefixes, scales, and systems. Provides ready-to-use definitions with cross-references to BIPM, UCUM, and QUDT.</p>
   </div>
   <div class="layer-card layer-integration">
     <span class="layer-num">3</span>
@@ -165,12 +165,12 @@ While the UnitsML data model tells you *how* to define a unit, **UnitsDB** provi
 
 | Entity type | Count | Description |
 |------------|-------|-------------|
-| Units | 380+ | SI base, SI derived, non-SI units |
-| Quantities | 199 | Measurable properties |
-| Dimensions | 92 | SI base quantity dimensional representations |
-| Prefixes | 33 | SI decimal and binary prefixes (from BIPM SI Brochure) |
-| Scales | 5 | Measurement scale types |
-| Unit Systems | 7 | SI, non-SI acceptable, etc. |
+| Units | @@unitsdb.units@@ | SI base, SI derived, non-SI units |
+| Quantities | @@unitsdb.quantities@@ | Measurable properties |
+| Dimensions | @@unitsdb.dimensions@@ | SI base quantity dimensional representations |
+| Prefixes | @@unitsdb.prefixes@@ | SI decimal and binary prefixes (from BIPM SI Brochure) |
+| Scales | @@unitsdb.scales@@ | Measurement scale types |
+| Unit Systems | @@unitsdb.unit_systems@@ | SI, non-SI acceptable, etc. |
 
 Browse all entries interactively at the [UnitsDB browser](/unitsdb/).
 
@@ -446,8 +446,8 @@ The [unitsml-ruby](/software/unitsml-ruby) library parses unit expressions (like
 - **UnitsML XML** — the semantic definition with dimension references
 
 ```ruby
-# Parse a unit expression and generate MathML
-formula = Unitsml.parse("kg*m^2*s^-3*A^-1")
+# Parse a UnitsML expression and generate MathML
+formula = Unitsml.parse("unitsml(kg*m^2*s^-3*A^-1)")
 mathml = formula.to_mathml
 # Produces MathML for the volt: kg·m²·s⁻³·A⁻¹
 ```

@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { onMounted, onBeforeUnmount, ref } from 'vue'
+import unitsdbStats from '../../data/unitsdb/stats.json'
 
-const POOL = ['m', 'kg', 's', 'A', 'K', 'mol', 'cd', 'N', 'J', 'W', 'Pa', 'Hz', 'V', 'Ω', 'C', 'F', 'S', 'Wb', 'T', 'H', 'lm', 'lx', 'L', 'M', 'T', 'I', 'Θ', 'N', 'J']
+const unitsdb = unitsdbStats.stats
+
+const POOL =['m', 'kg', 's', 'A', 'K', 'mol', 'cd', 'N', 'J', 'W', 'Pa', 'Hz', 'V', 'Ω', 'C', 'F', 'S', 'Wb', 'T', 'H', 'lm', 'lx', 'L', 'M', 'T', 'I', 'Θ', 'N', 'J']
 
 // Official BIPM SI Brochure colors for the 7 SI base units/quantities
 // (si-circle-units_*.svg from metanorma-bipm)
@@ -649,7 +652,7 @@ function defineTriggers() {
   }
   TRIGGERS['unitsdb'] = () => {
     unitCascade(0.8)
-    markDiscovered('word-unitsdb', '"unitsdb"', '380+ units, 199 quantities, 92 dimensions.')
+    markDiscovered('word-unitsdb', '"unitsdb"', `${unitsdb.units} units, ${unitsdb.quantities} quantities, ${unitsdb.dimensions} dimensions.`)
   }
   TRIGGERS['si'] = () => {
     unitCascade(0.8)

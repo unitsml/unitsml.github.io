@@ -230,13 +230,13 @@ Link a unit to multiple external code systems:
 
 ## Working with UnitsDB
 
-UnitsDB provides authoritative definitions for over 380 units and 180 quantities — a comprehensive, schema-validated database of scientific units of measure. You can use UnitsDB data instead of defining units from scratch.
+UnitsDB provides authoritative definitions for @@unitsdb.units@@ units and @@unitsdb.quantities@@ quantities — a comprehensive, schema-validated database of scientific units of measure. You can use UnitsDB data instead of defining units from scratch.
 
 ### Accessing UnitsDB
 
 - **Interactive browser**: [UnitsDB](https://www.unitsdb.org/) — search, browse, and download entities as JSON-LD
-- **JSON index**: [`/unitsdb/index.json`](https://www.unitsdb.org/index.json) — machine-readable index of all 964 entries
-- **Programmatic**: [unitsml-ruby](/software/unitsml-ruby) — Ruby gem for querying UnitsDB
+- **JSON index**: [`/unitsdb/index.json`](https://www.unitsdb.org/index.json) — machine-readable index of all @@unitsdb.total@@ entries
+- **Programmatic**: [unitsdb-ruby](/software/unitsdb-ruby) — Ruby gem for querying UnitsDB
 - **Raw data**: [GitHub](https://github.com/unitsml/unitsdb) — YAML source files and schemas
 
 ### Using UnitsDB definitions
@@ -260,19 +260,28 @@ UnitsDB entries use systematic IDs (e.g., `NISTu1` for meter). You can reference
 ```ruby
 require 'unitsml'
 
-# Look up a unit by identifier
-unit = Unitsml::Units.find("m")
-puts unit.name        # => "metre"
-puts unit.symbol      # => "m"
+# Parse a UnitsML expression into a Formula
+formula = Unitsml.parse("unitsml(m/s^2)")
 
-# Query units by quantity
-length_units = Unitsml::Units.by_quantity("length")
-length_units.map(&:symbol)
-# => ["m", "km", "cm", "mm", "in", "ft", ...]
+formula.to_mathml   # MathML representation
+formula.to_latex    # LaTeX representation
+formula.to_unicode  # Unicode text
+formula.to_xml      # UnitsML XML
+```
 
-# Access conversion factors
-unit = Unitsml::Units.find("km")
-puts unit.conversion_to("m")  # => 1000
+### Ruby (unitsdb-ruby)
+
+```ruby
+require 'unitsdb'
+
+db = Unitsdb.database
+
+# Look up a unit by identifier or symbol
+unit = db.get_by_id(id: "NISTu1")
+units = db.find_by_symbol("m")
+
+# Search names, identifiers, and descriptions
+results = db.search(text: "meter")
 ```
 
 ### XML processing (any language)

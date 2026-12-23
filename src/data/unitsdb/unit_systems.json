@@ -5,7 +5,7 @@
     "name": "SI base units",
     "short": "si-base",
     "acceptable": true,
-    "unit_count": 8,
+    "unit_count": 21,
     "identifiers": [
       {
         "type": "nist",
@@ -24,7 +24,7 @@
     "name": "Units compatible with SI",
     "short": "si-compatible",
     "acceptable": true,
-    "unit_count": 88,
+    "unit_count": 108,
     "identifiers": [
       {
         "type": "nist",
@@ -43,7 +43,7 @@
     "name": "SI-derived units non-special",
     "short": "si-derived-nonspecial",
     "acceptable": true,
-    "unit_count": 58,
+    "unit_count": 65,
     "identifiers": [
       {
         "type": "nist",
@@ -81,7 +81,7 @@
     "name": "non-SI but acceptable",
     "short": "nonsi-acceptable",
     "acceptable": true,
-    "unit_count": 33,
+    "unit_count": 35,
     "identifiers": [
       {
         "type": "nist",
@@ -119,7 +119,7 @@
     "name": "non-SI and not acceptable",
     "short": "nonsi-unacceptable",
     "acceptable": false,
-    "unit_count": 259,
+    "unit_count": 302,
     "identifiers": [
       {
         "type": "nist",
@@ -128,6 +128,21 @@
       {
         "type": "unitsml",
         "id": "us:nonsi-unacceptable"
+      }
+    ],
+    "base_units": []
+  },
+  {
+    "id": "us:iso-4217",
+    "unitsml_id": "us:iso-4217",
+    "name": "ISO 4217 currency codes",
+    "short": "iso-4217",
+    "acceptable": false,
+    "unit_count": 0,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "us:iso-4217"
       }
     ],
     "base_units": []

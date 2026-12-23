@@ -1,6 +1,7 @@
 ---
 import Nav from '@components/Nav.astro';
 import Footer from '@components/Footer.astro';
+import SiteHead from '@components/SiteHead.astro';
 import '../styles/tailwind.css';
 import '../styles/global.css';
 
@@ -9,37 +10,60 @@ interface Props {
   description?: string;
   sidebarTitle?: string;
   sidebarItems?: Array<{ text: string; link: string }>;
+  type?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  noindex?: boolean;
+  /** When false the page is excluded from Pagefind indexing. */
+  indexable?: boolean;
 }
 
-const { title, description, sidebarTitle = 'On this page', sidebarItems = [] } = Astro.props;
+const {
+  title,
+  description,
+  sidebarTitle = 'On this page',
+  sidebarItems = [],
+  type = 'website',
+  jsonLd,
+  noindex = false,
+  indexable = true,
+} = Astro.props;
 ---
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title}</title>
-  {description && <meta name="description" content={description} />}
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#2d2c69" />
+  <SiteHead title={title} description={description} type={type} jsonLd={jsonLd} noindex={noindex} />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <Nav />
   <div class="content-layout">
+    {sidebarItems.length > 0 && (
+      <details class="content-sidebar-mobile">
+        <summary>{sidebarTitle}</summary>
+        <nav class="sidebar-nav" aria-label={sidebarTitle}>
+          {sidebarItems.map(item => (
+            <a href={item.link} class="sidebar-link">{item.text}</a>
+          ))}
+        </nav>
+      </details>
+    )}
     <aside class="content-sidebar">
       <div class="sidebar-group">
         <span class="sidebar-title">{sidebarTitle}</span>
-        <nav class="sidebar-nav">
+        <nav class="sidebar-nav" aria-label={sidebarTitle}>
           {sidebarItems.map(item => (
             <a href={item.link} class="sidebar-link">{item.text}</a>
           ))}
         </nav>
       </div>
     </aside>
-    <main class="content-main">
+    <main
+      id="main-content"
+      class="content-main"
+      tabindex="-1"
+      {...(indexable ? { 'data-pagefind-body': '' } : { 'data-pagefind-ignore': '' })}
+    >
       <slot />
     </main>
     <aside class="content-toc">
@@ -153,6 +177,11 @@ const { title, description, sidebarTitle = 'On this page', sidebarItems = [] } =
   .content-sidebar {
     padding: 2.5rem 0;
     border-right: 1px solid var(--vp-c-divider);
+  }
+
+  /* Mobile-only collapsible sidebar (the desktop aside is hidden ≤768px) */
+  .content-sidebar-mobile {
+    display: none;
   }
 
   .sidebar-group {
@@ -383,6 +412,24 @@ const { title, description, sidebarTitle = 'On this page', sidebarItems = [] } =
     }
     .content-sidebar {
       display: none;
+    }
+    .content-sidebar-mobile {
+      display: block;
+      margin-top: 1rem;
+      border: 1px solid var(--vp-c-divider);
+      border-radius: 10px;
+      background: var(--vp-c-bg-soft);
+    }
+    .content-sidebar-mobile summary {
+      padding: 0.75rem 1rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--vp-c-text-1);
+      cursor: pointer;
+      list-style-position: inside;
+    }
+    .content-sidebar-mobile .sidebar-nav {
+      padding: 0 0.75rem 0.75rem;
     }
   }
 </style>

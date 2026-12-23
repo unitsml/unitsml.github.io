@@ -1,27 +1,21 @@
 # UnitsML.org UX Improvement Plan
 
-Prioritized list of UX, animation, and information architecture improvements.
+Improvement tracks for the **Astro 7 + Vue islands + Tailwind 4 + Pagefind** site
+(see `CLAUDE.md` for architecture and commands). The original VitePress-era
+drafts were rewritten after the Astro migration landed; each track below records
+what is implemented and where.
 
-## Priority Order
+## Tracks
 
-| # | Plan | Impact | Effort |
-|---|------|--------|--------|
-| 01 | [Hero Polish](01-hero-polish.md) | High | Medium |
-| 02 | [Homepage Section Reduction](02-homepage-section-reduction.md) | High | Medium |
-| 03 | [Navigation & IA](03-navigation-restructure.md) | Medium | Low |
-| 04 | [UnitsDB Browser UX](04-unitsdb-browser-ux.md) | High | Medium |
-| 05 | [Interactivity & Animation](05-interactivity-animation.md) | Medium | Medium |
-| 06 | [Content Pages Polish](06-content-pages-polish.md) | Medium | High |
-| 07 | [Dark Mode & Accessibility](07-dark-mode-polish.md) | Medium | Low |
-
-## Recommended execution order
-
-1. **01 + 02** together (hero + section reduction) — these are tightly coupled; the hero CTA change affects what sections remain
-2. **07** (dark mode + a11y) — quick wins, can be done independently
-3. **03** (nav) — small config changes
-4. **04** (UnitsDB browser) — high user-facing impact
-5. **05** (animation) — layer on top of the structural changes
-6. **06** (content pages) — largest scope, do last
+| # | Track | Status | Where |
+|---|-------|--------|-------|
+| 01 | [Hero Polish](01-hero-polish.md) | Implemented | `src/components/islands/HomePage.vue` |
+| 02 | [Homepage Section Reduction](02-homepage-section-reduction.md) | Implemented | `src/components/islands/HomePage.vue` |
+| 03 | [Navigation & IA](03-navigation-restructure.md) | Implemented | `src/components/Nav.astro`, `src/layouts/ContentLayout.astro`, `src/pages/*` |
+| 04 | [UnitsDB Browser UX](04-unitsdb-browser-ux.md) | Superseded | browser now lives at unitsdb.org; `/unitsdb/*` redirects |
+| 05 | [Interactivity & Animation](05-interactivity-animation.md) | Mostly implemented | `HomePage.vue`, `EcosystemDiagram.vue`, `global.css` |
+| 06 | [Content Pages Polish](06-content-pages-polish.md) | Partially implemented | `src/content/**`, `src/pages/**` |
+| 07 | [Dark Mode & Accessibility](07-dark-mode-polish.md) | Implemented | `src/styles/*.css`, `Nav.astro`, layouts |
 
 ## Key principle
 

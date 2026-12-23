@@ -174,7 +174,7 @@ UnitsDB is a comprehensive database of scientific units of measure, originally d
 - **Non-SI units** acceptable for use with SI (litre, hour, day, electronvolt, etc.)
 - **Non-SI units** from other systems (inch, foot, pound, BTU, etc.)
 - **Prefixes** — all SI prefixes and binary prefixes
-- **Quantities** — over 180 quantities with unit associations
+- **Quantities** — @@unitsdb.quantities@@ quantities with unit associations
 - **Conversion factors** between units
 
 Browse the full interactive database at [www.unitsdb.org](https://www.unitsdb.org/). The [unitsml-ruby](/software/unitsml-ruby) gem provides programmatic access.
