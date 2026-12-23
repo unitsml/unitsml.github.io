@@ -1,22 +1,81 @@
 /**
- * Generate enriched UnitsDB index.json and JSON-LD files from YAML source.
+ * Generate UnitsDB JSON (index, per-type, stats) and JSON-LD from the pinned
+ * UnitsDB YAML release.
  *
- * Usage: npx tsx scripts/generate-unitsdb.ts
+ * Usage: npm run generate:unitsdb
  *
- * Reads from:  ../unitsdb/*.yaml
- * Writes to:   public/unitsdb/
+ * Source:  UnitsDB release tag pinned below (downloaded from GitHub and cached
+ *          under node_modules/.cache/unitsdb/<ref>/). Set UNITSDB_SOURCE_DIR to
+ *          a local unpacked unitsdb checkout for development; the output is
+ *          deterministic for a given ref so rebuilds are reproducible.
+ * Writes:  src/data/unitsdb/ (the single location read by the site)
+ *
+ * The JSON/JSON-LD files are also served publicly at /unitsdb/* by
+ * src/pages/unitsdb/[asset].ts, which reads the same directory.
  */
 
 import * as fs from 'node:fs'
 import * as path from 'node:path'
+import { execFileSync } from 'node:child_process'
 import * as yaml from 'js-yaml'
+
+// ── Pinned source ──
+
+const PINNED_REF = process.env.UNITSDB_REF || 'v2.2.7'
+const PINNED_VERSION = PINNED_REF.replace(/^v/, '')
 
 // ── Paths ──
 
 const SCRIPT_DIR = path.dirname(new URL(import.meta.url).pathname)
 const SITE_ROOT = path.resolve(SCRIPT_DIR, '..')
-const DB_PATH = path.resolve(SITE_ROOT, '..', 'unitsdb')
-const OUT_PATH = path.resolve(SITE_ROOT, 'public', 'unitsdb')
+const OUT_PATH = path.resolve(SITE_ROOT, 'src', 'data', 'unitsdb')
+const CACHE_ROOT = path.resolve(SITE_ROOT, 'node_modules', '.cache', 'unitsdb')
+const REQUIRED_YAML = ['units', 'quantities', 'dimensions', 'prefixes', 'scales', 'unit_systems']
+
+function assertSourceDir(dir: string): void {
+  for (const name of REQUIRED_YAML) {
+    if (!fs.existsSync(path.join(dir, `${name}.yaml`))) {
+      throw new Error(`UnitsDB source ${dir} is missing ${name}.yaml`)
+    }
+  }
+}
+
+async function resolveSourceDir(): Promise<string> {
+  const override = process.env.UNITSDB_SOURCE_DIR
+  if (override) {
+    const dir = path.resolve(override)
+    assertSourceDir(dir)
+    console.log(`UnitsDB source: local checkout ${dir}`)
+    return dir
+  }
+
+  const cached = path.join(CACHE_ROOT, PINNED_REF)
+  if (fs.existsSync(path.join(cached, 'units.yaml'))) {
+    console.log(`UnitsDB source: cached ${PINNED_REF}`)
+    return cached
+  }
+
+  const archiveUrl = `https://codeload.github.com/unitsml/unitsdb/tar.gz/refs/tags/${PINNED_REF}`
+  console.log(`UnitsDB source: downloading ${archiveUrl}`)
+  const res = await fetch(archiveUrl)
+  if (!res.ok) {
+    throw new Error(`Failed to download ${archiveUrl}: HTTP ${res.status}`)
+  }
+  fs.mkdirSync(CACHE_ROOT, { recursive: true })
+  const tmpDir = fs.mkdtempSync(path.join(CACHE_ROOT, '.download-'))
+  fs.mkdirSync(cached, { recursive: true })
+  const archivePath = path.join(tmpDir, 'unitsdb.tar.gz')
+  try {
+    fs.writeFileSync(archivePath, Buffer.from(await res.arrayBuffer()))
+    execFileSync('tar', ['-xzf', archivePath, '-C', cached, '--strip-components', '1'])
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true })
+  }
+  assertSourceDir(cached)
+  return cached
+}
+
+let DB_PATH = ''
 
 // ── YAML loader ──
 
@@ -96,7 +155,9 @@ interface SystemInfo {
   base_units: any[]
 }
 
-function main() {
+async function main() {
+  DB_PATH = await resolveSourceDir()
+
   // ── Load all YAML data ──
   const unitsData: any = loadYaml('units')
   const quantitiesData: any = loadYaml('quantities')
@@ -486,13 +547,19 @@ function main() {
 
   // ── Write index.json ──
   fs.mkdirSync(OUT_PATH, { recursive: true })
+  // Deterministic metadata: derived from the pinned source, not from the clock,
+  // so re-running the generator reproduces byte-identical output.
+  const generated = fs.statSync(path.join(DB_PATH, 'units.yaml')).mtime.toISOString().slice(0, 10)
+  const meta = {
+    source: 'https://github.com/unitsml/unitsdb',
+    ref: PINNED_REF,
+    version: PINNED_VERSION,
+    schema_version: unitsData.schema_version ?? null,
+    schema_site: 'https://schema.unitsml.org',
+    generated,
+  }
   const index = {
-    meta: {
-      source: 'https://github.com/unitsml/unitsdb',
-      version: '2.0.0',
-      schema_site: 'https://schema.unitsml.org',
-      generated: new Date().toISOString().slice(0, 10),
-    },
+    meta,
     stats,
     units: unitsOut,
     quantities: quantitiesOut,
@@ -522,6 +589,7 @@ function main() {
   }
 
   console.log(`Stats: ${JSON.stringify(stats, null, 2)}`)
+  console.log(`Meta: ${JSON.stringify(meta, null, 2)}`)
 
   // Verify prefix resolution
   let prefixCount = 0
@@ -624,4 +692,7 @@ function main() {
   }
 }
 
-main()
+main().catch((err) => {
+  console.error(err)
+  process.exit(1)
+})

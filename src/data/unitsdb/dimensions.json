@@ -4447,6 +4447,10 @@
         "name": "rotation"
       },
       {
+        "id": "q:loudness",
+        "name": "loudness"
+      },
+      {
         "id": "NISTq125",
         "name": "relative mass density"
       },
@@ -4522,6 +4526,10 @@
       {
         "id": "NISTq118",
         "name": "level of a field quantity"
+      },
+      {
+        "id": "q:loudness_level",
+        "name": "loudness level"
       }
     ],
     "identifiers": [
@@ -4909,5 +4917,32 @@
         "uri": "http://qudt.org/vocab/dimensionvector/A0E0L-2I0M0H0T0D0"
       }
     ]
+  },
+  {
+    "id": "d:currency",
+    "unitsml_id": "d:currency",
+    "name": "currency",
+    "names": [
+      {
+        "value": "currency",
+        "lang": "en"
+      }
+    ],
+    "expression": "—",
+    "dimensionless": false,
+    "components": [],
+    "quantities": [
+      {
+        "id": "q:monetary_value",
+        "name": "monetary value"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "d:currency"
+      }
+    ],
+    "references": []
   }
 ]

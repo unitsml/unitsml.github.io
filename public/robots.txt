@@ -1,1 +1,4 @@
 User-agent: *
+Allow: /
+
+Sitemap: https://unitsml.org/sitemap-index.xml

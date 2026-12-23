@@ -4,58 +4,71 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-UnitsML.org is the official website for the UnitsML project — an authoritative mechanism for encoding scientific units of measure. The site is built with **VitePress**, deployed to **GitHub Pages**.
-
-Content is authored in **Markdown** (`.md` files). Blog posts can optionally use **AsciiDoc** by adding `asciidoc: true` to frontmatter (a Vite plugin converts the body via asciidoctor.js).
+UnitsML.org is the official website for the UnitsML project — an authoritative mechanism for encoding scientific units of measure. The site is built with **Astro 7** (static output) with **Vue 3 islands**, **Tailwind CSS 4**, and **Pagefind** full-text search, deployed to **GitHub Pages** by `.github/workflows/build_deploy.yml`.
 
 ## Commands
 
 ```bash
-# Install dependencies
-npm install
-
-# Local dev server (hot reload)
-npm run dev
-
-# Production build
-npm run build
-
-# Preview production build locally
-npm run preview
+npm install                # install dependencies
+npm run dev                # Astro dev server with hot reload
+npm run generate:unitsdb   # regenerate src/data/unitsdb from the pinned unitsdb tag (also run by build)
+npm run build              # generate unitsdb data + astro build + pagefind --site dist
+npm run preview            # preview the production build
+npm run check:links        # verify every internal href/src in dist/**/*.html resolves
+npm run check:search       # smoke-check Pagefind UI assets/index and indexing scope
 ```
+
+- `npm run build` requires network access on the first run (downloads the pinned
+  UnitsDB tag archive, cached under `node_modules/.cache/unitsdb/`).
+- `UNITSDB_REF` overrides the pinned tag (default `v2.2.7`); `UNITSDB_SOURCE_DIR`
+  points at a local unpacked unitsdb checkout for development.
 
 ## Architecture
 
-- **VitePress** static site generator with custom theme extending the default VitePress theme.
-- **Brand colors**: navy `#2d2c69`, teal `#30dfc0`, blue `#57a0fe` — defined in `.vitepress/theme/custom.css`.
-- **Custom Vue components** in `.vitepress/theme/components/`:
-  - `HomePage.vue` — landing page with hero, stats, ecosystem diagram, how-it-works steps, software cards, features, schema CTA
-  - `EcosystemDiagram.vue` — interactive SVG diagram showing UnitsML components and relationships
-  - `TimelineSection.vue` — collapsible history timeline (1998–2022) with people and organizations
-  - `PeopleGrid.vue` — contributor cards with roles, affiliations, and eras
-  - `FAQAccordion.vue` — grouped FAQ with collapsible accordion (General, Integration, UnitsDB)
-  - `BlogIndex.vue` — blog listing with card layout
-  - `BlogByline.vue` — author/date byline for blog posts
-- **Data layer** in `.vitepress/data/projects.ts` — software project definitions used by HomePage and Software page.
-- **Blog post loader** in `.vitepress/posts.data.ts` — uses VitePress `createContentLoader` to index `blog/*.md`.
-- **AsciiDoc plugin** in `.vitepress/plugins/asciidoc.ts` — Vite plugin that converts `.md` files with `asciidoc: true` frontmatter through asciidoctor.js.
-- **Public assets** in `public/` — favicons, logos (`symbol.svg`, `logo-text.svg`), `ref-docs/` (PDFs).
+- **Astro** (`astro.config.mjs`): `site: 'https://unitsml.org'`, Vue + MDX + sitemap
+  integrations, `@tailwindcss/vite`, and the `remark-unitsdb-stats` remark plugin.
+- **Layouts**:
+  - `src/layouts/BaseLayout.astro` — home / 404; includes `SiteHead`, skip link, Nav, Footer, `EasterEggs`.
+  - `src/layouts/ContentLayout.astro` — all documentation/content pages (sidebar, TOC scroll-spy, reading progress, mobile sidebar disclosure); includes `SiteHead`, skip link, Nav, Footer.
+  - `src/layouts/Redirect.astro` — minimal redirect page (`noindex`) used for moved routes.
+- **Shared head**: `src/components/SiteHead.astro` — title/description, canonical URL, Open Graph/Twitter cards, favicons, manifest, theme bootstrap, Unbounded font, RSS discovery, JSON-LD (`WebSite`, `Organization`, plus per-page `jsonLd`).
+- **Navigation**: `src/components/Nav.astro` — desktop nav with keyboard-accessible dropdowns (`aria-haspopup`/`aria-expanded`, Escape/outside-click close) and a mobile hamburger menu. `src/components/Footer.astro`.
+- **Content collections** (`src/content.config.mjs`): `pages`, `blog` (schema includes `authors`, `slug`), `learn`, `software`, `adopters` — all glob loaders over `src/content/*` (`.md`/`.mdx`).
+- **Pages** (`src/pages/`): `index.astro` (home, `HomePage.vue` island), `[...slug].astro` (pages), `learn/[slug].astro`, `learn/how-it-works.astro`, `about.astro`, `history.astro`, `software/index.astro`, `software/[slug].astro`, `adopters/[slug].astro`, `blog/index.astro`, `blog/[slug].astro`, `search.astro`, `404.astro`, `rss.xml.ts`, and `unitsdb/*` (redirects + JSON asset endpoint).
+- **Vue islands** (`src/components/islands/`): `HomePage.vue`, `EcosystemDiagram.vue`, `DataModelDiagram.vue`, `TimelineSection.vue`, `HistoryTimeline.vue`, `PeopleGrid.vue`, `FAQAccordion.vue`, `EasterEggs.vue`, `WappiMascot.vue`, `LiquidLogo.vue`, `Logo3DWireframe.vue`, `NavScrollHandler.vue`, etc.
+- **Styles**: `src/styles/tailwind.css` (Tailwind 4 `@theme` tokens, dark-mode tokens) and `src/styles/global.css` (legacy `--vp-*` tokens, shared component styles, focus/skip-link styles).
+- **Brand colors**: navy `#2d2c69`, teal `#30dfc0`, blue `#57a0fe`.
+- **Data layer**:
+  - `src/data/projects.ts` — software project definitions (`software/index.astro`).
+  - `src/data/unitsdb/` — **generated** UnitsDB JSON + JSON-LD (single location read by pages, `stats.json` by components/content, and served at `/unitsdb/*` by `src/pages/unitsdb/[asset].ts`). Do not hand-edit; regenerate with `npm run generate:unitsdb`.
+  - `scripts/generate-unitsdb.ts` — reads the pinned UnitsDB release tag (v2.2.7) and writes `src/data/unitsdb/`. Deterministic for a given ref.
+- **Stats in content**: components import `src/data/unitsdb/stats.json`; Markdown/MDX content uses `@@unitsdb.<key>@@` tokens substituted at build time by `scripts/remark-unitsdb-stats.mjs` (e.g. `@@unitsdb.total@@`). Do not hardcode UnitDB counts.
+- **Search**: Pagefind (`pagefind --site dist` runs after `astro build`). Content pages mark `<main data-pagefind-body>`; redirect/utility pages are excluded (no body marker, or `data-pagefind-ignore`).
+
+## Site fundamentals
+
+- `public/robots.txt` points at `https://unitsml.org/sitemap-index.xml` (generated by `@astrojs/sitemap`).
+- `src/pages/rss.xml.ts` emits the blog feed; `SiteHead` advertises it via `<link rel="alternate">`.
+- `public/site.webmanifest` carries the site name/theme color.
+- `src/pages/404.astro` is emitted as `dist/404.html` with `noindex`.
 
 ## CI/CD
 
-- **`.github/workflows/build_deploy.yml`** — Node 24 + VitePress build, deploys to GitHub Pages on push to `main`.
-- **`.github/workflows/links.yml`** — lychee link checker against the built site.
-- `lychee.toml` — link checker configuration with exclusions.
+- `.github/workflows/build_deploy.yml` — Node 24 `npm ci` + `npm run build`, deploys `dist/` to GitHub Pages on `main`.
+- `.github/workflows/links.yml` — builds, runs `npm run check:links` and `npm run check:search`, then lychee over the `dist` directory (do not pass a shell-expanded `dist/**/*.html` glob; with globstar off it silently skips root and nested pages).
+- `lychee.toml` — link checker config with exclusions for sites that block automated requests (403s).
 
-## Content Structure
+## Content structure
 
-- `index.md` — Home page (uses `<HomePage />` component)
-- `about.md` — Rich about page with ecosystem diagram, governance, timeline, people grid, organizations
-- `faq.md` — FAQ with accordion component
-- `privacy.md`, `tos.md` — standalone pages
-- `brand.md` — Brand & press assets page (logos in `public/brand/`, brand colors, usage guidelines)
-- `software/index.md` — Software listing with ecosystem diagram and project cards
-- `software/schemas.md`, `software/unitsdb.md`, `software/unitsml-ruby.md` — individual software pages
-- `specs/guidelines.md` — specifications page
-- `blog/index.md` — Blog listing (uses `<BlogIndex />` component)
-- `blog/*.md` — individual blog posts (frontmatter: title, date, authors, description)
+- `src/content/pages/` — `about.mdx`, `history.mdx`, `faq.md`, `get-started.md`, `schemas.md`, `playground.md`, `privacy.md`, `tos.md`, `resources.md`, `supporters.md`, `who-uses-unitsml.md`, `bipm-evaluation.md`.
+- `src/content/learn/` — `what-is-unitsml.md`, `who-is-it-for.md`, `how-it-works.mdx`, `incorporating-unitsml.md`, `guide.md`.
+- `src/content/software/` — `unitsdb-ruby.md`, `unitsdb.md`, `unitsml-ruby.md`.
+- `src/content/adopters/` — `ocx.md`, `iec-cdd.md`.
+- `src/content/blog/` — blog posts with frontmatter `title`, `date`, `authors` (list), `description`, optional `slug`. Blog slugs are filename-derived with dots normalized to hyphens (or the explicit `slug`); legacy `-10`/`-20` slugs redirect via `src/pages/blog/*.astro`.
+- `public/` — favicons, logos, `ref-docs/` (PDFs), `robots.txt`, `site.webmanifest`.
+
+## Notes
+
+- Never hardcode UnitsDB counts (445 units / 202 quantities / 93 dimensions / 33 prefixes / 5 scales / 8 unit systems / 786 total for v2.2.7); derive from `stats.json` / tokens.
+- The unitsml-ruby public API is `Unitsml.parse("unitsml(...)")` returning a `Formula` with `to_mathml`/`to_latex`/`to_unicode`/`to_xml`; the gem is `unitsml` (UnitsDB data queries use the `unitsdb` gem).
+- `TODO.improve/` holds the UX improvement tracks rewritten for the Astro site.

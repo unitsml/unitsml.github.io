@@ -25,14 +25,14 @@ gem install unitsml
 ```ruby
 require 'unitsml'
 
-# Parse a unit expression
-unit = Unitsml::Unit.parse("m/s^2")
+# Parse a UnitsML expression into a Formula
+formula = Unitsml.parse("unitsml(m/s^2)")
 
-# Generate MathML
-mathml = unit.to_mathml
-
-# Access dimensional information
-dimension = unit.dimension
+# Render the formula in other formats
+formula.to_mathml
+formula.to_latex
+formula.to_unicode
+formula.to_xml
 ```
 
 ## Features

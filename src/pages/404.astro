@@ -1,0 +1,72 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page not found — UnitsML"
+  description="The page you were looking for could not be found on unitsml.org."
+  noindex
+  indexable={false}
+>
+  <div class="not-found">
+    <p class="not-found-code">404</p>
+    <h1>Page not found</h1>
+    <p class="not-found-lead">
+      The page you were looking for doesn’t exist or has moved. Try one of these instead:
+    </p>
+    <nav class="not-found-links" aria-label="Suggested pages">
+      <a href="/">Home</a>
+      <a href="/learn/what-is-unitsml">What is UnitsML</a>
+      <a href="/schemas">Schemas</a>
+      <a href="/software/">Software</a>
+      <a href="/search">Search</a>
+      <a href="https://www.unitsdb.org/">UnitsDB</a>
+    </nav>
+  </div>
+</BaseLayout>
+
+<style>
+  .not-found {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem;
+    text-align: center;
+  }
+  .not-found-code {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--vp-c-brand-1);
+  }
+  .not-found h1 {
+    margin: 0.5rem 0 1rem;
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+  .not-found-lead {
+    margin: 0 auto 2rem;
+    max-width: 44ch;
+    color: var(--vp-c-text-2);
+  }
+  .not-found-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .not-found-links a {
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 8px;
+    color: var(--vp-c-text-1);
+    text-decoration: none;
+    font-size: 0.875rem;
+    background: var(--vp-c-bg-soft);
+  }
+  .not-found-links a:hover {
+    border-color: var(--vp-c-brand-1);
+    color: var(--vp-c-brand-1);
+  }
+</style>

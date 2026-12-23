@@ -769,13 +769,42 @@ body {
 }
 
 /* ==========================================================================
-   Focus Indicators
+   Skip link + Focus Indicators
    ========================================================================== */
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1000;
+  padding: 0.5rem 0.875rem;
+  border-radius: 8px;
+  background: var(--unitsml-navy);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  outline: 2px solid var(--unitsml-teal);
+  outline-offset: 2px;
+}
 
 .btn:focus-visible,
 .step-tab:focus-visible,
 .tab-btn:focus-visible,
-.cta-strip-card:focus-visible {
+.cta-strip-card:focus-visible,
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 2px;
 }

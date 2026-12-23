@@ -76,7 +76,7 @@ The enumerated lists in the UnitsML 1.0 XSD are **generated from UnitsDB** — t
   </a>
 </div>
 
-YAML schemas that define the structure and validation rules for UnitsDB — the authoritative database of scientific units. Each schema validates one of the six entity types:
+YAML schemas that define the structure and validation rules for UnitsDB — the authoritative database of scientific units. Each schema validates one of the seven entity types:
 
 | Schema | Entity | Defines |
 |--------|--------|---------|
@@ -86,6 +86,7 @@ YAML schemas that define the structure and validation rules for UnitsDB — the 
 | `prefixes-schema.yaml` | **Prefix** | SI decimal (kilo, milli) and binary (kibi, mebi) scaling factors |
 | `scales-schema.yaml` | **Scale** | Measurement scale properties (continuous, ordered, logarithmic, interval, ratio) |
 | `unit_systems-schema.yaml` | **Unit System** | Systems of measurement (SI, CGS) with base unit definitions |
+| `currencies-schema.yaml` | **Currency** | ISO 4217 currency codes with identifiers, minor unit exponents, status, and quantity references |
 
 ### Shared patterns
 
@@ -99,7 +100,7 @@ Unit, Prefix, and Dimension schemas include **6-format symbol representations**:
 
 ## Related resources
 
-- [UnitsDB](https://www.unitsdb.org/) — browse the complete database with 964 entries
+- [UnitsDB](https://www.unitsdb.org/) — browse the complete database with @@unitsdb.total@@ entries
 - [How UnitsML Works](/learn/how-it-works) — technical architecture overview
 - [UnitsML Guide](/learn/guide) — usage guide with examples
 - [unitsml-ruby](/software/unitsml-ruby) — Ruby gem for programmatic access

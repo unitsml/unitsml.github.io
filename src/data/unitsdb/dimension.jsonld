@@ -2946,6 +2946,20 @@
           "power": -2
         }
       ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/dimension/d:currency",
+      "@type": "Dimension",
+      "name": "currency",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "d:currency"
+        }
+      ],
+      "expression": "—"
     }
   ]
 }

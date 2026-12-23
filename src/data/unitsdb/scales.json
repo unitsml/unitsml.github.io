@@ -13,7 +13,7 @@
     "description": [
       "A measurement scale with continuous values and a true zero point, allowing for ratio comparisons"
     ],
-    "unit_count": 367,
+    "unit_count": 431,
     "identifiers": [
       {
         "type": "unitsml",
@@ -91,7 +91,7 @@
     "description": [
       "A logarithmic scale used for field quantities that uses natural logarithms"
     ],
-    "unit_count": 2,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "unitsml",

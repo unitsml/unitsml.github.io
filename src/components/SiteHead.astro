@@ -1,0 +1,97 @@
+---
+/**
+ * Shared <head> for every page layout: title, description, canonical URL,
+ * Open Graph / Twitter metadata, favicons, manifest, theme bootstrap, web
+ * fonts, RSS discovery, and JSON-LD structured data.
+ */
+interface Props {
+  title: string;
+  description?: string;
+  type?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  type = 'website',
+  jsonLd = [],
+  noindex = false,
+} = Astro.props;
+
+const site = Astro.site ?? new URL('https://unitsml.org');
+const siteUrl = new URL('/', site).href;
+const canonicalURL = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL('/android-chrome-512x512.png', site).href;
+const metaDescription =
+  description ??
+  'UnitsML is the authoritative XML model for encoding scientific units of measure unambiguously.';
+
+const structuredData: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'UnitsML',
+    url: siteUrl,
+    description: 'Unambiguous models for scientific units of measure',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'UnitsML',
+    url: siteUrl,
+    logo: new URL('/symbol.svg', site).href,
+    sameAs: ['https://github.com/unitsml'],
+  },
+  ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]),
+];
+
+function serializeJsonLd(data: unknown): string {
+  // Escape `<` so a string value can never close the script element.
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+---
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta name="description" content={metaDescription} />
+{noindex && <meta name="robots" content="noindex" />}
+<link rel="canonical" href={canonicalURL} />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="alternate" type="application/rss+xml" title="UnitsML Blog" href={new URL('/rss.xml', site).href} />
+<meta name="theme-color" content="#2d2c69" />
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content="UnitsML" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={metaDescription} />
+<meta property="og:url" content={canonicalURL} />
+<meta property="og:image" content={ogImage} />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={metaDescription} />
+<meta name="twitter:image" content={ogImage} />
+
+<script is:inline>
+  (function () {
+    try {
+      var stored = localStorage.getItem('unitsml-theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = stored || (prefersDark ? 'dark' : 'light');
+      if (theme === 'dark') document.documentElement.classList.add('dark');
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&display=swap"
+  rel="stylesheet"
+/>
+
+{structuredData.map((entry) => <script type="application/ld+json" set:html={serializeJsonLd(entry)} />)}

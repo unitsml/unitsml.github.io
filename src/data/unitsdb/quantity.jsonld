@@ -29,6 +29,22 @@
           "name": "metre"
         },
         {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu122",
           "name": "micron"
         },
@@ -155,6 +171,50 @@
         {
           "@id": "https://unitsml.org/unit/NISTu84",
           "name": "yard"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:scandinavian_mile",
+          "name": "Scandinavian mile"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:em",
+          "name": "em"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:jo",
+          "name": "jo"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:ken",
+          "name": "ken"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:ri",
+          "name": "ri"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:rin",
+          "name": "rin"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:shaku",
+          "name": "shaku"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:sun",
+          "name": "sun"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:shaku_cloth",
+          "name": "shaku (cloth)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:earth_radius",
+          "name": "Earth radius"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:solar_radius",
+          "name": "solar radius"
         }
       ]
     },
@@ -308,6 +368,70 @@
         {
           "@id": "https://unitsml.org/unit/NISTu57",
           "name": "acre-foot (based on US survey foot)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:cup_jp",
+          "name": "Japanese cup"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:koku",
+          "name": "koku"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:kosaji",
+          "name": "kosaji"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:osaji",
+          "name": "osaji"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:sai",
+          "name": "sai"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:shaku_volume",
+          "name": "shaku"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:to",
+          "name": "to"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:imperial_cup",
+          "name": "imperial cup"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:metric_cup",
+          "name": "metric cup"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:metric_pint",
+          "name": "metric pint"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:metric_fluid_ounce",
+          "name": "metric fluid ounce"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:dessert_spoon",
+          "name": "dessert spoon"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:dessert_spoon_imperial",
+          "name": "imperial dessert spoon"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:drop",
+          "name": "drop"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:jigger",
+          "name": "jigger"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:pinch",
+          "name": "pinch"
         }
       ]
     },
@@ -337,6 +461,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -366,6 +506,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -395,6 +551,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -424,6 +596,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -453,6 +641,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -482,6 +686,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -602,6 +822,14 @@
         {
           "@id": "https://unitsml.org/unit/NISTu3",
           "name": "second"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:second_1960",
+          "name": "second (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:second_1967",
+          "name": "second (1967)"
         }
       ]
     },
@@ -660,6 +888,14 @@
         {
           "@id": "https://unitsml.org/unit/NISTu3",
           "name": "second"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:second_1960",
+          "name": "second (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:second_1967",
+          "name": "second (1967)"
         }
       ]
     },
@@ -780,6 +1016,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -909,6 +1161,54 @@
     },
     {
       "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:loudness_level",
+      "@type": "Quantity",
+      "name": "loudness level",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:loudness_level"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd83",
+        "expression": "1"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:phon",
+          "name": "phon"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:loudness",
+      "@type": "Quantity",
+      "name": "loudness",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:loudness"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd80",
+        "expression": "1"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:sone",
+          "name": "sone"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
       "@id": "https://unitsml.org/quantity/q:level_of_a_power_quantity",
       "@type": "Quantity",
       "name": "level of a power quantity",
@@ -1006,6 +1306,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu294",
           "name": "atomic unit of velocity"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:speed_of_light",
+          "name": "speed of light"
         }
       ]
     },
@@ -1929,12 +2233,12 @@
       },
       "measuredBy": [
         {
-          "@id": "https://unitsml.org/unit/NISTu1e3/1",
-          "name": "cubic meter"
+          "@id": "https://unitsml.org/unit/NISTu168",
+          "name": "cubic inch"
         },
         {
-          "@id": "https://unitsml.org/unit/NISTu209",
-          "name": "inch cubed"
+          "@id": "https://unitsml.org/unit/NISTu1e3/1",
+          "name": "cubic meter"
         }
       ]
     },
@@ -2929,6 +3233,10 @@
           "name": "kilocalorie_th"
         },
         {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu65",
           "name": "kilowatt hour"
         },
@@ -3271,6 +3579,10 @@
           "name": "kilocalorie_th"
         },
         {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu65",
           "name": "kilowatt hour"
         },
@@ -3402,6 +3714,10 @@
           "name": "kilocalorie_th"
         },
         {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu65",
           "name": "kilowatt hour"
         },
@@ -3473,6 +3789,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu64",
           "name": "kilocalorie_th"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
         },
         {
           "@id": "https://unitsml.org/unit/NISTu65",
@@ -3584,6 +3904,26 @@
         {
           "@id": "https://unitsml.org/unit/NISTu400",
           "name": "parts per million"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:percent",
+          "name": "percent"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:permille",
+          "name": "permille"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:permyriad",
+          "name": "permyriad"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:parts_per_billion",
+          "name": "parts per billion"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:karat",
+          "name": "karat"
         }
       ]
     },
@@ -3758,6 +4098,10 @@
           "name": "kilocalorie_th"
         },
         {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu65",
           "name": "kilowatt hour"
         },
@@ -3880,6 +4224,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu5",
           "name": "kelvin"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:kelvin_1967",
+          "name": "kelvin (1967)"
         }
       ]
     },
@@ -3967,6 +4315,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu5",
           "name": "kelvin"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:kelvin_1967",
+          "name": "kelvin (1967)"
         }
       ]
     },
@@ -4093,6 +4445,10 @@
           "name": "kilogram"
         },
         {
+          "@id": "https://unitsml.org/unit/u:kilogram_1901",
+          "name": "kilogram (1901)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu201",
           "name": "pound (avoirdupois)"
         },
@@ -4183,6 +4539,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu88",
           "name": "tonne"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:stone",
+          "name": "stone"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:fun",
+          "name": "fun"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:earth_mass",
+          "name": "Earth mass"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:solar_mass",
+          "name": "solar mass"
         }
       ]
     },
@@ -4268,6 +4640,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu89",
           "name": "erg per second"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:solar_luminosity",
+          "name": "solar luminosity"
         }
       ]
     },
@@ -4788,6 +5164,14 @@
           "name": "second"
         },
         {
+          "@id": "https://unitsml.org/unit/u:second_1960",
+          "name": "second (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:second_1967",
+          "name": "second (1967)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu338",
           "name": "year, tropical"
         },
@@ -4826,6 +5210,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu38",
           "name": "day"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:week",
+          "name": "week"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:fortnight",
+          "name": "fortnight"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:century",
+          "name": "century"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:julian_year",
+          "name": "Julian year"
         }
       ]
     },
@@ -5175,6 +5575,10 @@
           "name": "ampere"
         },
         {
+          "@id": "https://unitsml.org/unit/u:ampere_1948",
+          "name": "ampere (1948)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu47",
           "name": "abampere"
         },
@@ -5428,6 +5832,22 @@
           "name": "metre"
         },
         {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu122",
           "name": "micron"
         },
@@ -5507,6 +5927,14 @@
         {
           "@id": "https://unitsml.org/unit/NISTu167",
           "name": "foot per second squared"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:standard_gravity",
+          "name": "standard gravity"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:g_force",
+          "name": "g-force"
         }
       ]
     },
@@ -5540,6 +5968,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu5",
           "name": "kelvin"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:kelvin_1967",
+          "name": "kelvin (1967)"
         }
       ]
     },
@@ -5903,6 +6335,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu6",
           "name": "mole"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:mole_1971",
+          "name": "mole (1971)"
         }
       ]
     },
@@ -6238,6 +6674,18 @@
         {
           "@id": "https://unitsml.org/unit/NISTu7",
           "name": "candela"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:candela_1948",
+          "name": "candela (1948)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:candela_1967",
+          "name": "candela (1967)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:candela_1979",
+          "name": "candela (1979)"
         }
       ]
     },
@@ -6514,6 +6962,10 @@
           "name": "kilocalorie_th"
         },
         {
+          "@id": "https://unitsml.org/unit/u:mean_kg_calorie",
+          "name": "kilocalorie (mean)"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu65",
           "name": "kilowatt hour"
         },
@@ -6643,6 +7095,26 @@
         {
           "@id": "https://unitsml.org/unit/NISTu46",
           "name": "square inch"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:dunam",
+          "name": "dunam"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:bu",
+          "name": "bu"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:cho",
+          "name": "cho"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:se",
+          "name": "se"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:acre",
+          "name": "acre"
         }
       ]
     },
@@ -6965,6 +7437,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu9",
           "name": "radian"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:revolution",
+          "name": "revolution"
         }
       ]
     },
@@ -7151,6 +7627,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -7180,6 +7672,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -7209,6 +7717,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -7238,6 +7762,22 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
     },
@@ -7267,8 +7807,42 @@
         {
           "@id": "https://unitsml.org/unit/NISTu1",
           "name": "metre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1889",
+          "name": "metre (1889)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1927",
+          "name": "metre (1927)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1960",
+          "name": "metre (1960)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:meter_1983",
+          "name": "metre (1983)"
         }
       ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:monetary_value",
+      "@type": "Quantity",
+      "name": "monetary value",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:monetary_value"
+        }
+      ],
+      "quantityType": "base",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:currency",
+        "expression": "—"
+      }
     }
   ]
 }

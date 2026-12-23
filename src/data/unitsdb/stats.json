@@ -1,22 +1,24 @@
 {
   "meta": {
     "source": "https://github.com/unitsml/unitsdb",
-    "version": "2.0.0",
+    "ref": "v2.2.7",
+    "version": "2.2.7",
+    "schema_version": "2.2.0",
     "schema_site": "https://schema.unitsml.org",
-    "generated": "2026-07-19"
+    "generated": "2026-12-21"
   },
   "stats": {
-    "units": 380,
-    "quantities": 199,
-    "dimensions": 92,
+    "units": 445,
+    "quantities": 202,
+    "dimensions": 93,
     "prefixes": 33,
     "scales": 5,
-    "unit_systems": 7,
-    "total": 716,
-    "units_root": 255,
-    "units_composite": 146,
-    "quantities_base": 8,
-    "quantities_derived": 191,
+    "unit_systems": 8,
+    "total": 786,
+    "units_root": 320,
+    "units_composite": 145,
+    "quantities_base": 9,
+    "quantities_derived": 193,
     "prefixes_decimal": 25,
     "prefixes_binary": 8
   }

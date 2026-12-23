@@ -1,6 +1,8 @@
 {
-    "name": "",
-    "short_name": "",
+    "name": "UnitsML",
+    "short_name": "UnitsML",
+    "description": "Unambiguous models for scientific units of measure",
+    "start_url": "/",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",
@@ -13,7 +15,7 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
+    "theme_color": "#2d2c69",
     "background_color": "#ffffff",
     "display": "standalone"
 }

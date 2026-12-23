@@ -46,15 +46,26 @@ jobs:
           echo "Site built successfully"
           ls -la dist/
 
+      - name: Check internal links in rendered HTML
+        run: npm run check:links
+
+      - name: Search smoke check
+        run: npm run check:search
+
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
+          # Pass the directory, not `dist/**/*.html`: lychee-action runs the
+          # args through a shell, and with globstar off that glob expands to a
+          # single directory level, silently skipping dist/index.html and
+          # deeper pages (where broken internal links lived). Lychee walks
+          # directories recursively itself.
           args: >-
             --verbose
             --no-progress
             --config lychee.toml
             --root-dir ${{ github.workspace }}/dist
-            dist/**/*.html
+            dist
           fail: true
           output: link-check-results.md
           format: markdown

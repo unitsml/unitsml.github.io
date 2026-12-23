@@ -10,6 +10,12 @@ exclude = [
   "https://www.unf.edu/*",
   "https://www.iec.ch/*",
   "https://www.lbl.gov/*",
+  "https://cdd.iec.ch/*",
+
+  # Self-referential absolute URLs (canonical, Open Graph, JSON-LD, feed):
+  # these point at this site and may not be deployed yet on a PR branch.
+  # Internal links are verified locally by scripts/check-internal-links.mjs.
+  "https://unitsml.org/*",
 ]
 
 max_retries = 3
