@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "https://github.com/unitsml/unitsdb",
-    "ref": "v2.2.7",
-    "version": "2.2.7",
+    "ref": "v2.2.8",
+    "version": "2.2.8",
     "schema_version": "2.2.0",
     "schema_site": "https://schema.unitsml.org",
-    "generated": "2026-12-21"
+    "generated": "2026-12-22"
   },
   "stats": {
     "units": 445,
@@ -14513,7 +14513,7 @@
         "unicode": "slug",
         "ascii": "slug",
         "html": "slug",
-        "latex": "\\ensuremath{\\mathrm{D}}",
+        "latex": "\\ensuremath{\\mathrm{slug}}",
         "id": "slug",
         "mathml": "<mi mathvariant='normal'>slug</mi>"
       },
@@ -38585,7 +38585,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "shaku_cloth",
@@ -38657,7 +38657,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "percent",
@@ -38729,7 +38729,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "permille",
@@ -38801,7 +38801,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "permyriad",
@@ -38873,7 +38873,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "parts_per_billion",
@@ -38945,7 +38945,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "karat",
@@ -39017,7 +39017,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "speed_of_light",
@@ -39100,7 +39100,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "standard_gravity",
@@ -39183,7 +39183,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "g_force",
@@ -39260,7 +39260,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "earth_radius",
@@ -39332,7 +39332,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "solar_radius",
@@ -39404,7 +39404,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "earth_mass",
@@ -39476,7 +39476,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "solar_mass",
@@ -39548,7 +39548,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "solar_luminosity",
@@ -39630,7 +39630,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "acre",
@@ -39702,7 +39702,7 @@
         {
           "type": "informative",
           "authority": "cldr",
-          "uri": "https://unicode-org.github.io/cldr-json/49.0.0/cldr-units-full/main/en/units.json"
+          "uri": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-units-full/main/en/units.json"
         }
       ],
       "short": "julian_year",

@@ -20,7 +20,7 @@ npm run check:search       # smoke-check Pagefind UI assets/index and indexing s
 
 - `npm run build` requires network access on the first run (downloads the pinned
   UnitsDB tag archive, cached under `node_modules/.cache/unitsdb/`).
-- `UNITSDB_REF` overrides the pinned tag (default `v2.2.7`); `UNITSDB_SOURCE_DIR`
+- `UNITSDB_REF` overrides the pinned tag (default `v2.2.8`); `UNITSDB_SOURCE_DIR`
   points at a local unpacked unitsdb checkout for development.
 
 ## Architecture
@@ -41,7 +41,7 @@ npm run check:search       # smoke-check Pagefind UI assets/index and indexing s
 - **Data layer**:
   - `src/data/projects.ts` — software project definitions (`software/index.astro`).
   - `src/data/unitsdb/` — **generated** UnitsDB JSON + JSON-LD (single location read by pages, `stats.json` by components/content, and served at `/unitsdb/*` by `src/pages/unitsdb/[asset].ts`). Do not hand-edit; regenerate with `npm run generate:unitsdb`.
-  - `scripts/generate-unitsdb.ts` — reads the pinned UnitsDB release tag (v2.2.7) and writes `src/data/unitsdb/`. Deterministic for a given ref.
+  - `scripts/generate-unitsdb.ts` — reads the pinned UnitsDB release tag (v2.2.8) and writes `src/data/unitsdb/`. Deterministic for a given ref.
 - **Stats in content**: components import `src/data/unitsdb/stats.json`; Markdown/MDX content uses `@@unitsdb.<key>@@` tokens substituted at build time by `scripts/remark-unitsdb-stats.mjs` (e.g. `@@unitsdb.total@@`). Do not hardcode UnitDB counts.
 - **Search**: Pagefind (`pagefind --site dist` runs after `astro build`). Content pages mark `<main data-pagefind-body>`; redirect/utility pages are excluded (no body marker, or `data-pagefind-ignore`).
 
@@ -69,6 +69,6 @@ npm run check:search       # smoke-check Pagefind UI assets/index and indexing s
 
 ## Notes
 
-- Never hardcode UnitsDB counts (445 units / 202 quantities / 93 dimensions / 33 prefixes / 5 scales / 8 unit systems / 786 total for v2.2.7); derive from `stats.json` / tokens.
+- Never hardcode UnitsDB counts (445 units / 202 quantities / 93 dimensions / 33 prefixes / 5 scales / 8 unit systems / 786 total for v2.2.8); derive from `stats.json` / tokens.
 - The unitsml-ruby public API is `Unitsml.parse("unitsml(...)")` returning a `Formula` with `to_mathml`/`to_latex`/`to_unicode`/`to_xml`; the gem is `unitsml` (UnitsDB data queries use the `unitsdb` gem).
 - `TODO.improve/` holds the UX improvement tracks rewritten for the Astro site.

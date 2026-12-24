@@ -21,7 +21,7 @@ import * as yaml from 'js-yaml'
 
 // ── Pinned source ──
 
-const PINNED_REF = process.env.UNITSDB_REF || 'v2.2.7'
+const PINNED_REF = process.env.UNITSDB_REF || 'v2.2.8'
 const PINNED_VERSION = PINNED_REF.replace(/^v/, '')
 
 // ── Paths ──
