@@ -30,7 +30,7 @@ We reorganized the site around how people actually use it:
 - **[Learn](/learn/what-is-unitsml)** — guides for understanding what UnitsML is, how it works, and how to incorporate it into your work
 - **[UnitsDB](https://www.unitsdb.org/)** — the interactive database browser, now a top-level section
 - **[Software](/software/)** — libraries like [unitsml-ruby](/software/unitsml-ruby) for programmatic access
-- **[Schemas](/schemas)** — both the UnitsML XML Schemas and the UnitsDB YAML schemas, in a dedicated page
+- **[Schemas](/schema)** — both the UnitsML XML Schemas and the UnitsDB YAML schemas, in a dedicated page
 
 ### Site features
 
