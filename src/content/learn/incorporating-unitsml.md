@@ -234,7 +234,7 @@ Include conversion information so that consumers can automatically convert betwe
 While UnitsML is defined as an XML Schema, its data model — units, quantities, dimensions, prefixes, and conversion factors — is generalizable to other representation formats:
 
 - **JSON** — The UnitsML data model can be serialized as JSON for web APIs and modern applications. UnitsDB provides a complete JSON index at [`/unitsdb/index.json`](https://www.unitsdb.org/index.json).
-- **YAML** — UnitsDB uses YAML as its native data format, aligned with the UnitsML data model. Each entity type has a dedicated [YAML schema](/schemas) for validation.
+- **YAML** — UnitsDB uses YAML as its native data format, aligned with the UnitsML data model. Each entity type has a dedicated [YAML schema](/schema) for validation.
 - **JSON-LD** — UnitsDB provides linked data exports with `@context`, `@id`, and `@type` for semantic web applications. Download per-type collections or the complete dataset from the [UnitsDB browser](https://www.unitsdb.org/).
 - **Databases** — UnitsDB implements the UnitsML data model in a queryable database, accessible via the [unitsml-ruby](/software/unitsml-ruby) gem.
 
