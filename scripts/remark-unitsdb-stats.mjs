@@ -13,15 +13,20 @@ const { stats } = JSON.parse(readFileSync(statsPath, 'utf-8'));
 
 const TOKEN_RE = /@@unitsdb\.([a-z_]+)@@/g;
 
+/** Replace every known `@@unitsdb.<key>@@` token in a string with its stat. */
+export function substituteStats(text) {
+  return text.replace(TOKEN_RE, (match, key) =>
+    Object.prototype.hasOwnProperty.call(stats, key) ? String(stats[key]) : match,
+  );
+}
+
 function substituteText(node) {
   if (
     (node.type === 'text' || node.type === 'html') &&
     typeof node.value === 'string' &&
     node.value.includes('@@unitsdb.')
   ) {
-    node.value = node.value.replace(TOKEN_RE, (match, key) =>
-      Object.prototype.hasOwnProperty.call(stats, key) ? String(stats[key]) : match,
-    );
+    node.value = substituteStats(node.value);
   }
   if (Array.isArray(node.children)) {
     node.children.forEach(substituteText);

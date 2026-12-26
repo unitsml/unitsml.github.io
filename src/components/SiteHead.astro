@@ -23,6 +23,10 @@ const {
 const site = Astro.site ?? new URL('https://unitsml.org');
 const siteUrl = new URL('/', site).href;
 const canonicalURL = new URL(Astro.url.pathname, site).href;
+// A noindex page (the 404 route) is not a page the site serves at a real
+// address, so it declares no canonical: the pathname a 404 was built at
+// resolves to nothing.
+const canonicalHref = noindex ? null : canonicalURL;
 const ogImage = new URL('/android-chrome-512x512.png', site).href;
 const metaDescription =
   description ??
@@ -58,7 +62,7 @@ function serializeJsonLd(data: unknown): string {
 <title>{title}</title>
 <meta name="description" content={metaDescription} />
 {noindex && <meta name="robots" content="noindex" />}
-<link rel="canonical" href={canonicalURL} />
+{canonicalHref && <link rel="canonical" href={canonicalHref} />}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="manifest" href="/site.webmanifest" />
