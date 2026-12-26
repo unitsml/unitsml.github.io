@@ -1,0 +1,13 @@
+# NewsML-G2 emission config for this site (see scripts/emit-newsml.mjs).
+# id/name identify the publisher, base is the production origin, posts are
+# read from contentDir and the feed tree is written to outDir. guidPrefix is
+# the permanent GUID namespace; postsPath is the canonical path segment.
+# This is a standalone CalConnect site: there is no hub registry entry and no
+# notify-hub dispatch.
+id: unitsml
+name: UnitsML
+base: https://unitsml.org
+contentDir: src/content/blog
+outDir: dist/news-data
+guidPrefix: "urn:calconnect:news:"
+postsPath: blog
