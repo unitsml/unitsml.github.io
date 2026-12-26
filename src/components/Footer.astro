@@ -7,10 +7,20 @@
       <a href="/learn/what-is-unitsml">Learn</a>
       <a href="/get-started">Get Started</a>
       <a href="/software/">Software</a>
+      <a href="/blog/">Blog</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
       <a href="https://github.com/unitsml">GitHub</a>
     </div>
     <div class="footer-copyright">
-      Copyright © 2026 UnitsML Group
+      <p class="footer-attribution">
+        UnitsML is developed in <a href="https://www.calconnect.org/">CalConnect</a> TC UNITS.
+      </p>
+      <p>Copyright © 2026 CalConnect</p>
+      <p>
+        Site content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        · Site code: <a href="https://github.com/unitsml/unitsml.github.io/blob/main/LICENSE">MIT</a>
+      </p>
     </div>
   </div>
 </footer>
@@ -32,7 +42,7 @@
     justify-content: center;
     gap: 1rem;
     flex-wrap: wrap;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
   }
   .footer-links a {
     color: var(--vp-c-text-2);
@@ -45,5 +55,17 @@
   .footer-copyright {
     font-size: 0.8125rem;
     color: var(--vp-c-text-3);
+  }
+  .footer-copyright p {
+    margin: 0.25rem 0;
+  }
+  .footer-copyright a {
+    color: var(--vp-c-text-2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--vp-c-divider);
+  }
+  .footer-copyright a:hover {
+    color: var(--vp-c-brand-1);
+    border-color: var(--vp-c-brand-1);
   }
 </style>
