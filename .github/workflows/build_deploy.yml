@@ -49,6 +49,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Site conformance check
+        run: npm run check:conformance
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
