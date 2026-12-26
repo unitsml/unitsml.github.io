@@ -10,6 +10,7 @@ const SITEMAP_EXCLUDED_PATHS = new Set([
   '/404/',
   '/404',
   '/unitsdb/',
+  '/tos/',
   '/blog/2025-03-15-unitsdb-10/',
   '/blog/2025-05-21-unitsdb-20/',
 ]);
