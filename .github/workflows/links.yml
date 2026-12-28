@@ -52,6 +52,12 @@ jobs:
       - name: Search smoke check
         run: npm run check:search
 
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Playground smoke check
+        run: npm run check:playground
+
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:

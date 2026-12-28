@@ -4,6 +4,8 @@ import { glob } from 'astro/loaders';
 const pageSchema = z.object({
   title: z.string(),
   description: z.string().optional(),
+  /** The page runs the vendored browser runtime through an import map. */
+  playground: z.boolean().optional(),
 });
 
 const blogSchema = z.object({
