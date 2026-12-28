@@ -1,4 +1,6 @@
 ---
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { getCollection, render } from 'astro:content';
 import ContentLayout from '@layouts/ContentLayout.astro';
 
@@ -17,6 +19,17 @@ export async function getStaticPaths() {
 const { page } = Astro.props;
 const { Content } = await render(page);
 
+// The playground page imports the vendored browser runtime
+// (scripts/vendor-unitsml.mjs) through an import map that has to precede
+// every module script in the document, so it is inlined into <head>.
+const importmapFile = join(process.cwd(), 'public', 'vendor', 'unitsml', 'importmap.json');
+if (page.data.playground && !existsSync(importmapFile)) {
+  throw new Error(
+    'public/vendor/unitsml/importmap.json is missing — run `npm run vendor:unitsml` before building',
+  );
+}
+const importmap = page.data.playground ? readFileSync(importmapFile, 'utf8') : undefined;
+
 const sidebarItems = [
   { text: 'About UnitsML', link: '/about' },
   { text: 'History', link: '/history' },
@@ -26,7 +39,7 @@ const sidebarItems = [
 ];
 ---
 
-<ContentLayout title={page.data.title} description={page.data.description} sidebarTitle="About" sidebarItems={sidebarItems}>
+<ContentLayout title={page.data.title} description={page.data.description} sidebarTitle="About" sidebarItems={sidebarItems} importmap={importmap}>
   <article class="content-page">
     <Content />
   </article>

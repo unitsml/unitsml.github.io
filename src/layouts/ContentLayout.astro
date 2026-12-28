@@ -15,6 +15,9 @@ interface Props {
   noindex?: boolean;
   /** When false the page is excluded from Pagefind indexing. */
   indexable?: boolean;
+  /** Inline import map JSON for pages that import the vendored browser
+   * runtime (the playground). Rendered before any module script. */
+  importmap?: string;
 }
 
 const {
@@ -26,13 +29,14 @@ const {
   jsonLd,
   noindex = false,
   indexable = true,
+  importmap,
 } = Astro.props;
 ---
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <SiteHead title={title} description={description} type={type} jsonLd={jsonLd} noindex={noindex} />
+  <SiteHead title={title} description={description} type={type} jsonLd={jsonLd} noindex={noindex} importmap={importmap} />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>

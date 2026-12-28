@@ -10,19 +10,25 @@ UnitsML.org is the official website for the UnitsML project — an authoritative
 
 ```bash
 npm install                # install dependencies
-npm run dev                # Astro dev server with hot reload
+npm run dev                # vendor the playground runtime, then Astro dev server with hot reload
+npm run vendor:unitsml     # vendor the pinned npm `unitsml` browser graph into public/vendor/unitsml (also run by build)
 npm run generate:unitsdb   # regenerate src/data/unitsdb from the pinned unitsdb tag (also run by build)
-npm run build              # generate unitsdb data + astro build + NewsML-G2 feed + pagefind --site dist
+npm run build              # vendor the runtime + generate unitsdb data + astro build + NewsML-G2 feed + pagefind --site dist
 npm run preview            # preview the production build
 npm run check:links        # verify every internal href/src in dist/**/*.html resolves
 npm run check:search       # smoke-check Pagefind UI assets/index and indexing scope
+npm run check:playground   # Playwright: drive /playground/ in headless Chromium against dist/ (needs `npx playwright install chromium`)
 npm run check:conformance  # site baseline: required routes, footer chrome, internal links
 ```
 
 - `npm run build` requires network access on the first run (downloads the pinned
-  UnitsDB tag archive, cached under `node_modules/.cache/unitsdb/`).
+  UnitsDB tag archive, cached under `node_modules/.cache/unitsdb/`, and installs
+  the pinned `unitsml` npm release into a scratch directory for the playground).
 - `UNITSDB_REF` overrides the pinned tag (default `v2.2.8`); `UNITSDB_SOURCE_DIR`
   points at a local unpacked unitsdb checkout for development.
+- The playground runtime pin is `PINNED_VERSION` in `scripts/vendor-unitsml.mjs`
+  (`--version` overrides it for one run); move it deliberately, with the
+  `unitsml` release it tracks.
 
 ## Architecture
 
@@ -45,6 +51,11 @@ npm run check:conformance  # site baseline: required routes, footer chrome, inte
   - `scripts/generate-unitsdb.ts` — reads the pinned UnitsDB release tag (v2.2.8) and writes `src/data/unitsdb/`. Deterministic for a given ref.
 - **Stats in content**: components import `src/data/unitsdb/stats.json`; Markdown/MDX content uses `@@unitsdb.<key>@@` tokens substituted at build time by `scripts/remark-unitsdb-stats.mjs` (e.g. `@@unitsdb.total@@`). Do not hardcode UnitDB counts.
 - **Search**: Pagefind (`pagefind --site dist` runs after `astro build`). Content pages mark `<main data-pagefind-body>`; redirect/utility pages are excluded (no body marker, or `data-pagefind-ignore`).
+- **Playground** (`src/content/pages/playground.md`, frontmatter `playground: true`): the page imports the published `unitsml` npm package at runtime through an import map; nothing is bundled by Vite.
+  - `scripts/vendor-unitsml.mjs` (run by `npm run build`/`dev`) installs the pinned release into a scratch directory, resolves the module graph with the `browser` export condition (Node's resolver, as unitsml-ts's `scripts/smoke-browser.mjs` does), refuses `node:*` imports, copies the packages the graph touches into `public/vendor/unitsml/node_modules/` and writes `importmap.json` + `manifest.json` (version, package versions, the import map's sha256). `public/vendor/` is gitignored (`vendor/` rule): it is build output, like `src/data/unitsdb/` is generated, and about 40 MB.
+  - `src/pages/[...slug].astro` reads `importmap.json` and inlines it as the first script in `<head>` (`SiteHead`/`ContentLayout` `importmap` prop): an import map must precede every module script in the document, so it cannot live in the body next to the page.
+  - `public/playground/playground.mjs` is the page's module script: `parse`, `toXml`, `toMathmlString`, `Quantity.parse(...).convertTo(...)` with the equivalence select. Every result is written with `textContent`; never `innerHTML` (unit text is user input).
+  - `scripts/playground-smoke.mjs` (`npm run check:playground`, run by `links.yml` after `npx playwright install --with-deps chromium`) serves `dist/` and drives `/playground/` in headless Chromium: default render, a typed expression, an equivalence conversion, a refused expression reported as text, the import map ahead of any module script, and no failed request or page error.
 
 ## Site fundamentals
 
@@ -80,7 +91,7 @@ npm run check:conformance  # site baseline: required routes, footer chrome, inte
 ## CI/CD
 
 - `.github/workflows/build_deploy.yml` — Node 24 `npm ci` + `npm run build`, then the `Site conformance check` step (`npm run check:conformance`, i.e. `scripts/site-conformance-check.mjs` — copied from `riboseinc/site-template`, run with `--owner CalConnect --owner-url https://www.calconnect.org --attribution "developed in CalConnect"`), before deploying `dist/` to GitHub Pages on `main`. Every check must pass or skip.
-- `.github/workflows/links.yml` — builds, runs `npm run check:links` and `npm run check:search`, then lychee over the `dist` directory (do not pass a shell-expanded `dist/**/*.html` glob; with globstar off it silently skips root and nested pages).
+- `.github/workflows/links.yml` — builds, runs `npm run check:links` and `npm run check:search`, then `npm run check:playground` (after `npx playwright install --with-deps chromium`), then lychee over the `dist` directory (do not pass a shell-expanded `dist/**/*.html` glob; with globstar off it silently skips root and nested pages).
 - `lychee.toml` — link checker config with exclusions for sites that block automated requests (403s).
 
 ## Content structure
