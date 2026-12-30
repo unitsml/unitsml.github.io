@@ -2,21 +2,16 @@
 import ContentLayout from '@layouts/ContentLayout.astro';
 import EcosystemDiagram from '@components/islands/EcosystemDiagram.vue';
 import { projects } from '@data/projects';
+import { softwareSidebarItems as sidebarItems } from '@data/software-nav';
 import statsData from '../../data/unitsdb/stats.json';
 
 const stats = statsData.stats;
-
-const sidebarItems = [
-  { text: 'Overview', link: '/software' },
-  { text: 'unitsdb-ruby', link: '/software/unitsdb-ruby' },
-  { text: 'unitsml-ruby', link: '/software/unitsml-ruby' },
-];
 ---
 
 <ContentLayout title="Software" description="Software libraries for working with UnitsML" sidebarTitle="Software" sidebarItems={sidebarItems}>
   <article class="content-page">
     <h1>Software</h1>
-    <p class="lead">Libraries and tools for working with UnitsML and UnitsDB programmatically.</p>
+    <p class="lead">Libraries and tools for working with UnitsML and UnitsDB programmatically — in Ruby, TypeScript, Python and Rust.</p>
 
     <h2>How the pieces fit together</h2>
     <EcosystemDiagram client:load />
@@ -28,11 +23,13 @@ const sidebarItems = [
           <div class="card-icon">{project.icon}</div>
           <h3>
             {project.name}
+            {project.registry && <span class="version">{project.registry}</span>}
             {project.version && <span class="version">{project.version}</span>}
           </h3>
           <p class="description">{project.description}</p>
           <div class="links">
             <a href={project.github} class="primary" target="_blank" rel="noopener">GitHub</a>
+            {project.page && <a href={project.page} class="secondary">Details</a>}
             {project.docs && <a href={project.docs} class="secondary" target="_blank" rel="noopener">Docs</a>}
           </div>
         </div>
@@ -43,10 +40,11 @@ const sidebarItems = [
     <ul>
       <li><a href="https://www.unitsdb.org/">UnitsDB</a> — browse the complete database with {stats.total} entries</li>
       <li><a href="/schema">Schemas</a> — UnitsML XML Schemas and UnitsDB YAML Schemas</li>
-      <li><a href="/software/unitsdb-ruby">unitsdb-ruby</a> — Ruby library for accessing UnitsDB data</li>
-      <li><a href="/software/unitsml-ruby">unitsml-ruby</a> — Ruby library for working with UnitsML expressions</li>
-      <li><a href="https://github.com/unitsml/unitsdb-js">@unitsml/unitsdb</a> — JavaScript library for accessing UnitsDB data</li>
-      <li><a href="https://github.com/unitsml/unitsml-js">@unitsml/unitsml</a> — JavaScript library for working with UnitsML expressions</li>
+      <li><a href="/software/unitsml-ruby">unitsml-ruby</a> and <a href="/software/unitsdb-ruby">unitsdb-ruby</a> — Ruby runtime and data gem</li>
+      <li><a href="/software/unitsml-ts">unitsml-ts</a> and <a href="/software/unitsdb-ts">unitsdb-ts</a> — TypeScript runtime and data package</li>
+      <li><a href="/software/unitsml-py">unitsml-py</a> and <a href="/software/unitsdb-py">unitsdb-py</a> — Python runtime and data package</li>
+      <li><a href="/software/unitsml-rs">unitsml-rs</a> and <a href="/software/unitsdb-rs">unitsdb-rs</a> — Rust runtime and data crate</li>
+      <li><a href="/software/tools-and-capabilities">CLI, MCP, and feature coverage</a> — the <code>unitsml</code> command line, the <code>unitsml-mcp</code> server and the capability matrix</li>
     </ul>
   </article>
 </ContentLayout>

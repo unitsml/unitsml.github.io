@@ -14,6 +14,7 @@ This guide covers the practical aspects of using UnitsML: encoding units of meas
 | Use UnitsML in XML | [XML Encoding](#xml-encoding) below |
 | Browse schema documentation | [schema.unitsml.org](https://schema.unitsml.org) |
 | Query units programmatically | [Programmatic access](#programmatic-access) below |
+| Use the CLI or MCP server | [CLI, MCP, and feature coverage](/software/tools-and-capabilities) |
 | Add UnitsML to your schema | [Incorporating UnitsML](/learn/incorporating-unitsml) |
 | Understand the data model | [How UnitsML Works](/learn/how-it-works) |
 
@@ -236,7 +237,7 @@ UnitsDB provides authoritative definitions for @@unitsdb.units@@ units and @@uni
 
 - **Interactive browser**: [UnitsDB](https://www.unitsdb.org/) — search, browse, and download entities as JSON-LD
 - **JSON index**: [`/unitsdb/index.json`](https://www.unitsdb.org/index.json) — machine-readable index of all @@unitsdb.total@@ entries
-- **Programmatic**: [unitsdb-ruby](/software/unitsdb-ruby) — Ruby gem for querying UnitsDB
+- **Programmatic**: [unitsdb-ruby](/software/unitsdb-ruby), [unitsdb-ts](/software/unitsdb-ts), [unitsdb-py](/software/unitsdb-py) and [unitsdb-rs](/software/unitsdb-rs) — libraries for querying UnitsDB in Ruby, TypeScript, Python and Rust
 - **Raw data**: [GitHub](https://github.com/unitsml/unitsdb) — YAML source files and schemas
 
 ### Using UnitsDB definitions
@@ -255,6 +256,15 @@ UnitsDB entries use systematic IDs (e.g., `NISTu1` for meter). You can reference
 
 ## Programmatic access
 
+UnitsML runtimes are available in Ruby, TypeScript, Python and Rust. They share the same core capabilities; see [CLI, MCP, and feature coverage](/software/tools-and-capabilities) for the full capability matrix, the `unitsml` command line and the `unitsml-mcp` server.
+
+| Capability | Ruby | TypeScript | Python | Rust |
+|------------|------|------------|--------|------|
+| Renderers: UnitsML XML, MathML, LaTeX, AsciiMath, Unicode, HTML | Yes | Yes | Not yet | Not yet |
+| Exact conversion, equivalency, logarithmic levels, UCUM | Yes | Yes | Yes | Yes |
+| Localized display names | Yes | Yes | Yes | Yes |
+| Caller-supplied conversion definitions | Yes | Yes | Not yet | Partial (`Register::insert` factors only) |
+
 ### Ruby (unitsml-ruby)
 
 ```ruby
@@ -267,6 +277,43 @@ formula.to_mathml   # MathML representation
 formula.to_latex    # LaTeX representation
 formula.to_unicode  # Unicode text
 formula.to_xml      # UnitsML XML
+```
+
+### TypeScript (unitsml-ts)
+
+```ts
+import { Quantity, parse } from "unitsml";
+
+const formula = await parse("unitsml(m/s^2)");
+formula.toLatex();
+
+// Exact conversion, or across dimensions with an equivalence
+(await (await Quantity.parse(100, "km/h")).convertTo("m/s")).value.toString();
+// "250/9"
+(await (await Quantity.parse(500, "nm")).convertTo("THz", { equivalence: "spectral" })).value.toString();
+```
+
+### Python (unitsml-py)
+
+```python
+import unitsml
+
+unitsml.convert("100", "km/h", "m/s")["magnitude"]                        # "250/9"
+unitsml.convert("500", "nm", "THz", equivalence="spectral")["magnitude"]  # "149896229/250000"
+unitsml.to_ucum("kg*m/s^2")                                               # "kg.m.s-2"
+```
+
+### Rust (unitsml-rs)
+
+```rust
+use unitsml_rs::{rational, Quantity, Register, UnitTerm};
+
+let db = Register::default();
+let celsius = db.resolve(&[UnitTerm::new("degC")])?;
+let kelvin = db.resolve(&[UnitTerm::new("K")])?;
+let room = Quantity::new(rational("20")?, celsius);
+let converted = room.convert(&kelvin)?;
+assert_eq!(converted.magnitude(), &rational("293.15")?);
 ```
 
 ### Ruby (unitsdb-ruby)
@@ -283,6 +330,12 @@ units = db.find_by_symbol("m")
 # Search names, identifiers, and descriptions
 results = db.search(text: "meter")
 ```
+
+### TypeScript, Python and Rust (unitsdb)
+
+- [unitsdb-ts](/software/unitsdb-ts) — `npm install unitsdb`, then `Unitsdb.findUnitBySymbolId("m")`
+- [unitsdb-py](/software/unitsdb-py) — `pip install unitsdb`, then `unitsdb.find(unitsdb.Lookup.UNIT_SYMBOL, "m")`
+- [unitsdb-rs](/software/unitsdb-rs) — `cargo add unitsdb-rs`, then `unitsdb_rs::find(Lookup::UnitSymbol, "m")`
 
 ### XML processing (any language)
 
@@ -309,7 +362,7 @@ java -jar jing.jar https://schema.unitsml.org/unitsml/unitsml-v1.0.xsd document.
 
 ### Dimensional consistency
 
-While XML Schema validation checks structural correctness, **dimensional consistency** — ensuring that units match their declared dimensions and that conversions are dimensionally valid — requires application-level logic. This is where tools built on UnitsDB (like unitsml-ruby) add value.
+While XML Schema validation checks structural correctness, **dimensional consistency** — ensuring that units match their declared dimensions and that conversions are dimensionally valid — requires application-level logic. This is where tools built on UnitsDB (the unitsml runtimes in Ruby, TypeScript, Python and Rust) add value.
 
 ## Best practices
 
@@ -362,5 +415,6 @@ The complete UnitsML 1.0 schema documentation is available interactively at:
 - [What is UnitsML](/learn/what-is-unitsml) — conceptual overview
 - [How UnitsML works](/learn/how-it-works) — technical architecture
 - [Incorporating UnitsML](/learn/incorporating-unitsml) — integration methods
-- [Software](/software/) — tools and libraries
+- [Software](/software/) — tools and libraries in Ruby, TypeScript, Python and Rust
+- [CLI, MCP, and feature coverage](/software/tools-and-capabilities) — the `unitsml` command line, the `unitsml-mcp` server and the capability matrix
 - [FAQ](/about#frequently-asked-questions) — frequently asked questions

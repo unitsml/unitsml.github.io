@@ -236,7 +236,7 @@ While UnitsML is defined as an XML Schema, its data model — units, quantities,
 - **JSON** — The UnitsML data model can be serialized as JSON for web APIs and modern applications. UnitsDB provides a complete JSON index at [`/unitsdb/index.json`](https://www.unitsdb.org/index.json).
 - **YAML** — UnitsDB uses YAML as its native data format, aligned with the UnitsML data model. Each entity type has a dedicated [YAML schema](/schema) for validation.
 - **JSON-LD** — UnitsDB provides linked data exports with `@context`, `@id`, and `@type` for semantic web applications. Download per-type collections or the complete dataset from the [UnitsDB browser](https://www.unitsdb.org/).
-- **Databases** — UnitsDB implements the UnitsML data model in a queryable database, accessible via the [unitsml-ruby](/software/unitsml-ruby) gem.
+- **Databases** — UnitsDB implements the UnitsML data model in a queryable database, accessible through the unitsml and unitsdb runtimes for [Ruby](/software/unitsdb-ruby), [TypeScript](/software/unitsdb-ts), [Python](/software/unitsdb-py) and [Rust](/software/unitsdb-rs).
 
 The key concepts (unit identification, dimensional analysis, conversion factors, quantity-unit relationships) are independent of the XML serialization format.
 

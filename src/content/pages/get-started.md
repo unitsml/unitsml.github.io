@@ -29,7 +29,7 @@ Everything you need to start using UnitsML in your projects — whether you're e
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
     </div>
     <h3>Programmatic Access</h3>
-    <p>Use the unitsml and unitsdb Ruby gems from your applications.</p>
+    <p>Use the unitsml and unitsdb libraries from Ruby, TypeScript, Python or Rust.</p>
   </a>
 </div>
 
@@ -89,16 +89,18 @@ The interactive schema browser provides documentation for all UnitsML schema com
 
 ## Programmatic Access {#programmatic-access}
 
-Use the **unitsml** gem to parse and render UnitsML expressions, and the **unitsdb** gem to query UnitsDB data, from Ruby applications:
+The **unitsml** libraries parse unit expressions, convert quantities exactly (including equivalency and logarithmic level conversions), encode and decode UCUM codes, and render localized names. The **unitsdb** libraries give typed access to the UnitsDB dataset. Both are available in Ruby, TypeScript, Python and Rust.
 
 ### Install
 
 ```bash
-gem install unitsml   # UnitsML expressions (MathML, LaTeX, XML)
-gem install unitsdb   # UnitsDB data (units, quantities, dimensions, …)
+gem install unitsml unitsdb                 # Ruby
+npm install unitsml unitsdb asciiunits      # TypeScript / JavaScript (Node, browsers, Workers)
+pip install unitsml unitsdb asciiunits      # Python
+cargo add unitsml-rs unitsdb-rs             # Rust
 ```
 
-### Parse a unit expression
+### Parse and convert
 
 ```ruby
 require 'unitsml'
@@ -108,13 +110,62 @@ formula = Unitsml.parse("unitsml(m/s^2)")
 
 puts formula.to_mathml
 puts formula.to_latex
+
+# Convert quantities exactly, or across dimensions with an equivalence
+Unitsml::Quantity.new(value: 100, unit: "km/h").convert_to("m/s").value
+Unitsml::Quantity.new(value: 500, unit: "nm").convert_to("THz", equivalence: :spectral).value
 ```
 
-See the [unitsml-ruby page](/software/unitsml-ruby) and the [unitsdb-ruby page](/software/unitsdb-ruby) for the full APIs.
+```ts
+import { Quantity, parse } from "unitsml";
+
+const formula = await parse("unitsml(m/s^2)");
+formula.toLatex();
+
+const speed = await Quantity.parse(100, "km/h");
+(await speed.convertTo("m/s")).value.toString();  // "250/9"
+
+const photon = await Quantity.parse(500, "nm");
+(await photon.convertTo("THz", { equivalence: "spectral" })).value.toString();
+```
+
+```python
+import unitsml
+
+unitsml.convert("100", "km/h", "m/s")["magnitude"]                        # "250/9"
+unitsml.convert("500", "nm", "THz", equivalence="spectral")["magnitude"]  # "149896229/250000"
+unitsml.to_ucum("kg*m/s^2")                                               # "kg.m.s-2"
+```
+
+```rust
+use unitsml_rs::{rational, Quantity, Register, UnitTerm};
+
+let db = Register::default();
+let celsius = db.resolve(&[UnitTerm::new("degC")])?;
+let kelvin = db.resolve(&[UnitTerm::new("K")])?;
+let room = Quantity::new(rational("20")?, celsius);
+let converted = room.convert(&kelvin)?;
+```
+
+See the [Software](/software/) pages for the full API of each runtime:
+[unitsml-ruby](/software/unitsml-ruby) · [unitsml-ts](/software/unitsml-ts) · [unitsml-py](/software/unitsml-py) · [unitsml-rs](/software/unitsml-rs),
+and the matching `unitsdb` packages: [unitsdb-ruby](/software/unitsdb-ruby) · [unitsdb-ts](/software/unitsdb-ts) · [unitsdb-py](/software/unitsdb-py) · [unitsdb-rs](/software/unitsdb-rs).
+
+### Command line and MCP server
+
+The Ruby gem and the TypeScript npm package install a `unitsml` command for `parse`, `convert` and `lookup`:
+
+```bash
+unitsml convert 100 km/h --to m/s
+unitsml convert 500 nm --to THz --equivalence spectral
+```
+
+The TypeScript package also ships `unitsml-mcp`, a Model Context Protocol server exposing parsing, rendering, conversion, lookup and UCUM tools to MCP clients. See [CLI, MCP, and feature coverage](/software/tools-and-capabilities) for commands, MCP configuration and the capability matrix across all four runtimes.
 
 ## Next steps
 
 - Read the [UnitsML Guide](/learn/guide) for in-depth usage patterns
 - Learn [how to incorporate UnitsML](/learn/incorporating-unitsml) into other markup languages
 - Understand [what UnitsML is](/learn/what-is-unitsml) and the problems it solves
+- Explore the [Software](/software/) pages and the [CLI and MCP tools](/software/tools-and-capabilities)
 - Explore [UnitsDB](https://www.unitsdb.org/) — the complete units database

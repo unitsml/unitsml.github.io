@@ -103,4 +103,4 @@ Unit, Prefix, and Dimension schemas include **6-format symbol representations**:
 - [UnitsDB](https://www.unitsdb.org/) — browse the complete database with @@unitsdb.total@@ entries
 - [How UnitsML Works](/learn/how-it-works) — technical architecture overview
 - [UnitsML Guide](/learn/guide) — usage guide with examples
-- [unitsml-ruby](/software/unitsml-ruby) — Ruby gem for programmatic access
+- [Software](/software/) — unitsml and unitsdb runtimes for Ruby, TypeScript, Python and Rust

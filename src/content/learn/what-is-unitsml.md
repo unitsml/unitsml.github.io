@@ -177,7 +177,7 @@ UnitsDB is a comprehensive database of scientific units of measure, originally d
 - **Quantities** — @@unitsdb.quantities@@ quantities with unit associations
 - **Conversion factors** between units
 
-Browse the full interactive database at [www.unitsdb.org](https://www.unitsdb.org/). The [unitsml-ruby](/software/unitsml-ruby) gem provides programmatic access.
+Browse the full interactive database at [www.unitsdb.org](https://www.unitsdb.org/). The unitsml and unitsdb runtimes for [Ruby](/software/unitsml-ruby), [TypeScript](/software/unitsml-ts), [Python](/software/unitsml-py) and [Rust](/software/unitsml-rs) provide programmatic access.
 
 ## Relationship to the International System of Units (SI)
 
