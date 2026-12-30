@@ -39,7 +39,7 @@ If you're building software that handles scientific measurements, UnitsML provid
 - Precise unit definitions with symbols in 6 representations (ASCII, Unicode, HTML, LaTeX, MathML, id)
 - Built-in conversion algorithms via linear equation factors
 - Integration with [UnitsDB](https://www.unitsdb.org/) for comprehensive unit data
-- Programmatic access via the [unitsml-ruby](/software/unitsml-ruby) gem
+- Programmatic access via the unitsml runtimes for [Ruby](/software/unitsml-ruby), [TypeScript](/software/unitsml-ts), [Python](/software/unitsml-py) and [Rust](/software/unitsml-rs)
 
 **Examples:** Scientific computing libraries, measurement instrument software, data validation tools, laboratory automation systems.
 
@@ -120,7 +120,7 @@ UnitsML underpins unit representation in ECLASS, which provides semantic identif
     <div class="entry-arrow">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </div>
-    <div class="entry-action">Use the unitsml-ruby gem for programmatic access, or parse UnitsML XML with standard libraries</div>
+    <div class="entry-action">Use the unitsml libraries for Ruby, TypeScript, Python or Rust, or parse UnitsML XML with standard libraries</div>
   </div>
   <div class="entry-path">
     <div class="entry-role">Data managers</div>

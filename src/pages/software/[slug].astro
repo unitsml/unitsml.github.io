@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import ContentLayout from '@layouts/ContentLayout.astro';
+import { softwareSidebarItems as sidebarItems } from '@data/software-nav';
 
 export async function getStaticPaths() {
   const software = await getCollection('software');
@@ -12,12 +13,6 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props;
 const { Content } = await render(page);
-
-const sidebarItems = [
-  { text: 'Overview', link: '/software' },
-  { text: 'unitsdb-ruby', link: '/software/unitsdb-ruby' },
-  { text: 'unitsml-ruby', link: '/software/unitsml-ruby' },
-];
 ---
 
 <ContentLayout title={page.data.title} description={page.data.description} sidebarTitle="Software" sidebarItems={sidebarItems}>
