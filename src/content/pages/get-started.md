@@ -89,7 +89,7 @@ The interactive schema browser provides documentation for all UnitsML schema com
 
 ## Programmatic Access {#programmatic-access}
 
-The **unitsml** libraries parse unit expressions, convert quantities exactly (including equivalency and logarithmic level conversions), encode and decode UCUM codes, and render localized names. The **unitsdb** libraries give typed access to the UnitsDB dataset. Both are available in Ruby, TypeScript, Python and Rust.
+The **unitsml** libraries parse unit expressions, convert quantities exactly (including equivalency and logarithmic level conversions), render UnitsML XML, MathML, LaTeX, AsciiMath, HTML and Unicode, execute caller-supplied conversion definitions, encode and decode UCUM codes, and render localized names. The **unitsdb** libraries give typed access to the UnitsDB dataset. Both are available in Ruby, TypeScript, Python and Rust.
 
 ### Install
 
@@ -153,7 +153,7 @@ and the matching `unitsdb` packages: [unitsdb-ruby](/software/unitsdb-ruby) · [
 
 ### Command line and MCP server
 
-The Ruby gem and the TypeScript npm package install a `unitsml` command for `parse`, `convert` and `lookup`:
+The Ruby gem and the TypeScript npm package install a `unitsml` command for `parse`, `convert` and `lookup`, and the Rust crate builds the same command with its `cli` feature (`cargo install unitsml-rs --features cli`):
 
 ```bash
 unitsml convert 100 km/h --to m/s

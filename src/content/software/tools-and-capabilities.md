@@ -139,7 +139,7 @@ The relation stays exact rational arithmetic: a power or logarithm that is not r
 
 ### UCUM codes
 
-`to_ucum` composes a parsed formula's UCUM code and `from_ucum` reads a UCUM code back into a formula, through the `ucum` identifiers on the UnitsDB units and prefixes. A formula is a product of unit powers, which UCUM writes with `.` and a signed exponent: `kg*m/s^2` → `kg.m.s-2`, `degC` → `Cel`, `km/h` → `km.h-1`. Roots, fractional powers, dimensions and units without a UCUM code are refused, as are codes with an unknown unit, a numeric factor or a broken atom. Ruby and TypeScript replay the shared unitsml-testsuite UCUM corpus.
+`to_ucum` composes a parsed formula's UCUM code and `from_ucum` reads a UCUM code back into a formula, through the `ucum` identifiers on the UnitsDB units and prefixes. A formula is a product of unit powers, which UCUM writes with `.` and a signed exponent: `kg*m/s^2` → `kg.m.s-2`, `degC` → `Cel`, `km/h` → `km.h-1`. Roots, fractional powers, dimensions and units without a UCUM code are refused, as are codes with an unknown unit, a numeric factor or a broken atom. All four runtimes replay the shared unitsml-testsuite UCUM corpus.
 
 ### Localized display names
 

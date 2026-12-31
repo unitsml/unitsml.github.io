@@ -15,7 +15,7 @@ export const projects: Project[] = [
   {
     name: 'unitsml-ruby',
     version: '',
-    description: 'Library to work with UnitsML in Ruby — parse unit expressions, convert quantities, generate MathML, and handle dimensional analysis.',
+    description: 'Library to work with UnitsML in Ruby — parse unit expressions, convert quantities, render UnitsML XML, MathML, LaTeX, AsciiMath, HTML and Unicode, and handle dimensional analysis.',
     github: 'https://github.com/unitsml/unitsml-ruby',
     page: '/software/unitsml-ruby',
     registry: 'RubyGems',
@@ -35,7 +35,7 @@ export const projects: Project[] = [
   {
     name: 'unitsml',
     version: '',
-    description: 'TypeScript runtime for UnitsML — parse, convert and render unit expressions, with equivalency, logarithmic levels, UCUM, localization, the CLI and the MCP server.',
+    description: 'TypeScript runtime for UnitsML — parse, convert and render unit expressions, with equivalency, logarithmic levels, UCUM, conversion definitions, localization, the CLI and the MCP server.',
     github: 'https://github.com/unitsml/unitsml-ts',
     page: '/software/unitsml-ts',
     registry: 'npm',
@@ -64,7 +64,7 @@ export const projects: Project[] = [
   {
     name: 'unitsml',
     version: '',
-    description: 'Python runtime for UnitsML — exact conversions through the native Rust engine, with equivalency, logarithmic levels, UCUM and localized names.',
+    description: 'Python runtime for UnitsML — exact conversions through the native Rust engine, with equivalency, logarithmic levels, UCUM, renderers, conversion definitions and localized names.',
     github: 'https://github.com/unitsml/unitsml-py',
     page: '/software/unitsml-py',
     registry: 'PyPI',
@@ -93,7 +93,7 @@ export const projects: Project[] = [
   {
     name: 'unitsml-rs',
     version: '',
-    description: 'Exact UnitsML quantity algebra in Rust — conversions, equivalency, logarithmic levels, UCUM, localization and a C/JSON ABI.',
+    description: 'Exact UnitsML quantity algebra in Rust — conversions, equivalency, logarithmic levels, UCUM, renderers, conversion definitions, localization, the CLI and a C/JSON ABI.',
     github: 'https://github.com/unitsml/unitsml-rs',
     page: '/software/unitsml-rs',
     registry: 'crates.io',
