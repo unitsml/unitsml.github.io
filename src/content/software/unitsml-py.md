@@ -1,6 +1,6 @@
 ---
 title: unitsml-py
-description: Python runtime for UnitsML — exact conversions, equivalency, logarithmic levels, UCUM codes and localized names with the PyPI unitsml package
+description: Python runtime for UnitsML — exact conversions, equivalency, logarithmic levels, UCUM codes, renderers, conversion definitions and localized names with the PyPI unitsml package
 ---
 
 # unitsml-py
@@ -71,7 +71,7 @@ Logarithmic level units convert through the same path. A level whose power is no
 unitsml.convert("0", "dBm", "W")["magnitude"]  # "1/1000"
 ```
 
-Levels such as `dBW`, `dBV` and `dBuV` that the installed AsciiUnits grammar does not parse as expressions can be named directly as `terms` in `evaluate`.
+Levels such as `dBW`, `dBV` and `dBuV` also parse as expressions through the installed AsciiUnits parser and can equally be named directly as `terms` in `evaluate`.
 
 ### UCUM codes
 
@@ -84,6 +84,40 @@ unitsml.from_ucum("kg.m.s-2") # {"terms": [...]}
 
 UCUM refusals — a unit, prefix or exponent without a UCUM spelling, an unknown UCUM atom, or an empty or malformed code — raise `UcumError`, an `EvaluationError` subclass with code `ucum_error`.
 
+### Conversion definitions
+
+`convert(value, source, target, equivalence=None, definitions=None, document_units=None)` also accepts caller conversion definitions. `definitions` is a mapping from a unit identifier or symbol to a UnitsML `Float64ConversionFrom` XML string (or the wire-format list of `{"key", "xml"}` entries), and `document_units` maps document-local `#fragment` identifiers to caller values:
+
+```python
+kelvin = ('<Float64ConversionFrom xml:id="K_from_degC" initialUnit="#NISTu23" '
+          'finalAddend="273.15" exact="true"/>')
+unitsml.convert("20", "degC", "K", definitions={"K": kelvin})["magnitude"]  # "5863/20"
+```
+
+Each definition replaces that unit's canonical factor and offset for the request and must agree with the published UnitsDB data within the reference relative tolerance. `evaluate` forwards `definitions`, `document_units`, `xml`, `direction`, `input`, `format`, `register` and `equivalence` unchanged, so the `canonical`, `definition` and `resolve_initial_unit` wire operations are available too. Conversion-definition refusals (a non-executable `SpecialConversionFrom` / `WSDLConversionFrom`, an affine definition at a power, a definition disagreeing with canonical data, an unresolvable `initialUnit`) raise `EvaluationError` with code `conversion_error`.
+
+### Renderers
+
+`render(expression, format, *, extras=None, options=None)` renders a unit expression in one of seven formats, each with a typed helper:
+
+| Function | Format |
+|----------|--------|
+| `to_norm_text(expression, ...)` | normalized expression text (`norm_text`) |
+| `to_xml(expression, ...)` | UnitsML XML `Unit` document |
+| `to_latex(expression, ...)` | LaTeX formula |
+| `to_asciimath(expression, ...)` | AsciiMath formula |
+| `to_html(expression, ...)` | HTML formula |
+| `to_unicode(expression, ...)` | Unicode formula |
+| `to_mathml(expression, ...)` | MathML document |
+
+```python
+unitsml.to_latex("kg*m/s^2")
+unitsml.to_unicode("unitsml(m, value: 10.5)")   # "10.5 m"
+unitsml.to_xml("unitsml(kg, name: custom kilogram)")
+```
+
+The expression may carry the `unitsml(...)` wrapper and trailing comma-separated `key: value` extras (`name`, `symbol`, `multiplier`, `value`, `quantity`), which are passed to the renderers; explicit `extras` override inline extras, and `options` maps `multiplier`, `value` and the boolean `explicit_parenthesis`. Missing render data or a MathML serialization refusal raises `RenderError` (an `EvaluationError` subclass with code `render_error`); an unknown format, a malformed model, or an unknown extras/options key raises `EvaluationError` with code `invalid_request`. The `manylinux2014` i686 wheel is built without the renderers (that 32-bit toolchain cannot compile `mml-rs 0.1.1`) and raises `invalid_request` there; every other wheel includes them.
+
 ## Errors
 
 `evaluate` returns the native value mapping on success and raises a typed error on refusal:
@@ -95,9 +129,10 @@ UCUM refusals — a unit, prefix or exponent without a UCUM spelling, an unknown
 | `IndeterminateError` | The result is indeterminate (for example division by zero) |
 | `ResourceLimitError` | Subclass of `EvaluationError`: the native arithmetic budget was reached |
 | `UcumError` | Subclass of `EvaluationError`: the requested UCUM code or expression was refused |
+| `RenderError` | Subclass of `EvaluationError`: the requested rendering was refused (`render_error`) |
 | `NativeRuntimeError` | The native extension or its reply could not be used |
 
-`evaluate_wire(request)` is the low-level wire ABI: it accepts JSON text (`str`) or UTF-8 `bytes`, sends the version-1 structural request unchanged, and returns the complete ABI envelope without interpreting it. The wire operations are `identify`, `resolve`, `convert`, `add`, `subtract`, `multiply`, `divide`, `scale`, `divide_by`, `compare`, `ratio`, `to_ucum` and `from_ucum`.
+`evaluate_wire(request)` is the low-level wire ABI: it accepts JSON text (`str`) or UTF-8 `bytes`, sends the version-1 structural request unchanged, and returns the complete ABI envelope without interpreting it. The wire operations are `identify`, `resolve`, `convert`, `add`, `subtract`, `multiply`, `divide`, `scale`, `divide_by`, `compare`, `ratio`, `to_ucum`, `from_ucum`, `canonical`, `definition`, `resolve_initial_unit` and `render`.
 
 ## Localization
 
@@ -112,12 +147,11 @@ loc.display_name({"unit": "NISTu1"}, "de")
 loc.format({"unit": "u:meter"}, "5", "other", "de")
 ```
 
-`unitsml.localization` is separate from the unit renderers: it renders localized names and expressions and does not provide UnitsML XML, MathML, LaTeX, AsciiMath, Unicode or HTML renderers.
+`unitsml.localization` is separate from the formula renderers (`render` / `to_*`): it renders localized names and expressions from the `unitsdb-locale` corpus and does not produce UnitsML XML, MathML, LaTeX, AsciiMath, HTML or Unicode unit formulas.
 
-## Not yet supported
+## Testsuite replay
 
-- **Renderers** — UnitsML XML, MathML, LaTeX, AsciiMath, Unicode and HTML rendering is not available in the Python wheel (0 of 93 render corpus rows executed). No renderer is emulated or faked.
-- **Caller-supplied conversion definitions** — definition execution, `initialUnit` resolution and typed conversion-XML refusals are not supported (16 of 41 conversion corpus rows).
+The package replays the shared unitsml-testsuite conversion corpus (41 of 41 rows) and render corpus (91 render rows across all seven formats) at the commit unitsml-ruby pins.
 
 See [CLI, MCP, and feature coverage](/software/tools-and-capabilities) for the cross-runtime capability matrix.
 
@@ -127,7 +161,7 @@ The Python runtime is published as a small set of packages:
 
 | Package | Role |
 |---------|------|
-| `unitsml` | Exact evaluation and conversion, equivalency, logarithmic levels, UCUM and localization |
+| `unitsml` | Exact evaluation and conversion, equivalency, logarithmic levels, UCUM, renderers, conversion definitions and localization |
 | [`unitsdb`](/software/unitsdb-py) | Source-pinned UnitsDB dataset and lookup tables |
 | `asciiunits` | Native structural parser for edition-2 AsciiUnits expressions |
 
