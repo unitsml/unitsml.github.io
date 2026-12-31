@@ -5,24 +5,24 @@ description: The unitsml command line, the unitsml-mcp Model Context Protocol se
 
 # CLI, MCP, and feature coverage
 
-UnitsML ships four runtimes — Ruby, TypeScript, Python and Rust — with a shared command line in Ruby and TypeScript, an MCP server in TypeScript, and the same core conversions and unit operations across all four. This page covers the command line, the MCP server, and what each runtime supports today.
+UnitsML ships four runtimes — Ruby, TypeScript, Python and Rust — with a command line in Ruby, TypeScript and Rust, an MCP server in TypeScript, and the same core conversions and unit operations across all four. This page covers the command line, the MCP server, and what each runtime supports today.
 
 ## Command line
 
-The `unitsml` executable is installed by both the Ruby gem and the TypeScript npm package and exposes the same commands:
+The `unitsml` executable is installed by the Ruby gem and the TypeScript npm package, and built by the Rust crate's optional `cli` feature (`cargo install unitsml-rs --features cli`). All three expose the same commands:
 
-| Command | Ruby | TypeScript |
-|---------|------|------------|
-| `unitsml parse EXPRESSION [--format FORMAT] [--json]` | Yes | Yes |
-| `unitsml convert VALUE UNIT --to TARGET [--equivalence NAME] [--decimal] [--json]` | Yes | Yes |
-| `unitsml convert ... --definitions FILE` | Yes | — |
-| `unitsml lookup QUERY [--quantities, --prefixes or --dimensions] [--json]` | Yes | Yes |
-| `unitsml version` | Yes | Yes |
-| `unitsml help [COMMAND]` | Yes | Yes |
+| Command | Ruby | TypeScript | Rust (`cli` feature) |
+|---------|------|------------|----------------------|
+| `unitsml parse EXPRESSION [--format FORMAT] [--json]` | Yes | Yes | Yes (`--format` also accepts `ucum`) |
+| `unitsml convert VALUE UNIT --to TARGET [--equivalence NAME] [--decimal] [--json]` | Yes | Yes | Yes |
+| `unitsml convert ... --definitions FILE` | Yes | — | Yes |
+| `unitsml lookup QUERY [--quantities, --prefixes or --dimensions] [--json]` | Yes | Yes | Yes |
+| `unitsml version` | Yes | Yes | Yes |
+| `unitsml help [COMMAND]` | Yes | Yes | Yes |
 
-`parse` summarizes a parsed expression: normalised text, dimension and primary quantity kind. With `--format` (`xml`, `mathml`, `latex`, `asciimath`, `html` or `unicode`), it renders one format; with `--json` it prints a machine-readable object. `convert` takes an integer, decimal or rational value (`100`, `1.5`, `3/2`) and prints the exact rational by default, or the float with `--decimal`; `--equivalence` accepts `spectral`, `mass_energy` or `temperature_energy`. `lookup` finds a UnitsDB record by symbol, identifier or name; the default collection is units.
+`parse` summarizes a parsed expression: normalised text, dimension and primary quantity kind. With `--format` (`xml`, `mathml`, `latex`, `asciimath`, `html` or `unicode`; Rust also accepts `ucum`), it renders one format; with `--json` it prints a machine-readable object. Inline `key: value` extras (`name`, `symbol`, `multiplier`, `value`, `quantity`) are passed to the renderers. `convert` takes an integer, decimal or rational value (`100`, `1.5`, `3/2`) and prints the exact rational by default, or the float with `--decimal`; `--equivalence` accepts `spectral`, `mass_energy` or `temperature_energy`. `lookup` finds a UnitsDB record by symbol, identifier or name; the default collection is units.
 
-In Ruby, `--definitions FILE` names a UnitsML `<Unit>` document whose `Float64ConversionFrom` supplies a missing conversion hop.
+`--definitions FILE` names a UnitsML `<Unit>` document whose `Float64ConversionFrom` supplies a missing conversion hop.
 
 ```bash
 # Ruby (gem install unitsml)
@@ -43,7 +43,15 @@ npx --package unitsml unitsml convert 500 nm --to THz --equivalence spectral
 npx --package unitsml unitsml lookup work --quantities --json
 ```
 
-Exit codes are the same in both runtimes: `0` on success, `1` on a UnitsML error (an unparseable expression, a failed conversion, or a lookup with no match), and `2` on a usage error, with the message on stderr.
+```bash
+# Rust (cargo install unitsml-rs --features cli)
+unitsml parse m/s --format latex
+unitsml parse unitsml(degK) --format xml
+unitsml convert 500 nm --to THz --equivalence spectral
+unitsml lookup degK
+```
+
+Exit codes are the same in every runtime: `0` on success, `1` on a UnitsML error (an unparseable expression, a failed conversion, or a lookup with no match), and `2` on a usage error, with the message on stderr.
 
 ## MCP server
 
@@ -77,16 +85,16 @@ A unit error — an unparseable expression, a failed conversion, no matching rec
 
 | Capability | Ruby | TypeScript | Python | Rust |
 |------------|------|------------|--------|------|
-| Parse AsciiUnits expressions | Yes | Yes | Yes (`asciiunits`) | Through the AsciiUnits parser (`terms_from_asciiunits`); no independent text parser |
-| Renderers: UnitsML XML, MathML, LaTeX, AsciiMath, Unicode, HTML | Yes | Yes | **Not yet** | **Not yet** |
+| Parse AsciiUnits expressions | Yes | Yes | Yes (`asciiunits`) | Yes (`asciiunits` crate; CLI) |
+| Renderers: UnitsML XML, MathML, LaTeX, AsciiMath, Unicode, HTML | Yes | Yes | Yes (`render`, `to_*`; 2 rows skipped where the reference raises) | Yes (`render_model`, wire `render`; `render` feature default on) |
 | Exact conversion and arithmetic | Yes | Yes | Yes | Yes |
 | Equivalency: `spectral`, `mass_energy`, `temperature_energy` | Yes | Yes | Yes | Yes |
 | Logarithmic level conversions | Yes | Yes | Yes | Yes |
 | UCUM encode/decode | Yes | Yes | Yes | Yes |
 | Localized display names | Yes (via `unitsdb-locale`) | Yes (`unitsml/localization`) | Yes (`unitsml.localization`) | Yes (`localization` feature, default on) |
-| Caller-supplied conversion definitions | Yes (`definitions:`) | Yes (`ConversionDefinition`, `withRegister`) | **Not yet** | Partial: `Register::insert` factors; no XML definition interpreter |
+| Caller-supplied conversion definitions | Yes (`definitions:`) | Yes (`ConversionDefinition`, `withRegister`) | Yes (`definitions`, `document_units`) | Yes (`Definition`, `Definitions`, `canonical` / `definition` / `resolve_initial_unit`) |
 
-The Python runtime is a thin wrapper over the Rust engine, so it shares the Rust core's conversions, equivalency, logarithmic levels, UCUM and localization. Neither Python nor Rust provides the six unit renderers today. Python also does not yet execute caller-supplied conversion definitions (definition execution, `initialUnit` resolution and typed conversion-XML refusals are unsupported).
+The Python runtime is a thin wrapper over the Rust engine, so it mirrors the Rust core's conversions, equivalency, logarithmic levels, UCUM, renderers, conversion definitions and localization. Both replay the shared testsuite corpora: 41 of 41 conversion rows and 91 render rows across the seven formats (2 frozen rows where the reference raises are skipped).
 
 ## Feature notes
 
@@ -142,16 +150,18 @@ Each runtime renders localized display names and expressions through the `unitsd
 - **Python** — `unitsml.localization` (`Localization.from_path(...)` or `UNITSDB_LOCALE_CORPUS`).
 - **Rust** — the `localization` module, behind the default Cargo feature of the same name.
 
-Localized rendering is separate from the six unit renderers; the Python module, for example, renders localized names and expressions and does not provide UnitsML XML, MathML, LaTeX, AsciiMath, Unicode or HTML output.
+Localized rendering is separate from the six unit renderers; `unitsml.localization`, for example, renders localized names and expressions and does not provide UnitsML XML, MathML, LaTeX, AsciiMath, Unicode or HTML formulas (those come from `unitsml.render` / `to_*`).
 
 ### Renderers and caller conversion definitions
 
-Ruby and TypeScript render UnitsML XML, MathML, LaTeX, AsciiMath, Unicode and HTML and execute caller-supplied conversion definitions:
+Every runtime renders UnitsML XML, MathML, LaTeX, AsciiMath, Unicode and HTML and executes caller-supplied conversion definitions:
 
 - **Ruby** — `definitions:` on `convert_to` accepts `Unitsml::Conversion::Definition` objects built from `Float64ConversionFrom` XML.
 - **TypeScript** — `ConversionDefinition.fromXml` executes a `Float64ConversionFrom` document, and `withRegister` supplies factors and offsets for units UnitsDB cannot convert.
+- **Python** — `convert(..., definitions=..., document_units=...)`, `render(expression, format)` and the seven `to_*` helpers; `RenderError` carries `render_error` refusals and `EvaluationError` carries `conversion_error`.
+- **Rust** — `Definition::from_xml`, `forward` / `inverse`, `resolve_initial_unit`, `Register::set_definitions`, `render_model` / `split_input` and the wire `definition`, `canonical`, `resolve_initial_unit` and `render` operations.
 
-Neither Python nor Rust provides the six renderers, and neither interprets XML conversion definitions. Rust's `Register::insert` still accepts caller affine coefficients and exact dimension vectors. Python's support matrix records 0 of 93 render corpus rows executed and 16 of 41 conversion corpus rows unsupported.
+The `manylinux2014` i686 Python wheel is built without the renderers (its 32-bit `rustc` cannot compile `mml-rs 0.1.1`), and `wasm32-unknown-unknown` Rust builds disable the `render` feature for the same reason. Rust's `Register::insert` also accepts caller affine coefficients and exact dimension vectors directly.
 
 ## Related pages
 

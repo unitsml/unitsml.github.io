@@ -260,10 +260,10 @@ UnitsML runtimes are available in Ruby, TypeScript, Python and Rust. They share 
 
 | Capability | Ruby | TypeScript | Python | Rust |
 |------------|------|------------|--------|------|
-| Renderers: UnitsML XML, MathML, LaTeX, AsciiMath, Unicode, HTML | Yes | Yes | Not yet | Not yet |
+| Renderers: UnitsML XML, MathML, LaTeX, AsciiMath, Unicode, HTML | Yes | Yes | Yes | Yes |
 | Exact conversion, equivalency, logarithmic levels, UCUM | Yes | Yes | Yes | Yes |
 | Localized display names | Yes | Yes | Yes | Yes |
-| Caller-supplied conversion definitions | Yes | Yes | Not yet | Partial (`Register::insert` factors only) |
+| Caller-supplied conversion definitions | Yes | Yes | Yes | Yes |
 
 ### Ruby (unitsml-ruby)
 
@@ -301,6 +301,7 @@ import unitsml
 unitsml.convert("100", "km/h", "m/s")["magnitude"]                        # "250/9"
 unitsml.convert("500", "nm", "THz", equivalence="spectral")["magnitude"]  # "149896229/250000"
 unitsml.to_ucum("kg*m/s^2")                                               # "kg.m.s-2"
+unitsml.to_latex("kg*m/s^2")                                              # LaTeX formula
 ```
 
 ### Rust (unitsml-rs)
