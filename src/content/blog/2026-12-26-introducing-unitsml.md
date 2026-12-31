@@ -275,10 +275,12 @@ Every UnitsDB entry carries a mandatory organization-neutral UnitsML identifier
 primary language for every entry, French is provided for units and quantities
 from the BIPM SI Digital Reference, and Japanese for the units added from the
 CLDR corpus. Entries also carry cross-references to the wider unit
-ecosystem: normative references to the BIPM SI Digital Framework and to
-IEC/TS 62720 as published in the IEC Common Data Dictionary, and informative
-references to UCUM and to QUDT. Those links are what let an application bridge
-between UnitsML and the unit systems it already meets.
+ecosystem: normative references to the BIPM SI Digital Framework, and
+informative references to the BIPM SI Brochure, NIST SP 811, IEC/TS 62720 as
+published in the IEC Common Data Dictionary, UCUM, QUDT, and other sources
+for specialized units. Every unit carries at least one informative reference.
+Those links are what let an application bridge between UnitsML and the unit
+systems it already meets.
 
 You can browse all of it interactively in the [UnitsDB browser](/unitsdb/), or
 read the data directly at [www.unitsdb.org](https://www.unitsdb.org/).
