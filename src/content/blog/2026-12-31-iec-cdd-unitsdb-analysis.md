@@ -180,7 +180,9 @@ At the time of writing it records five confirmed data defects:
   small (`5.06707479…E-13` m² instead of `5.06707479…E-7` m²), and the
   definition says "0.0254 mm" where one inch is 25.4 mm.
 - **`UAA880` month:** the definition says 2 629 800 s (one twelfth of a
-  365.25-day year) while both conversions give `2.592E+6` s (30 days).
+  365.25-day year), but both conversions give `2.592E+6` s (30 days),
+  matching the standard 30-day month (NIST SP 811: month (30 days) =
+  2.592 000 × 10⁶ s). The definition text is the likely error.
 - **`UAB029` tropical year:** the definition says 31 556 952 s (365.2425
   days) while both conversions give 31 556 926.08 s (365.2422 days).
 
