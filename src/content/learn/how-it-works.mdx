@@ -454,7 +454,7 @@ mathml = formula.to_mathml
 
 The library resolves each component against UnitsDB to look up the correct symbol in each representation format, applies prefix and power transformations, and produces properly structured output.
 
-The same parse-and-render API is available in TypeScript as [unitsml-ts](/software/unitsml-ts). The [Python](/software/unitsml-py) and [Rust](/software/unitsml-rs) runtimes provide exact evaluation and conversion on the shared Rust engine; unit renderers are not yet available there. See [CLI, MCP, and feature coverage](/software/tools-and-capabilities) for the full capability matrix.
+The same parse-and-render API is available in TypeScript as [unitsml-ts](/software/unitsml-ts), in Python as [unitsml-py](/software/unitsml-py) and in Rust as [unitsml-rs](/software/unitsml-rs); the Python and Rust runtimes share the Rust engine and expose the same six unit renderers, along with exact evaluation, conversion, UCUM codes and conversion definitions. See [CLI, MCP, and feature coverage](/software/tools-and-capabilities) for the full capability matrix.
 
 ### Six-format symbol coverage
 
