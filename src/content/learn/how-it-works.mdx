@@ -20,7 +20,7 @@ UnitsML operates across three layers:
   <div class="layer-card layer-db">
     <span class="layer-num">2</span>
     <h3>UnitsDB</h3>
-    <p>A pre-built database of @@unitsdb.total@@ commonly used units, quantities, dimensions, prefixes, scales, and systems. Provides ready-to-use definitions with cross-references to BIPM, UCUM, and QUDT.</p>
+    <p>A pre-built database of @@unitsdb.total@@ commonly used units, quantities, dimensions, prefixes, scales, and systems. Provides ready-to-use definitions with cross-references to the BIPM SI Brochure and Digital SI Framework, NIST SP 811, IEC 62720 / IEC CDD, UCUM, and QUDT.</p>
   </div>
   <div class="layer-card layer-integration">
     <span class="layer-num">3</span>
@@ -213,20 +213,24 @@ UnitsDB entries include **cross-references to major external datasets**, providi
 | Authority | Type | Description | Coverage |
 |-----------|------|-------------|----------|
 | **BIPM SI Digital Framework** | Normative | Official SI definitions from the International Bureau of Weights and Measures | Units, quantities, dimensions, prefixes |
-| **IEC/TS 62720 / IEC CDD** | Normative | IEC Common Data Dictionary units of measurement for computer-based processing | Units, quantities |
+| **BIPM SI Brochure** | Informative | The 9th edition SI Brochure: SI units, accepted non-SI units, and natural/atomic units | SI and SI-accepted units, atomic and natural units |
+| **NIST SP 811** | Informative | Guide for the Use of the International System of Units (SI), Appendix B conversion factors | Units listed in SP 811 (198 units matched) |
+| **IEC/TS 62720 / IEC CDD** | Informative | IEC Common Data Dictionary units of measurement for computer-based processing | Units carrying an IEC 62720 IRDI |
 | **UCUM** | Informative | Unified Code for Units of Measure — used in healthcare (HL7) and scientific computing | Units, prefixes |
 | **QUDT** | Informative | Quantities, Units, Dimensions and Types — comprehensive ontology for engineering and science | Units, quantities, dimensions, prefixes |
+| **Unicode CLDR** | Informative | Localized unit names and plural patterns, including Japanese and traditional units | Units, quantities |
+| **US FDA 21 CFR 101.9** | Informative | Nutrition-labeling reference amounts and units | FDA labeling units |
 
-For example, the metre entry links to BIPM, IEC CDD, UCUM, and QUDT:
+Every unit carries at least one informative reference. For example, the metre entry links to BIPM, UCUM, and QUDT:
 
 ```yaml
 references:
   - type: normative
     authority: si-digital-framework
     uri: http://si-digital-framework.org/SI/units/metre
-  - type: normative
-    authority: iec-cdd
-    uri: http://cdd.iec.ch/cdd/iec62720/iec62720.nsf/UAA176
+  - type: informative
+    authority: si-brochure
+    uri: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf
   - type: informative
     authority: ucum
     uri: ucum:base-unit:code:m
