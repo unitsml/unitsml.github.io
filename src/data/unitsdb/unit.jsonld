@@ -531,7 +531,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -609,7 +609,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -839,7 +839,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu36",
             "name": "minute",
-            "symbol": "min"
+            "symbol": "′"
           }
         }
       ]
@@ -901,7 +901,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -963,7 +963,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -1047,7 +1047,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -1195,7 +1195,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -1406,7 +1406,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -1530,7 +1530,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu36",
             "name": "minute",
-            "symbol": "min"
+            "symbol": "′"
           }
         }
       ]
@@ -1592,7 +1592,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -1984,7 +1984,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -2050,7 +2050,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -2466,7 +2466,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -2872,7 +2872,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -3158,7 +3158,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -3717,7 +3717,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -4087,7 +4087,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -4446,7 +4446,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -5115,7 +5115,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -5322,7 +5322,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -5536,7 +5536,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -5747,7 +5747,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -6356,7 +6356,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -6826,7 +6826,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -7085,7 +7085,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -7209,7 +7209,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -7408,7 +7408,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -7608,7 +7608,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -8160,7 +8160,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -8230,7 +8230,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -8300,7 +8300,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -8605,7 +8605,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -8733,7 +8733,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -10286,7 +10286,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -11719,7 +11719,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -12081,7 +12081,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -12152,7 +12152,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -12231,7 +12231,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -12301,7 +12301,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -12851,7 +12851,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -13273,7 +13273,7 @@
           "value": "0112/2///62720#UAA972"
         }
       ],
-      "symbol": "s",
+      "symbol": "″",
       "rootUnit": true,
       "scaleReference": {
         "@id": "https://unitsml.org/scale/continuous_ratio"
@@ -13319,7 +13319,7 @@
           "value": "u:second_1960"
         }
       ],
-      "symbol": "s",
+      "symbol": "″",
       "rootUnit": true,
       "scaleReference": {
         "@id": "https://unitsml.org/scale/continuous_ratio"
@@ -13365,7 +13365,7 @@
           "value": "u:second_1967"
         }
       ],
-      "symbol": "s",
+      "symbol": "″",
       "rootUnit": true,
       "scaleReference": {
         "@id": "https://unitsml.org/scale/continuous_ratio"
@@ -13457,7 +13457,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         },
         {
@@ -14054,7 +14054,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -16464,7 +16464,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu36",
             "name": "minute",
-            "symbol": "min"
+            "symbol": "′"
           }
         }
       ]
@@ -16526,7 +16526,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -16558,7 +16558,7 @@
           "value": "0112/2///62720#UAA842"
         }
       ],
-      "symbol": "min",
+      "symbol": "′",
       "rootUnit": true,
       "scaleReference": {
         "@id": "https://unitsml.org/scale/continuous_ratio"
@@ -16637,7 +16637,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu36",
             "name": "minute",
-            "symbol": "min"
+            "symbol": "′"
           }
         }
       ]
@@ -16878,7 +16878,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu36",
             "name": "minute",
-            "symbol": "min"
+            "symbol": "′"
           }
         }
       ]
@@ -17868,7 +17868,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -20444,7 +20444,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -20515,7 +20515,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -20940,7 +20940,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -21151,7 +21151,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
@@ -21217,7 +21217,7 @@
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
-            "symbol": "s"
+            "symbol": "″"
           }
         }
       ]
