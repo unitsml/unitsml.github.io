@@ -268,9 +268,34 @@
         "id": "u:solar_radius",
         "name": "solar radius",
         "symbol": "R☉"
+      },
+      {
+        "id": "u:international_chain",
+        "name": "chain (international)",
+        "symbol": "ch"
+      },
+      {
+        "id": "u:international_furlong",
+        "name": "furlong (international)",
+        "symbol": "fur"
+      },
+      {
+        "id": "u:french_gauge",
+        "name": "French gauge",
+        "symbol": "Fg"
+      },
+      {
+        "id": "u:big_point",
+        "name": "big point",
+        "symbol": "bp"
+      },
+      {
+        "id": "u:charriere_gauge",
+        "name": "Charrière gauge",
+        "symbol": "Ch"
       }
     ],
-    "unit_count": 48,
+    "unit_count": 53,
     "identifiers": [
       {
         "type": "nist",
@@ -563,9 +588,59 @@
         "id": "u:pinch",
         "name": "pinch",
         "symbol": "pinch"
+      },
+      {
+        "id": "u:us_liquid_barrel",
+        "name": "barrel (US liquid)",
+        "symbol": "bbl (US liq.)"
+      },
+      {
+        "id": "u:uk_bushel",
+        "name": "bushel (UK)",
+        "symbol": "bu (UK)"
+      },
+      {
+        "id": "u:uk_peck",
+        "name": "peck (UK)",
+        "symbol": "pk (UK)"
+      },
+      {
+        "id": "u:freight_ton",
+        "name": "freight ton",
+        "symbol": "ton (freight)"
+      },
+      {
+        "id": "u:us_dry_barrel",
+        "name": "barrel (US dry)",
+        "symbol": "bbl (US dry)"
+      },
+      {
+        "id": "u:us_dry_gallon",
+        "name": "gallon (US dry)",
+        "symbol": "gal (US dry)"
+      },
+      {
+        "id": "u:cord",
+        "name": "cord",
+        "symbol": "cord"
+      },
+      {
+        "id": "u:register_ton",
+        "name": "ton, register",
+        "symbol": "RT"
+      },
+      {
+        "id": "u:international_acre_foot",
+        "name": "acre-foot (international)",
+        "symbol": "acre-ft"
+      },
+      {
+        "id": "u:cubic_mile",
+        "name": "cubic mile",
+        "symbol": "mi³"
       }
     ],
-    "unit_count": 48,
+    "unit_count": 58,
     "identifiers": [
       {
         "type": "nist",
@@ -1476,9 +1551,14 @@
         "id": "NISTu9.u3e-1/1",
         "name": "radian per second",
         "symbol": "rad/s"
+      },
+      {
+        "id": "u:revolution_per_minute",
+        "name": "revolution per minute",
+        "symbol": "rpm"
       }
     ],
-    "unit_count": 2,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -1765,9 +1845,19 @@
         "id": "NISTu154",
         "name": "bel",
         "symbol": "B"
+      },
+      {
+        "id": "u:decibel_volt",
+        "name": "dBV",
+        "symbol": "dBV"
+      },
+      {
+        "id": "u:decibel_microvolt",
+        "name": "dBμV",
+        "symbol": "dBμV"
       }
     ],
-    "unit_count": 2,
+    "unit_count": 4,
     "identifiers": [
       {
         "type": "nist",
@@ -2651,6 +2741,11 @@
         "symbol": "pdl"
       },
       {
+        "id": "NISTu237",
+        "name": "kip",
+        "symbol": "kip"
+      },
+      {
         "id": "NISTu238",
         "name": "ton-force (2000 lb)",
         "symbol": "ton-force (2000 lb)"
@@ -2674,9 +2769,14 @@
         "id": "NISTu73",
         "name": "kilopond",
         "symbol": "kp"
+      },
+      {
+        "id": "u:ounce_force",
+        "name": "ounce (avoirdupois)-force",
+        "symbol": "ozf"
       }
     ],
-    "unit_count": 9,
+    "unit_count": 11,
     "identifiers": [
       {
         "type": "nist",
@@ -3984,9 +4084,24 @@
         "id": "NISTu96",
         "name": "kilogram-force per square millimeter",
         "symbol": "kgf·mm⁻²"
+      },
+      {
+        "id": "u:metre_water",
+        "name": "conventional metre of water",
+        "symbol": "mH₂O"
+      },
+      {
+        "id": "u:metre_mercury",
+        "name": "metre of mercury",
+        "symbol": "mHg"
+      },
+      {
+        "id": "u:kip_per_square_inch",
+        "name": "kip per square inch",
+        "symbol": "ksi"
       }
     ],
-    "unit_count": 28,
+    "unit_count": 31,
     "identifiers": [
       {
         "type": "nist",
@@ -4369,9 +4484,14 @@
         "id": "NISTu208",
         "name": "inch to the fourth power",
         "symbol": "in⁴"
+      },
+      {
+        "id": "u:foot_to_the_fourth_power",
+        "name": "foot to the fourth power",
+        "symbol": "ft⁴"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -4978,7 +5098,7 @@
     "dimension": {
       "id": "NISTd54",
       "name": "magnetizability",
-      "expression": "L2·M·T2·I2",
+      "expression": "L2·M-1·T2·I2",
       "components": [
         {
           "key": "length",
@@ -4988,7 +5108,7 @@
         {
           "key": "mass",
           "symbol": "M",
-          "power": 1
+          "power": -1
         },
         {
           "key": "time",
@@ -5293,12 +5413,12 @@
     "dimension": {
       "id": "NISTd76",
       "name": "polarizability",
-      "expression": "M·T4·I2",
+      "expression": "M-1·T4·I2",
       "components": [
         {
           "key": "mass",
           "symbol": "M",
-          "power": 1
+          "power": -1
         },
         {
           "key": "time",
@@ -5539,9 +5659,34 @@
         "id": "NISTu69",
         "name": "watt hour",
         "symbol": "W·h"
+      },
+      {
+        "id": "u:mean_calorie",
+        "name": "calorie (mean)",
+        "symbol": "cal"
+      },
+      {
+        "id": "u:calorie_15c",
+        "name": "calorie (15 °C)",
+        "symbol": "cal₁₅"
+      },
+      {
+        "id": "u:calorie_20c",
+        "name": "calorie (20 °C)",
+        "symbol": "cal₂₀"
+      },
+      {
+        "id": "u:quad",
+        "name": "quad",
+        "symbol": "quad"
+      },
+      {
+        "id": "u:foot_poundal",
+        "name": "foot poundal",
+        "symbol": "ft·pdl"
       }
     ],
-    "unit_count": 19,
+    "unit_count": 24,
     "identifiers": [
       {
         "type": "nist",
@@ -5987,9 +6132,14 @@
         "id": "NISTu351",
         "name": "byte",
         "symbol": "B"
+      },
+      {
+        "id": "u:octet",
+        "name": "octet",
+        "symbol": "o"
       }
     ],
-    "unit_count": 2,
+    "unit_count": 3,
     "identifiers": [
       {
         "type": "nist",
@@ -7769,11 +7919,6 @@
         "symbol": "scr (ap.)"
       },
       {
-        "id": "NISTu237",
-        "name": "kip",
-        "symbol": "kip"
-      },
-      {
         "id": "NISTu241",
         "name": "unified atomic mass unit",
         "symbol": "u"
@@ -7837,9 +7982,29 @@
         "id": "u:solar_mass",
         "name": "solar mass",
         "symbol": "M☉"
+      },
+      {
+        "id": "u:uk_quarter",
+        "name": "quarter (UK)",
+        "symbol": "qr (UK)"
+      },
+      {
+        "id": "u:us_assay_ton",
+        "name": "ton, assay (US)",
+        "symbol": "AT"
+      },
+      {
+        "id": "u:pfund",
+        "name": "pfund",
+        "symbol": "pfd"
+      },
+      {
+        "id": "u:momme_pearl",
+        "name": "Momme (pearl)",
+        "symbol": "momme (pearl)"
       }
     ],
-    "unit_count": 30,
+    "unit_count": 33,
     "identifiers": [
       {
         "type": "nist",
@@ -8336,9 +8501,14 @@
         "id": "NISTu54",
         "name": "ampere hour",
         "symbol": "A·h"
+      },
+      {
+        "id": "u:faraday",
+        "name": "faraday",
+        "symbol": "faraday"
       }
     ],
-    "unit_count": 5,
+    "unit_count": 6,
     "identifiers": [
       {
         "type": "nist",
@@ -8412,9 +8582,14 @@
         "id": "NISTu54",
         "name": "ampere hour",
         "symbol": "A·h"
+      },
+      {
+        "id": "u:faraday",
+        "name": "faraday",
+        "symbol": "faraday"
       }
     ],
-    "unit_count": 4,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -8887,9 +9062,14 @@
         "id": "NISTu51",
         "name": "abmho",
         "symbol": "(abΩ)⁻¹"
+      },
+      {
+        "id": "u:mho",
+        "name": "mho",
+        "symbol": "mho"
       }
     ],
-    "unit_count": 3,
+    "unit_count": 4,
     "identifiers": [
       {
         "type": "nist",
@@ -9046,9 +9226,19 @@
         "id": "u:julian_year",
         "name": "Julian year",
         "symbol": "a"
+      },
+      {
+        "id": "u:month",
+        "name": "month",
+        "symbol": "mo"
+      },
+      {
+        "id": "u:common_year",
+        "name": "common year",
+        "symbol": "y (365 days)"
       }
     ],
-    "unit_count": 20,
+    "unit_count": 22,
     "identifiers": [
       {
         "type": "nist",
@@ -9131,9 +9321,14 @@
         "id": "NISTu58",
         "name": "maxwell",
         "symbol": "Mx"
+      },
+      {
+        "id": "u:unit_pole",
+        "name": "unit pole",
+        "symbol": "unit pole"
       }
     ],
-    "unit_count": 3,
+    "unit_count": 4,
     "identifiers": [
       {
         "type": "nist",
@@ -9200,9 +9395,14 @@
         "id": "NISTu27p10'3.u1e-2/1",
         "name": "kilogram per square meter",
         "symbol": "kg/m²"
+      },
+      {
+        "id": "u:momme_textile",
+        "name": "Momme (textile)",
+        "symbol": "momme (textile)"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -10052,9 +10252,14 @@
         "id": "NISTu30",
         "name": "katal",
         "symbol": "kat"
+      },
+      {
+        "id": "u:enzyme_unit",
+        "name": "enzyme unit",
+        "symbol": "U"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -11099,9 +11304,14 @@
         "id": "NISTu9.u3e-1/1",
         "name": "radian per second",
         "symbol": "rad/s"
+      },
+      {
+        "id": "u:revolution_per_minute",
+        "name": "revolution per minute",
+        "symbol": "rpm"
       }
     ],
-    "unit_count": 1,
+    "unit_count": 2,
     "identifiers": [
       {
         "type": "nist",
@@ -12104,9 +12314,19 @@
         "id": "u:candela_1979",
         "name": "candela (1979)",
         "symbol": "cd"
+      },
+      {
+        "id": "u:hefner_kerze",
+        "name": "Hefner-Kerze",
+        "symbol": "HK"
+      },
+      {
+        "id": "u:international_candle",
+        "name": "international candle",
+        "symbol": "IK"
       }
     ],
-    "unit_count": 4,
+    "unit_count": 6,
     "identifiers": [
       {
         "type": "nist",
@@ -12987,9 +13207,14 @@
         "id": "u:acre",
         "name": "acre",
         "symbol": "ac"
+      },
+      {
+        "id": "u:us_survey_square_mile",
+        "name": "square mile (based on US survey foot)",
+        "symbol": "mi²"
       }
     ],
-    "unit_count": 15,
+    "unit_count": 16,
     "identifiers": [
       {
         "type": "nist",
@@ -13758,9 +13983,14 @@
         "id": "NISTu381",
         "name": "dBm",
         "symbol": "dB_mW"
+      },
+      {
+        "id": "u:decibel_watt",
+        "name": "dBW",
+        "symbol": "dBW"
       }
     ],
-    "unit_count": 4,
+    "unit_count": 5,
     "identifiers": [
       {
         "type": "nist",
@@ -14364,6 +14594,302 @@
       {
         "type": "unitsml",
         "id": "q:monetary_value"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:thermal_insulance",
+    "unitsml_id": "q:thermal_insulance",
+    "name": "thermal insulance",
+    "names": [
+      {
+        "value": "thermal insulance",
+        "lang": "en"
+      }
+    ],
+    "short": "thermal_insulance",
+    "type": "derived",
+    "dimension": {
+      "id": "d:thermal_insulance",
+      "name": "thermal insulance",
+      "expression": "M-1·T3·Theta",
+      "components": [
+        {
+          "key": "mass",
+          "symbol": "M",
+          "power": -1
+        },
+        {
+          "key": "time",
+          "symbol": "T",
+          "power": 3
+        },
+        {
+          "key": "thermodynamic_temperature",
+          "symbol": "Theta",
+          "power": 1
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:clo",
+        "name": "clo",
+        "symbol": "clo"
+      }
+    ],
+    "unit_count": 1,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:thermal_insulance"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:vapor_permeability",
+    "unitsml_id": "q:vapor_permeability",
+    "name": "vapor permeability",
+    "names": [
+      {
+        "value": "vapor permeability",
+        "lang": "en"
+      }
+    ],
+    "short": "vapor_permeability",
+    "type": "derived",
+    "dimension": {
+      "id": "d:vapor_permeability",
+      "name": "vapor permeability",
+      "expression": "L-1·T",
+      "components": [
+        {
+          "key": "length",
+          "symbol": "L",
+          "power": -1
+        },
+        {
+          "key": "time",
+          "symbol": "T",
+          "power": 1
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:perm_0c",
+        "name": "perm (0 °C)",
+        "symbol": "perm (0 °C)"
+      },
+      {
+        "id": "u:perm_23c",
+        "name": "perm (23 °C)",
+        "symbol": "perm (23 °C)"
+      }
+    ],
+    "unit_count": 2,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:vapor_permeability"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:radiant_exposure",
+    "unitsml_id": "q:radiant_exposure",
+    "name": "radiant exposure",
+    "names": [
+      {
+        "value": "radiant exposure",
+        "lang": "en"
+      }
+    ],
+    "short": "radiant_exposure",
+    "type": "derived",
+    "dimension": {
+      "id": "NISTd37",
+      "name": "surface tension",
+      "expression": "M·T-2",
+      "components": [
+        {
+          "key": "mass",
+          "symbol": "M",
+          "power": 1
+        },
+        {
+          "key": "time",
+          "symbol": "T",
+          "power": -2
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:langley",
+        "name": "langley",
+        "symbol": "Ly"
+      }
+    ],
+    "unit_count": 1,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:radiant_exposure"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:optical_power",
+    "unitsml_id": "q:optical_power",
+    "name": "optical power",
+    "names": [
+      {
+        "value": "optical power",
+        "lang": "en"
+      }
+    ],
+    "short": "optical_power",
+    "type": "derived",
+    "dimension": {
+      "id": "NISTd29",
+      "name": "wavenumber",
+      "expression": "L-1",
+      "components": [
+        {
+          "key": "length",
+          "symbol": "L",
+          "power": -1
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:dioptre",
+        "name": "dioptre",
+        "symbol": "dpt"
+      }
+    ],
+    "unit_count": 1,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:optical_power"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:resistivity",
+    "unitsml_id": "q:resistivity",
+    "name": "electrical resistivity",
+    "names": [
+      {
+        "value": "electrical resistivity",
+        "lang": "en"
+      }
+    ],
+    "short": "resistivity",
+    "type": "derived",
+    "dimension": {
+      "id": "d:resistivity",
+      "name": "electrical resistivity",
+      "expression": "L3·M·T-3·I-2",
+      "components": [
+        {
+          "key": "length",
+          "symbol": "L",
+          "power": 3
+        },
+        {
+          "key": "mass",
+          "symbol": "M",
+          "power": 1
+        },
+        {
+          "key": "time",
+          "symbol": "T",
+          "power": -3
+        },
+        {
+          "key": "electric_current",
+          "symbol": "I",
+          "power": -2
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:ohm_centimeter",
+        "name": "ohm centimeter",
+        "symbol": "Ω·cm"
+      },
+      {
+        "id": "u:ohm_circular_mil_per_foot",
+        "name": "ohm circular-mil per foot",
+        "symbol": "Ω·cmil/ft"
+      }
+    ],
+    "unit_count": 2,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:resistivity"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "q:vapor_permeance",
+    "unitsml_id": "q:vapor_permeance",
+    "name": "vapor permeance",
+    "names": [
+      {
+        "value": "vapor permeance",
+        "lang": "en"
+      }
+    ],
+    "short": "vapor_permeance",
+    "type": "derived",
+    "dimension": {
+      "id": "NISTd3",
+      "name": "time",
+      "expression": "T",
+      "components": [
+        {
+          "key": "time",
+          "symbol": "T",
+          "power": 1
+        }
+      ],
+      "dimensionless": false
+    },
+    "units": [
+      {
+        "id": "u:perm_inch_0c",
+        "name": "perm inch (0 °C)",
+        "symbol": "perm inch (0 °C)"
+      },
+      {
+        "id": "u:perm_inch_23c",
+        "name": "perm inch (23 °C)",
+        "symbol": "perm inch (23 °C)"
+      }
+    ],
+    "unit_count": 2,
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "q:vapor_permeance"
       }
     ],
     "references": []

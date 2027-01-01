@@ -1472,6 +1472,10 @@
       {
         "id": "NISTq50",
         "name": "wavenumber"
+      },
+      {
+        "id": "q:optical_power",
+        "name": "optical power"
       }
     ],
     "identifiers": [
@@ -1523,6 +1527,10 @@
       {
         "id": "NISTq3",
         "name": "time"
+      },
+      {
+        "id": "q:vapor_permeance",
+        "name": "vapor permeance"
       }
     ],
     "identifiers": [
@@ -1915,6 +1923,10 @@
       {
         "id": "NISTq61",
         "name": "surface tension"
+      },
+      {
+        "id": "q:radiant_exposure",
+        "name": "radiant exposure"
       }
     ],
     "identifiers": [
@@ -2958,7 +2970,7 @@
         "lang": "en"
       }
     ],
-    "expression": "L2·M·T2·I2",
+    "expression": "L2·M-1·T2·I2",
     "dimensionless": false,
     "components": [
       {
@@ -2969,7 +2981,7 @@
       {
         "key": "mass",
         "symbol": "M",
-        "power": 1
+        "power": -1
       },
       {
         "key": "time",
@@ -4180,13 +4192,13 @@
         "lang": "en"
       }
     ],
-    "expression": "M·T4·I2",
+    "expression": "M-1·T4·I2",
     "dimensionless": false,
     "components": [
       {
         "key": "mass",
         "symbol": "M",
-        "power": 1
+        "power": -1
       },
       {
         "key": "time",
@@ -4941,6 +4953,135 @@
       {
         "type": "unitsml",
         "id": "d:currency"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "d:thermal_insulance",
+    "unitsml_id": "d:thermal_insulance",
+    "name": "thermal insulance",
+    "names": [
+      {
+        "value": "thermal insulance",
+        "lang": "en"
+      }
+    ],
+    "expression": "M-1·T3·Theta",
+    "dimensionless": false,
+    "components": [
+      {
+        "key": "mass",
+        "symbol": "M",
+        "power": -1
+      },
+      {
+        "key": "time",
+        "symbol": "T",
+        "power": 3
+      },
+      {
+        "key": "thermodynamic_temperature",
+        "symbol": "Theta",
+        "power": 1
+      }
+    ],
+    "quantities": [
+      {
+        "id": "q:thermal_insulance",
+        "name": "thermal insulance"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "d:thermal_insulance"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "d:vapor_permeability",
+    "unitsml_id": "d:vapor_permeability",
+    "name": "vapor permeability",
+    "names": [
+      {
+        "value": "vapor permeability",
+        "lang": "en"
+      }
+    ],
+    "expression": "L-1·T",
+    "dimensionless": false,
+    "components": [
+      {
+        "key": "length",
+        "symbol": "L",
+        "power": -1
+      },
+      {
+        "key": "time",
+        "symbol": "T",
+        "power": 1
+      }
+    ],
+    "quantities": [
+      {
+        "id": "q:vapor_permeability",
+        "name": "vapor permeability"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "d:vapor_permeability"
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "d:resistivity",
+    "unitsml_id": "d:resistivity",
+    "name": "electrical resistivity",
+    "names": [
+      {
+        "value": "electrical resistivity",
+        "lang": "en"
+      }
+    ],
+    "expression": "L3·M·T-3·I-2",
+    "dimensionless": false,
+    "components": [
+      {
+        "key": "length",
+        "symbol": "L",
+        "power": 3
+      },
+      {
+        "key": "mass",
+        "symbol": "M",
+        "power": 1
+      },
+      {
+        "key": "time",
+        "symbol": "T",
+        "power": -3
+      },
+      {
+        "key": "electric_current",
+        "symbol": "I",
+        "power": -2
+      }
+    ],
+    "quantities": [
+      {
+        "id": "q:resistivity",
+        "name": "electrical resistivity"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "unitsml",
+        "id": "d:resistivity"
       }
     ],
     "references": []
