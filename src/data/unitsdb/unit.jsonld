@@ -16,6 +16,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "m"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA726"
         }
       ],
       "symbol": "m",
@@ -471,6 +481,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA733"
         }
       ],
       "symbol": "m·s⁻¹",
@@ -544,6 +559,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_per_second_squared"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA736"
         }
       ],
       "symbol": "m·s⁻²",
@@ -609,6 +629,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:steradian"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "sr"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA986"
         }
       ],
       "symbol": "sr",
@@ -670,6 +700,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:rem"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA971"
         }
       ],
       "symbol": "rem",
@@ -713,6 +748,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:year_365"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "a"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB026"
         }
       ],
       "symbol": "a₃₆₅",
@@ -752,6 +797,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_per_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA448"
         }
       ],
       "symbol": "ft·min⁻¹",
@@ -809,6 +859,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA449"
         }
       ],
       "symbol": "ft·s⁻¹",
@@ -866,6 +921,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:inch_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA542"
         }
       ],
       "symbol": "in·s⁻¹",
@@ -923,6 +983,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "N"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA235"
         }
       ],
       "symbol": "N",
@@ -997,6 +1067,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA239"
         }
       ],
       "symbol": "N·m",
@@ -1066,6 +1141,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton_meter_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA245"
         }
       ],
       "symbol": "N·m·s",
@@ -1135,6 +1215,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA246"
         }
       ],
       "symbol": "N/m",
@@ -1196,6 +1281,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton_meter_squared_per_kilogram_squared"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB491"
         }
       ],
       "symbol": "N·m²/kg²",
@@ -1270,6 +1360,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:newton_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA251"
         }
       ],
       "symbol": "N·s",
@@ -1331,6 +1426,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mile_per_hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB111"
         }
       ],
       "symbol": "mph",
@@ -1388,6 +1488,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mile_per_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB229"
         }
       ],
       "symbol": "mi·min⁻¹",
@@ -1445,6 +1550,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mile_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB230"
         }
       ],
       "symbol": "mi·s⁻¹",
@@ -1502,6 +1612,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:stere"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "st"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA987"
         }
       ],
       "symbol": "st",
@@ -1551,6 +1671,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gamma"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB213"
         }
       ],
       "symbol": "γ",
@@ -1605,6 +1730,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ec_therm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB222"
         }
       ],
       "symbol": "thm (EC)",
@@ -1664,6 +1794,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:roentgen"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "R"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA275"
         }
       ],
       "symbol": "R",
@@ -1707,6 +1847,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gauss"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "G"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB135"
         }
       ],
       "symbol": "G",
@@ -1746,6 +1896,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pascal"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Pa"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA258"
         }
       ],
       "symbol": "Pa",
@@ -1844,6 +2004,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pascal_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA265"
         }
       ],
       "symbol": "Pa·s",
@@ -1905,6 +2070,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pascal_per_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA259"
         }
       ],
       "symbol": "Pa/K",
@@ -1966,6 +2136,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kayser"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Ky"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA382"
         }
       ],
       "symbol": "K",
@@ -2005,6 +2185,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:centistokes"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA359"
         }
       ],
       "symbol": "cSt",
@@ -2059,6 +2244,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:micron"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA090"
         }
       ],
       "symbol": "μ",
@@ -2117,6 +2307,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mil (length)"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[mil_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA841"
         }
       ],
       "symbol": "thou",
@@ -2175,6 +2375,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:stilb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "sb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB260"
         }
       ],
       "symbol": "sb",
@@ -2284,6 +2494,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA634"
         }
       ],
       "symbol": "kgf·m",
@@ -2362,6 +2577,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:electric_horsepower"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA537"
         }
       ],
       "symbol": "hp",
@@ -2405,6 +2625,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:poise"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA255"
         }
       ],
       "symbol": "P",
@@ -2444,6 +2674,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:rhe"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB228"
         }
       ],
       "symbol": "rhe",
@@ -2483,6 +2718,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pascal_to_the_power_minus_one"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA269"
         }
       ],
       "symbol": "Pa⁻¹",
@@ -2540,6 +2780,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "J"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA172"
         }
       ],
       "symbol": "J",
@@ -2642,6 +2892,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA180"
         }
       ],
       "symbol": "J/m³",
@@ -2703,6 +2958,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_kilogram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA175"
         }
       ],
       "symbol": "J/kg",
@@ -2769,6 +3029,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_kilogram_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA176"
         }
       ],
       "symbol": "J/(kg·K)",
@@ -2847,6 +3112,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB151"
         }
       ],
       "symbol": "J·s",
@@ -2908,6 +3178,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA173"
         }
       ],
       "symbol": "J/K",
@@ -2973,6 +3248,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_mole"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA183"
         }
       ],
       "symbol": "J/mol",
@@ -3034,6 +3314,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:joule_per_mole_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA184"
         }
       ],
       "symbol": "J/(mol·K)",
@@ -3067,6 +3352,22 @@
       },
       "rootUnits": [
         {
+          "power": 1,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu13",
+            "name": "joule",
+            "symbol": "J"
+          }
+        },
+        {
+          "power": -1,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu6",
+            "name": "mole",
+            "symbol": "mol"
+          }
+        },
+        {
           "power": -1,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu5",
@@ -3091,6 +3392,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:liter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "l"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA649"
         }
       ],
       "symbol": "L",
@@ -3130,6 +3441,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:nautical_mile"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[nmi_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB065"
         }
       ],
       "symbol": "M",
@@ -3173,6 +3494,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:degree_Fahrenheit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[degF]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA039"
         }
       ],
       "symbol": "°F",
@@ -3212,6 +3543,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:standard_atmosphere"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "atm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA322"
         }
       ],
       "symbol": "atm",
@@ -3255,6 +3596,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:technical_atmosphere"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "att"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA321"
         }
       ],
       "symbol": "at",
@@ -3298,6 +3649,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "W"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA306"
         }
       ],
       "symbol": "W",
@@ -3376,6 +3737,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_per_steradian"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA314"
         }
       ],
       "symbol": "W/sr",
@@ -3437,6 +3803,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_per_meter_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA309"
         }
       ],
       "symbol": "W/(m·K)",
@@ -3466,6 +3837,22 @@
       },
       "rootUnits": [
         {
+          "power": 1,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu14",
+            "name": "watt",
+            "symbol": "W"
+          }
+        },
+        {
+          "power": -1,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu1",
+            "name": "metre",
+            "symbol": "m"
+          }
+        },
+        {
           "power": -1,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu5",
@@ -3490,6 +3877,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA310"
         }
       ],
       "symbol": "W/m²",
@@ -3555,6 +3947,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_per_square_meter_steradian"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA315"
         }
       ],
       "symbol": "W/(m²·sr)",
@@ -3624,6 +4021,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA313"
         }
       ],
       "symbol": "W·s",
@@ -3705,6 +4107,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:stokes"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "St"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA281"
         }
       ],
       "symbol": "St",
@@ -3744,6 +4156,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gal"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Gal"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB042"
         }
       ],
       "symbol": "Gal",
@@ -3783,6 +4205,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:oersted"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Oe"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB134"
         }
       ],
       "symbol": "Oe",
@@ -3822,6 +4254,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:arc_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "'"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA097"
         }
       ],
       "symbol": "′",
@@ -3861,6 +4303,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:arc_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA096"
         }
       ],
       "symbol": "as",
@@ -3900,6 +4347,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:arc_degree"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA024"
         }
       ],
       "symbol": "º",
@@ -3939,6 +4391,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:coulomb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "C"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA130"
         }
       ],
       "symbol": "C",
@@ -3974,17 +4436,17 @@
         {
           "power": 1,
           "unitReference": {
-            "@id": "https://unitsml.org/unit/NISTu2",
-            "name": "kilogram",
-            "symbol": "kg"
+            "@id": "https://unitsml.org/unit/NISTu4",
+            "name": "ampere",
+            "symbol": "A"
           }
         },
         {
           "power": 1,
           "unitReference": {
-            "@id": "https://unitsml.org/unit/NISTu4",
-            "name": "ampere",
-            "symbol": "A"
+            "@id": "https://unitsml.org/unit/NISTu3",
+            "name": "second",
+            "symbol": "s"
           }
         }
       ]
@@ -4004,6 +4466,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:coulomb_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA134"
         }
       ],
       "symbol": "C/m²",
@@ -4069,6 +4536,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:coulomb_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA135"
         }
       ],
       "symbol": "C/m³",
@@ -4130,6 +4602,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:coulomb_per_kilogram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA131"
         }
       ],
       "symbol": "C/kg",
@@ -4200,6 +4677,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:knot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[kn_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB110"
         }
       ],
       "symbol": "kn",
@@ -4239,6 +4726,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:neper"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Np"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA253"
         }
       ],
       "symbol": "Np",
@@ -4290,6 +4787,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:bel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "B"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB351"
         }
       ],
       "symbol": "B",
@@ -4337,6 +4844,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:decibel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA409"
         }
       ],
       "symbol": "dB",
@@ -4391,6 +4903,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mm_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA876"
         }
       ],
       "symbol": "mmHg",
@@ -4477,6 +4994,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "gon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA522"
         }
       ],
       "symbol": "gon",
@@ -4516,6 +5043,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:volt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "V"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA296"
         }
       ],
       "symbol": "V",
@@ -4606,6 +5143,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:volt_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA301"
         }
       ],
       "symbol": "V/m",
@@ -4667,6 +5209,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilometer_per_hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA638"
         }
       ],
       "symbol": "km/h",
@@ -4733,6 +5280,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:neper_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA254"
         }
       ],
       "symbol": "Np/s",
@@ -4766,7 +5318,7 @@
           }
         },
         {
-          "power": -2,
+          "power": -1,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
@@ -4790,6 +5342,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:square_yard"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[syd_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB034"
         }
       ],
       "symbol": "yd²",
@@ -4839,6 +5401,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:square_mile"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB050"
         }
       ],
       "symbol": "mi²",
@@ -4927,6 +5494,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_per_second_squared"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA452"
         }
       ],
       "symbol": "ft/s²",
@@ -4989,6 +5561,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_inch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cin_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA549"
         }
       ],
       "symbol": "in³",
@@ -5042,6 +5624,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cft_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA456"
         }
       ],
       "symbol": "ft³",
@@ -5091,6 +5683,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:farad"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "F"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA144"
         }
       ],
       "symbol": "F",
@@ -5173,6 +5775,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:farad_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA146"
         }
       ],
       "symbol": "F/m",
@@ -5234,6 +5841,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_yard"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cyd_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB035"
         }
       ],
       "symbol": "yd³",
@@ -5283,6 +5900,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:imperial_gallon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[gal_br]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA500"
         }
       ],
       "symbol": "gal (UK)",
@@ -5322,6 +5949,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:imperial_pint"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pt_br]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA952"
         }
       ],
       "symbol": "pt (UK)",
@@ -5361,6 +5998,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:imperial_ounce"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[foz_br]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA431"
         }
       ],
       "symbol": "fl oz (UK)",
@@ -5400,6 +6047,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_gallon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[gal_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA505"
         }
       ],
       "symbol": "gal (US)",
@@ -5439,6 +6096,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_pint"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pt_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA957"
         }
       ],
       "symbol": "liq pint (US)",
@@ -5478,6 +6145,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_fluid_ounce"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[foz_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA916"
         }
       ],
       "symbol": "fl oz (US)",
@@ -5517,6 +6194,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:petro_barrel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[bbl_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA334"
         }
       ],
       "symbol": "bbl (US)",
@@ -5556,6 +6243,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_bushel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[bu_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA353"
         }
       ],
       "symbol": "bu (US)",
@@ -5595,6 +6292,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ohm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Ohm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA017"
         }
       ],
       "symbol": "Ω",
@@ -5645,7 +6352,7 @@
           }
         },
         {
-          "power": 4,
+          "power": -3,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu3",
             "name": "second",
@@ -5653,7 +6360,7 @@
           }
         },
         {
-          "power": 2,
+          "power": -2,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu4",
             "name": "ampere",
@@ -5677,6 +6384,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_dry_pint"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[dpt_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA962"
         }
       ],
       "symbol": "dry pt (US)",
@@ -5716,6 +6433,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:light_year"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ly]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB069"
         }
       ],
       "symbol": "l.y.",
@@ -5755,6 +6482,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:astronomical_unit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB066"
         }
       ],
       "symbol": "ua",
@@ -5794,6 +6526,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:parsec"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "pc"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB067"
         }
       ],
       "symbol": "pc",
@@ -5833,6 +6575,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_to_the_power_four"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA737"
         }
       ],
       "symbol": "m⁴",
@@ -5886,6 +6633,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_per_liter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA612"
         }
       ],
       "symbol": "kg/l",
@@ -5948,6 +6700,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:metric_ton_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA997"
         }
       ],
       "symbol": "t/m³",
@@ -6005,6 +6762,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:siemens"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "S"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA277"
         }
       ],
       "symbol": "S",
@@ -6087,6 +6854,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gram_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "gf"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB412"
         }
       ],
       "symbol": "gf",
@@ -6126,6 +6903,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_to_the_power_minus_one"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA738"
         }
       ],
       "symbol": "m⁻¹",
@@ -6199,6 +6981,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_to_the_power_minus_two"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD611"
         }
       ],
       "symbol": "m⁻²",
@@ -6252,6 +7039,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_to_the_power_minus_two_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB157"
         }
       ],
       "symbol": "m⁻²·s⁻¹",
@@ -6313,6 +7105,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA744"
         }
       ],
       "symbol": "m²",
@@ -6366,6 +7163,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:meter_squared_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA752"
         }
       ],
       "symbol": "m²/s",
@@ -6427,6 +7229,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA757"
         }
       ],
       "symbol": "m³",
@@ -6484,6 +7291,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_meter_per_kilogram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA766"
         }
       ],
       "symbol": "m³·kg",
@@ -6550,6 +7362,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_meter_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA772"
         }
       ],
       "symbol": "m³/s",
@@ -6611,6 +7428,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA594"
         }
       ],
       "symbol": "kg",
@@ -6722,6 +7544,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:weber"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Wb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA317"
         }
       ],
       "symbol": "Wb",
@@ -6804,6 +7636,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:av_pound"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[lb_av]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA669"
         }
       ],
       "symbol": "lb",
@@ -6843,6 +7685,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:av_ounce"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[oz_av]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA917"
         }
       ],
       "symbol": "oz",
@@ -6882,6 +7734,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gross_hundredweight"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA405"
         }
       ],
       "symbol": "cwt (UK)",
@@ -6921,6 +7778,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pound_per_cubic_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA676"
         }
       ],
       "symbol": "lb/ft³",
@@ -6978,6 +7840,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pound_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[lbf_av]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA696"
         }
       ],
       "symbol": "lbf",
@@ -7021,6 +7893,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_pound_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA443"
         }
       ],
       "symbol": "ft·lbf",
@@ -7106,6 +7983,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pound_force_per_square_inch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[psi]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA701"
         }
       ],
       "symbol": "lbf/in²",
@@ -7163,6 +8050,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:inch_to_the_fourth_power"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA545"
         }
       ],
       "symbol": "in⁴",
@@ -7212,6 +8104,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:tesla"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "T"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA285"
         }
       ],
       "symbol": "T",
@@ -7286,6 +8188,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_squared_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA455"
         }
       ],
       "symbol": "ft²/s",
@@ -7343,6 +8250,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot_pound_force_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA446"
         }
       ],
       "symbol": "ft·lbf/2",
@@ -7408,6 +8320,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:carat"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[car_m]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB166"
         }
       ],
       "symbol": "ct",
@@ -7447,6 +8369,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:tex"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "tex"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB246"
         }
       ],
       "symbol": "tex",
@@ -7486,6 +8418,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:torr"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB022"
         }
       ],
       "symbol": "torr",
@@ -7525,6 +8462,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mm_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA875"
         }
       ],
       "symbol": "mmH₂O",
@@ -7564,6 +8506,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:thermo_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA122"
         }
       ],
       "symbol": "Btu_th",
@@ -7603,6 +8550,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force_meter_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB154"
         }
       ],
       "symbol": "kgf·m/s",
@@ -7673,6 +8625,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:metric_horsepower"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA534"
         }
       ],
       "symbol": "hp",
@@ -7712,6 +8669,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:henry"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "H"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA165"
         }
       ],
       "symbol": "H",
@@ -7794,6 +8761,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:henry_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA168"
         }
       ],
       "symbol": "H/m",
@@ -7855,6 +8827,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_per_square_meter_kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA311"
         }
       ],
       "symbol": "W/(m²·K)",
@@ -7884,6 +8861,22 @@
       },
       "rootUnits": [
         {
+          "power": 1,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu14",
+            "name": "watt",
+            "symbol": "W"
+          }
+        },
+        {
+          "power": -2,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu1",
+            "name": "metre",
+            "symbol": "m"
+          }
+        },
+        {
           "power": -1,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu5",
@@ -7908,6 +8901,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:lambert"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Lmb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB259"
         }
       ],
       "symbol": "L",
@@ -7947,6 +8950,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gilbert"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Gb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB211"
         }
       ],
       "symbol": "Gi",
@@ -8064,6 +9077,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:slug"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA978"
         }
       ],
       "symbol": "slug",
@@ -8103,6 +9121,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:thermo_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "cal_th"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA364"
         }
       ],
       "symbol": "cal",
@@ -8162,6 +9190,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:short_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ston_av]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB012"
         }
       ],
       "symbol": "t",
@@ -8201,6 +9239,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:long_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[lton_av]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB009"
         }
       ],
       "symbol": "t",
@@ -8240,6 +9288,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:degree_Celsius"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Cel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA033"
         }
       ],
       "symbol": "°C",
@@ -8297,6 +9355,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:hundredweight"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA406"
         }
       ],
       "symbol": "cwt (US)",
@@ -8351,6 +9414,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:troy_ounce"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[oz_tr]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB082"
         }
       ],
       "symbol": "oz",
@@ -8390,6 +9463,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:troy_pound"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[lb_tr]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB197"
         }
       ],
       "symbol": "lb",
@@ -8429,6 +9512,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pennyweight"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pwt_tr]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB182"
         }
       ],
       "symbol": "dwt (troy)",
@@ -8468,6 +9561,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:apothecaries_dram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[dr_ap]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB181"
         }
       ],
       "symbol": "dr",
@@ -8507,6 +9610,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:scruple"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[sc_ap]"
         }
       ],
       "symbol": "scr (ap.)",
@@ -8546,6 +9654,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:poundal"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB233"
         }
       ],
       "symbol": "pdl",
@@ -8589,6 +9702,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kip"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB232"
         }
       ],
       "symbol": "kip",
@@ -8604,13 +9722,13 @@
       ],
       "quantityReference": [
         {
-          "@id": "https://unitsml.org/quantity/NISTq2",
-          "name": "mass"
+          "@id": "https://unitsml.org/quantity/NISTq13",
+          "name": "force"
         }
       ],
       "dimensionReference": {
-        "@id": "https://unitsml.org/dimension/NISTd2",
-        "expression": "M"
+        "@id": "https://unitsml.org/dimension/NISTd12",
+        "expression": "L·M·T-2"
       }
     },
     {
@@ -8628,6 +9746,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ton_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB021"
         }
       ],
       "symbol": "ton-force (2000 lb)",
@@ -8710,6 +9833,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:electronvolt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "eV"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA425"
         }
       ],
       "symbol": "eV",
@@ -8749,6 +9882,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:unified_atomic_mass_unit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "u"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB083"
         }
       ],
       "symbol": "u",
@@ -9100,6 +10243,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:becquerel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Bq"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA111"
         }
       ],
       "symbol": "Bq",
@@ -9252,7 +10405,7 @@
       ],
       "dimensionReference": {
         "@id": "https://unitsml.org/dimension/NISTd54",
-        "expression": "L2·M·T2·I2"
+        "expression": "L2·M-1·T2·I2"
       }
     },
     {
@@ -9543,6 +10696,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:fermi"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB063"
         }
       ],
       "symbol": "fermi",
@@ -9790,7 +10948,7 @@
       ],
       "dimensionReference": {
         "@id": "https://unitsml.org/dimension/NISTd76",
-        "expression": "M·T4·I2"
+        "expression": "M-1·T4·I2"
       }
     },
     {
@@ -10011,6 +11169,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "g"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA465"
         }
       ],
       "symbol": "g",
@@ -10103,6 +11271,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:statcoulomb"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB212"
         }
       ],
       "symbol": "statcoulomb",
@@ -10263,6 +11436,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:av_dram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[dr_av]"
         }
       ],
       "symbol": "dr (avdp)",
@@ -10302,6 +11480,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:footcandle"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB256"
         }
       ],
       "symbol": "ft.c",
@@ -10341,6 +11524,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:footlambert"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB258"
         }
       ],
       "symbol": "ft.L",
@@ -10380,6 +11568,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:computer_pica"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pca]"
         }
       ],
       "symbol": "pc",
@@ -10423,6 +11616,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:printers_pica"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pca_pr]"
         }
       ],
       "symbol": "pc",
@@ -10462,6 +11660,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_meter_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA615"
         }
       ],
       "symbol": "N·m/s",
@@ -10536,6 +11739,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA616"
         }
       ],
       "symbol": "kg/m",
@@ -10602,6 +11810,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA617"
         }
       ],
       "symbol": "kg/m²",
@@ -10668,6 +11881,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA619"
         }
       ],
       "symbol": "kg·m⁻³",
@@ -10804,6 +12022,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_meter_squared_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA623"
         }
       ],
       "symbol": "kg·m²/s",
@@ -10878,6 +12101,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA629"
         }
       ],
       "symbol": "kg/s",
@@ -10944,6 +12172,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gray"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Gy"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA163"
         }
       ],
       "symbol": "Gy",
@@ -10981,7 +12219,7 @@
       },
       "rootUnits": [
         {
-          "power": -2,
+          "power": 2,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu1",
             "name": "metre",
@@ -10989,11 +12227,11 @@
           }
         },
         {
-          "power": 1,
+          "power": -2,
           "unitReference": {
-            "@id": "https://unitsml.org/unit/NISTu7",
-            "name": "candela",
-            "symbol": "cd"
+            "@id": "https://unitsml.org/unit/NISTu3",
+            "name": "second",
+            "symbol": "s"
           }
         }
       ]
@@ -11013,6 +12251,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gray_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA164"
         }
       ],
       "symbol": "Gy/s",
@@ -11078,6 +12321,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:computer_point"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pnt]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB605"
         }
       ],
       "symbol": "pt",
@@ -11121,6 +12374,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_rod"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[rd_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA970"
         }
       ],
       "symbol": "rd",
@@ -11160,6 +12423,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_fathom"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[fth_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB068"
         }
       ],
       "symbol": "fath",
@@ -11199,6 +12472,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:circular_mil"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cml_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB207"
         }
       ],
       "symbol": "cmil",
@@ -11238,6 +12521,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:horsepower"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[HP]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA536"
         }
       ],
       "symbol": "hp",
@@ -11277,6 +12570,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:boiler_horsepower"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA535"
         }
       ],
       "symbol": "hp",
@@ -11316,6 +12614,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:water_horsepower"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA538"
         }
       ],
       "symbol": "hp",
@@ -11394,6 +12697,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:degree_Rankine"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[degR]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA050"
         }
       ],
       "symbol": "°R",
@@ -11433,6 +12746,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:dalton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAE008"
         }
       ],
       "symbol": "Da",
@@ -11482,6 +12800,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:sievert"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Sv"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA284"
         }
       ],
       "symbol": "Sv",
@@ -11933,6 +13261,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "s"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA972"
         }
       ],
       "symbol": "s",
@@ -12076,6 +13414,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:katal"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "kat"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB196"
         }
       ],
       "symbol": "kat",
@@ -12137,6 +13485,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:katal_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB602"
         }
       ],
       "symbol": "kat/m³",
@@ -12198,6 +13551,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:imperial_quart"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[qt_br]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA963"
         }
       ],
       "symbol": "qt (UK)",
@@ -12237,6 +13600,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_dry_quart"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[dqt_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA965"
         }
       ],
       "symbol": "dry qt (US)",
@@ -12276,6 +13649,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_quart"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[qt_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA964"
         }
       ],
       "symbol": "liq qt (US)",
@@ -12315,6 +13698,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_teaspoon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[tsp_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB007"
         }
       ],
       "symbol": "tsp",
@@ -12354,6 +13747,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_tablespoon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[tbs_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB006"
         }
       ],
       "symbol": "tbsp",
@@ -12393,6 +13796,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_label_tablespoon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[tbs_m]"
         }
       ],
       "symbol": "tbsp",
@@ -12432,6 +13840,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_label_teaspoon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[tsp_m]"
         }
       ],
       "symbol": "tsp",
@@ -12471,6 +13884,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_label_cup"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cup_m]"
         }
       ],
       "symbol": "cup",
@@ -12510,6 +13928,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_label_fluid_ounce"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[foz_m]"
         }
       ],
       "symbol": "fl oz (US label)",
@@ -12588,6 +14011,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:hertz"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Hz"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA170"
         }
       ],
       "symbol": "Hz",
@@ -12641,6 +14074,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_chain"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ch_us]"
         }
       ],
       "symbol": "ch",
@@ -12719,6 +14157,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_furlong"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[fur_us]"
         }
       ],
       "symbol": "fur",
@@ -12758,6 +14201,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_mile"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[mi_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB287"
         }
       ],
       "symbol": "mi",
@@ -12797,6 +14250,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_yard"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[yd_us]"
         }
       ],
       "symbol": "yd",
@@ -12836,6 +14294,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ft_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB286"
         }
       ],
       "symbol": "ft",
@@ -12875,6 +14343,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_inch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[in_us]"
         }
       ],
       "symbol": "in",
@@ -12914,6 +14387,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_acre"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[acr_us]"
         }
       ],
       "symbol": "ac",
@@ -12953,6 +14431,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cm_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA403"
         }
       ],
       "symbol": "cmHg",
@@ -12996,6 +14479,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:0C_cm_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB235"
         }
       ],
       "symbol": "cmHg",
@@ -13039,6 +14527,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:lumen"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "lm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA718"
         }
       ],
       "symbol": "lm",
@@ -13092,6 +14590,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:4C_cm_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB236"
         }
       ],
       "symbol": "cmH₂O",
@@ -13135,6 +14638,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cm_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA402"
         }
       ],
       "symbol": "cmH₂O",
@@ -13178,6 +14686,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:in_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA553"
         }
       ],
       "symbol": "inH₂O",
@@ -13221,6 +14734,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:39F_in_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB240"
         }
       ],
       "symbol": "inH₂O",
@@ -13264,6 +14782,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:60F_in_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB241"
         }
       ],
       "symbol": "inH₂O",
@@ -13307,6 +14830,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ft_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA463"
         }
       ],
       "symbol": "ftH₂O",
@@ -13350,6 +14878,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:39F_ft_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB237"
         }
       ],
       "symbol": "ftH₂O",
@@ -13393,6 +14926,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:32F_in_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB238"
         }
       ],
       "symbol": "″Hg",
@@ -13436,6 +14974,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:60F_in_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB239"
         }
       ],
       "symbol": "″Hg",
@@ -13479,6 +15022,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:in_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA554"
         }
       ],
       "symbol": "″Hg",
@@ -13522,6 +15070,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:lux"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "lx"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA723"
         }
       ],
       "symbol": "lx",
@@ -13551,19 +15109,19 @@
       },
       "rootUnits": [
         {
-          "power": -2,
-          "unitReference": {
-            "@id": "https://unitsml.org/unit/NISTu3",
-            "name": "second",
-            "symbol": "s"
-          }
-        },
-        {
           "power": 1,
           "unitReference": {
             "@id": "https://unitsml.org/unit/NISTu7",
             "name": "candela",
             "symbol": "cd"
+          }
+        },
+        {
+          "power": -2,
+          "unitReference": {
+            "@id": "https://unitsml.org/unit/NISTu1",
+            "name": "metre",
+            "symbol": "m"
           }
         }
       ]
@@ -13583,6 +15141,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ft_Hg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA464"
         }
       ],
       "symbol": "′Hg",
@@ -13626,6 +15189,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_therm"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB223"
         }
       ],
       "symbol": "thm (US)",
@@ -13685,6 +15253,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pH"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pH]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD972"
         }
       ],
       "symbol": "pH",
@@ -13724,6 +15302,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:table_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[Btu_IT]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA114"
         }
       ],
       "symbol": "Btu",
@@ -13763,6 +15351,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mean_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA113"
         }
       ],
       "symbol": "Btu",
@@ -13802,6 +15395,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:39F_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB216"
         }
       ],
       "symbol": "Btu",
@@ -13841,6 +15439,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:59F_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB217"
         }
       ],
       "symbol": "Btu",
@@ -13880,6 +15483,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:60F_btu"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB218"
         }
       ],
       "symbol": "Btu",
@@ -13919,6 +15527,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:tropical_year"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "a_t"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB029"
         }
       ],
       "symbol": "aₜ",
@@ -13958,6 +15576,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:sidereal_year"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB028"
         }
       ],
       "symbol": "a{sidereal}",
@@ -14153,6 +15776,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:printers_point"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pnt_pr]"
         }
       ],
       "symbol": "pt",
@@ -14192,6 +15820,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:shake"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB226"
         }
       ],
       "symbol": "shake",
@@ -14231,6 +15864,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:denier"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[den]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB244"
         }
       ],
       "symbol": "den",
@@ -14270,6 +15913,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:nato_mil"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB205"
         }
       ],
       "symbol": "mil",
@@ -14309,6 +15957,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:pound_mole"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB402"
         }
       ],
       "symbol": "lbmol",
@@ -14387,6 +16040,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:bit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "bit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA339"
         }
       ],
       "symbol": "bit",
@@ -14426,6 +16089,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:byte"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "By"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA354"
         }
       ],
       "symbol": "B",
@@ -14465,6 +16138,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_peck"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[pk_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA948"
         }
       ],
       "symbol": "pk",
@@ -14504,6 +16187,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_minim"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[min_us]"
         }
       ],
       "symbol": "min",
@@ -14543,6 +16231,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_cup"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[cup_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA404"
         }
       ],
       "symbol": "cup",
@@ -14582,6 +16280,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_fluid_dram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[fdr_us]"
         }
       ],
       "symbol": "fl dr",
@@ -14621,6 +16324,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_gill"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[gil_us]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA516"
         }
       ],
       "symbol": "gi",
@@ -14660,6 +16373,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:imperial_gill"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[gil_br]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA511"
         }
       ],
       "symbol": "gi",
@@ -14699,6 +16422,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_foot_per_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA461"
         }
       ],
       "symbol": "ft³min",
@@ -14756,6 +16484,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_foot_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA462"
         }
       ],
       "symbol": "ft³sec",
@@ -14813,6 +16546,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "min"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA842"
         }
       ],
       "symbol": "min",
@@ -14852,6 +16595,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:cubic_inch_per_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA551"
         }
       ],
       "symbol": "in³min",
@@ -14909,6 +16657,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:microinch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA840"
         }
       ],
       "symbol": "μin",
@@ -14963,6 +16716,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:millibar"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA810"
         }
       ],
       "symbol": "mbar",
@@ -15078,6 +16836,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gallon_per_minute"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA508"
         }
       ],
       "symbol": "gpm",
@@ -15135,6 +16898,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:milliliter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA844"
         }
       ],
       "symbol": "ml",
@@ -15189,6 +16957,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mole_per_liter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA888"
         }
       ],
       "symbol": "mol/L",
@@ -15246,6 +17019,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "h"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA525"
         }
       ],
       "symbol": "h",
@@ -15441,6 +17224,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:day"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "d"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA407"
         }
       ],
       "symbol": "d",
@@ -15542,6 +17335,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:decibel_milliwatt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD891"
         }
       ],
       "symbol": "dB_mW",
@@ -15620,6 +17418,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:octave"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA914"
         }
       ],
       "symbol": "oct",
@@ -15659,6 +17462,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:decade"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB338"
         }
       ],
       "symbol": "dec",
@@ -15698,6 +17506,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:erlang"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB340"
         }
       ],
       "symbol": "E",
@@ -15737,6 +17550,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:baud"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Bd"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA109"
         }
       ],
       "symbol": "Bd",
@@ -15776,6 +17599,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:shannon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB343"
         }
       ],
       "symbol": "Sh",
@@ -15815,6 +17643,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:hartley"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB344"
         }
       ],
       "symbol": "Hart",
@@ -15849,6 +17682,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:phon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA937"
         }
       ],
       "symbol": "phon",
@@ -15883,6 +17721,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:sone"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA985"
         }
       ],
       "symbol": "sone",
@@ -15922,6 +17765,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:angstrom"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Ao"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA023"
         }
       ],
       "symbol": "Å",
@@ -15965,6 +17818,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:second_to_the_power_minus_one"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA973"
         }
       ],
       "symbol": "s⁻¹",
@@ -16030,6 +17888,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ampere"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "A"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA101"
         }
       ],
       "symbol": "A",
@@ -16111,6 +17979,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ampere_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA104"
         }
       ],
       "symbol": "A·m⁻¹",
@@ -16172,6 +18045,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ampere_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA105"
         }
       ],
       "symbol": "A·m⁻²",
@@ -16233,6 +18111,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:parts_per_million"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ppm]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD925"
         }
       ],
       "symbol": "ppm",
@@ -16276,6 +18164,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:var"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB023"
         }
       ],
       "symbol": "var",
@@ -16337,6 +18230,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:are"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "ar"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB048"
         }
       ],
       "symbol": "a",
@@ -16380,6 +18283,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:barn"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "b"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB297"
         }
       ],
       "symbol": "b",
@@ -16419,6 +18332,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:hectare"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA532"
         }
       ],
       "symbol": "ha",
@@ -16458,6 +18376,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:square_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[sft_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA454"
         }
       ],
       "symbol": "ft²",
@@ -16507,6 +18435,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:square_inch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[sin_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA547"
         }
       ],
       "symbol": "in²",
@@ -16677,6 +18615,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kelvin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "K"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA185"
         }
       ],
       "symbol": "°K",
@@ -16938,6 +18886,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:ampere_hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA102"
         }
       ],
       "symbol": "A·h",
@@ -16999,6 +18952,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:biot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Bi"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB210"
         }
       ],
       "symbol": "Bi",
@@ -17048,6 +19011,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:us_survey_acre_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB288"
         }
       ],
       "symbol": "ac·ft",
@@ -17083,9 +19051,9 @@
         {
           "power": 1,
           "unitReference": {
-            "@id": "https://unitsml.org/unit/NISTu78",
-            "name": "foot",
-            "symbol": "′"
+            "@id": "https://unitsml.org/unit/NISTu315",
+            "name": "foot (based on US survey foot)",
+            "symbol": "ft"
           }
         }
       ]
@@ -17105,6 +19073,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:maxwell"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Mx"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB155"
         }
       ],
       "symbol": "Mx",
@@ -17144,6 +19122,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kelvin_to_the_power_minus_one"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA193"
         }
       ],
       "symbol": "K⁻¹",
@@ -17205,6 +19188,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mole"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "mol"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA882"
         }
       ],
       "symbol": "mol",
@@ -17286,6 +19279,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mole_per_cubic_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA891"
         }
       ],
       "symbol": "mol·m⁻³",
@@ -17347,6 +19345,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mole_per_kilogram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA885"
         }
       ],
       "symbol": "mol/kg",
@@ -17413,6 +19416,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:table_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "cal_IT"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA361"
         }
       ],
       "symbol": "cal_IT",
@@ -17472,6 +19485,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:one"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA915"
         }
       ],
       "symbol": "1",
@@ -17555,6 +19573,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:erg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "erg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA429"
         }
       ],
       "symbol": "erg",
@@ -17614,6 +19642,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:table_kg_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA589"
         }
       ],
       "symbol": "kcal_IT",
@@ -17673,6 +19706,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:thermo_kg_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA590"
         }
       ],
       "symbol": "kcal_th",
@@ -17727,6 +19765,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mean_kg_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA587"
         }
       ],
       "symbol": "kcal",
@@ -17786,6 +19829,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilowatt_hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA584"
         }
       ],
       "symbol": "kW·h",
@@ -17868,6 +19916,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:watt_hour"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA308"
         }
       ],
       "symbol": "W·h",
@@ -17945,6 +19998,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:candela"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "cd"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA370"
         }
       ],
       "symbol": "cd",
@@ -18102,6 +20165,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:candela_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA371"
         }
       ],
       "symbol": "cd·m⁻²",
@@ -18163,6 +20231,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:dyne"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "dyn"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA422"
         }
       ],
       "symbol": "dyn",
@@ -18202,6 +20280,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA632"
         }
       ],
       "symbol": "kgf",
@@ -18256,6 +20339,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilopond"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB059"
         }
       ],
       "symbol": "kp",
@@ -18310,6 +20398,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:calorie_th_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA369"
         }
       ],
       "symbol": "cal_th/s",
@@ -18371,6 +20464,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilocalorie_th_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA592"
         }
       ],
       "symbol": "kcal_th/s",
@@ -18437,6 +20535,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[ft_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA440"
         }
       ],
       "symbol": "′",
@@ -18480,6 +20588,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:inch"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[in_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA539"
         }
       ],
       "symbol": "″",
@@ -18523,6 +20641,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:mile"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[mi_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA839"
         }
       ],
       "symbol": "mi",
@@ -18566,6 +20694,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:yard"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[yd_i]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB030"
         }
       ],
       "symbol": "yd",
@@ -18609,6 +20747,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:phot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "ph"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB255"
         }
       ],
       "symbol": "ph",
@@ -18648,6 +20796,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:grain"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "[gr]"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA523"
         }
       ],
       "symbol": "gr",
@@ -18687,6 +20845,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:metric_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "t"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA988"
         }
       ],
       "symbol": "t",
@@ -18726,6 +20894,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:erg_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA430"
         }
       ],
       "symbol": "erg·s⁻¹",
@@ -18787,6 +20960,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:radian"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "rad"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA966"
         }
       ],
       "symbol": "rad",
@@ -18852,6 +21035,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:radian_per_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA967"
         }
       ],
       "symbol": "rad/m",
@@ -18913,6 +21101,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:radian_per_second"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA968"
         }
       ],
       "symbol": "rad/s",
@@ -18978,6 +21171,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:radian_per_second_squared"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA969"
         }
       ],
       "symbol": "rad/s²",
@@ -19039,6 +21237,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:bar"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "bar"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA323"
         }
       ],
       "symbol": "bar",
@@ -19082,6 +21290,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:dyne_per_square_centimeter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA424"
         }
       ],
       "symbol": "dyn·cm⁻²",
@@ -19148,6 +21361,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:gram_force_per_square_centimeter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA510"
         }
       ],
       "symbol": "gf·cm⁻²",
@@ -19214,6 +21432,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force_per_square_centimeter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA633"
         }
       ],
       "symbol": "kgf·cm⁻²",
@@ -19285,6 +21508,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force_per_square_meter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA635"
         }
       ],
       "symbol": "kgf·m⁻²",
@@ -19351,6 +21579,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:kilogram_force_per_square_millimeter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA636"
         }
       ],
       "symbol": "kgf·mm⁻²",
@@ -19422,6 +21655,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:centipoise"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA356"
         }
       ],
       "symbol": "cP",
@@ -19476,6 +21714,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:curie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "Ci"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA138"
         }
       ],
       "symbol": "Ci",
@@ -19519,6 +21767,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:rad"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "RAD"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD974"
         }
       ],
       "symbol": "rad",
@@ -19557,6 +21815,16 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:week"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ucum",
+          "value": "wk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB024"
         }
       ],
       "symbol": "wk",
@@ -19659,6 +21927,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:stone"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB081"
         }
       ],
       "symbol": "st",
@@ -19693,6 +21966,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:dunam"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB049"
         }
       ],
       "symbol": "dunam",
@@ -19761,6 +22039,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:revolution"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB206"
         }
       ],
       "symbol": "rev",
@@ -20747,6 +23030,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:percent"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA000"
         }
       ],
       "symbol": "%",
@@ -20785,6 +23073,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:permille"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA015"
         }
       ],
       "symbol": "‰",
@@ -20823,6 +23116,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:permyriad"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA006"
         }
       ],
       "symbol": "‱",
@@ -20861,6 +23159,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:parts_per_billion"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD926"
         }
       ],
       "symbol": "ppb",
@@ -20975,6 +23278,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:standard_gravity"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA521"
         }
       ],
       "symbol": "g₀",
@@ -21217,6 +23525,11 @@
           "@type": "PropertyValue",
           "propertyID": "unitsml",
           "value": "u:acre"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA320"
         }
       ],
       "symbol": "ac",
@@ -21273,6 +23586,2030 @@
       "dimensionReference": {
         "@id": "https://unitsml.org/dimension/NISTd3",
         "expression": "T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:decibel_watt",
+      "@type": "Unit",
+      "name": "dBW",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:decibel_watt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD924"
+        }
+      ],
+      "symbol": "dBW",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/logarithmic_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq90",
+          "name": "ratio logarithm (B)"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd67",
+        "expression": "1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:decibel_volt",
+      "@type": "Unit",
+      "name": "dBV",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:decibel_volt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAE001"
+        }
+      ],
+      "symbol": "dBV",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/logarithmic_field"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq118",
+          "name": "level of a field quantity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd83",
+        "expression": "1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:decibel_microvolt",
+      "@type": "Unit",
+      "name": "dBμV",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:decibel_microvolt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAE157"
+        }
+      ],
+      "symbol": "dBμV",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/logarithmic_field"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq118",
+          "name": "level of a field quantity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd83",
+        "expression": "1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:us_liquid_barrel",
+      "@type": "Unit",
+      "name": "barrel (US liquid)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:us_liquid_barrel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA329"
+        }
+      ],
+      "symbol": "bbl (US liq.)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:uk_bushel",
+      "@type": "Unit",
+      "name": "bushel (UK)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:uk_bushel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA344"
+        }
+      ],
+      "symbol": "bu (UK)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:mean_calorie",
+      "@type": "Unit",
+      "name": "calorie (mean)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:mean_calorie"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA360"
+        }
+      ],
+      "symbol": "cal",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq17",
+          "name": "energy"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd15",
+        "expression": "L2·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:international_chain",
+      "@type": "Unit",
+      "name": "chain (international)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:international_chain"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA372"
+        }
+      ],
+      "symbol": "ch",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq1",
+          "name": "length"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd1",
+        "expression": "L"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:clo",
+      "@type": "Unit",
+      "name": "clo",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:clo"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA374"
+        }
+      ],
+      "symbol": "clo",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:thermal_insulance",
+          "name": "thermal insulance"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:thermal_insulance",
+        "expression": "M-1·T3·Theta"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:month",
+      "@type": "Unit",
+      "name": "month",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:month"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA880"
+        }
+      ],
+      "symbol": "mo",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_acceptable",
+          "name": "non-SI but acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq3",
+          "name": "time"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd3",
+        "expression": "T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:ounce_force",
+      "@type": "Unit",
+      "name": "ounce (avoirdupois)-force",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:ounce_force"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA926"
+        }
+      ],
+      "symbol": "ozf",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq13",
+          "name": "force"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd12",
+        "expression": "L·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:uk_peck",
+      "@type": "Unit",
+      "name": "peck (UK)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:uk_peck"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAA939"
+        }
+      ],
+      "symbol": "pk (UK)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:freight_ton",
+      "@type": "Unit",
+      "name": "freight ton",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:freight_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB011"
+        }
+      ],
+      "symbol": "ton (freight)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:common_year",
+      "@type": "Unit",
+      "name": "common year",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:common_year"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB025"
+        }
+      ],
+      "symbol": "y (365 days)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_acceptable",
+          "name": "non-SI but acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq3",
+          "name": "time"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd3",
+        "expression": "T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:us_dry_barrel",
+      "@type": "Unit",
+      "name": "barrel (US dry)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:us_dry_barrel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB117"
+        }
+      ],
+      "symbol": "bbl (US dry)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:us_dry_gallon",
+      "@type": "Unit",
+      "name": "gallon (US dry)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:us_dry_gallon"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB118"
+        }
+      ],
+      "symbol": "gal (US dry)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:calorie_15c",
+      "@type": "Unit",
+      "name": "calorie (15 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:calorie_15c"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB139"
+        }
+      ],
+      "symbol": "cal₁₅",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq17",
+          "name": "energy"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd15",
+        "expression": "L2·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:mho",
+      "@type": "Unit",
+      "name": "mho",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:mho"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB200"
+        }
+      ],
+      "symbol": "mho",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/SI_derived_special",
+          "name": "SI-derived units special"
+        },
+        {
+          "@id": "https://unitsml.org/unit-system/SI_compatible",
+          "name": "Units compatible with SI"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq29",
+          "name": "electric conductance"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd21",
+        "expression": "L-2·M-1·T3·I2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:uk_quarter",
+      "@type": "Unit",
+      "name": "quarter (UK)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:uk_quarter"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB202"
+        }
+      ],
+      "symbol": "qr (UK)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq2",
+          "name": "mass"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd2",
+        "expression": "M"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:international_furlong",
+      "@type": "Unit",
+      "name": "furlong (international)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:international_furlong"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB204"
+        }
+      ],
+      "symbol": "fur",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq1",
+          "name": "length"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd1",
+        "expression": "L"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:unit_pole",
+      "@type": "Unit",
+      "name": "unit pole",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:unit_pole"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB214"
+        }
+      ],
+      "symbol": "unit pole",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq30",
+          "name": "magnetic flux"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd22",
+        "expression": "L2·M·T-2·I-1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:calorie_20c",
+      "@type": "Unit",
+      "name": "calorie (20 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:calorie_20c"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB219"
+        }
+      ],
+      "symbol": "cal₂₀",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq17",
+          "name": "energy"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd15",
+        "expression": "L2·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:quad",
+      "@type": "Unit",
+      "name": "quad",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:quad"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB221"
+        }
+      ],
+      "symbol": "quad",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq17",
+          "name": "energy"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd15",
+        "expression": "L2·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:us_assay_ton",
+      "@type": "Unit",
+      "name": "ton, assay (US)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:us_assay_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB234"
+        }
+      ],
+      "symbol": "AT",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq2",
+          "name": "mass"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd2",
+        "expression": "M"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:cord",
+      "@type": "Unit",
+      "name": "cord",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:cord"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB289"
+        }
+      ],
+      "symbol": "cord",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:register_ton",
+      "@type": "Unit",
+      "name": "ton, register",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:register_ton"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB291"
+        }
+      ],
+      "symbol": "RT",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:perm_0c",
+      "@type": "Unit",
+      "name": "perm (0 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:perm_0c"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB294"
+        }
+      ],
+      "symbol": "perm (0 °C)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:vapor_permeability",
+          "name": "vapor permeability"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:vapor_permeability",
+        "expression": "L-1·T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:perm_23c",
+      "@type": "Unit",
+      "name": "perm (23 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:perm_23c"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB295"
+        }
+      ],
+      "symbol": "perm (23 °C)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:vapor_permeability",
+          "name": "vapor permeability"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:vapor_permeability",
+        "expression": "L-1·T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:langley",
+      "@type": "Unit",
+      "name": "langley",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:langley"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB296"
+        }
+      ],
+      "symbol": "Ly",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:radiant_exposure",
+          "name": "radiant exposure"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd37",
+        "expression": "M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:octet",
+      "@type": "Unit",
+      "name": "octet",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:octet"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB341"
+        }
+      ],
+      "symbol": "o",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/discrete"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq177",
+          "name": "storage capacity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd95",
+        "expression": "1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:metre_water",
+      "@type": "Unit",
+      "name": "conventional metre of water",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:metre_water"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB362"
+        }
+      ],
+      "symbol": "mH₂O",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq15",
+          "name": "pressure"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd14",
+        "expression": "L-1·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:dioptre",
+      "@type": "Unit",
+      "name": "dioptre",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:dioptre"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB371"
+        }
+      ],
+      "symbol": "dpt",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:optical_power",
+          "name": "optical power"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd29",
+        "expression": "L-1"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:french_gauge",
+      "@type": "Unit",
+      "name": "French gauge",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:french_gauge"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB377"
+        }
+      ],
+      "symbol": "Fg",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq1",
+          "name": "length"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd1",
+        "expression": "L"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:big_point",
+      "@type": "Unit",
+      "name": "big point",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:big_point"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB379"
+        }
+      ],
+      "symbol": "bp",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq1",
+          "name": "length"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd1",
+        "expression": "L"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:charriere_gauge",
+      "@type": "Unit",
+      "name": "Charrière gauge",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:charriere_gauge"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB382"
+        }
+      ],
+      "symbol": "Ch",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq1",
+          "name": "length"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd1",
+        "expression": "L"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:pfund",
+      "@type": "Unit",
+      "name": "pfund",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:pfund"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB387"
+        }
+      ],
+      "symbol": "pfd",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq2",
+          "name": "mass"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd2",
+        "expression": "M"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:hefner_kerze",
+      "@type": "Unit",
+      "name": "Hefner-Kerze",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:hefner_kerze"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB439"
+        }
+      ],
+      "symbol": "HK",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq7",
+          "name": "luminous intensity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd7",
+        "expression": "J"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:international_candle",
+      "@type": "Unit",
+      "name": "international candle",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:international_candle"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB440"
+        }
+      ],
+      "symbol": "IK",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq7",
+          "name": "luminous intensity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd7",
+        "expression": "J"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:momme_pearl",
+      "@type": "Unit",
+      "name": "Momme (pearl)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:momme_pearl"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB598"
+        }
+      ],
+      "symbol": "momme (pearl)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq2",
+          "name": "mass"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd2",
+        "expression": "M"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:momme_textile",
+      "@type": "Unit",
+      "name": "Momme (textile)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:momme_textile"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB599"
+        }
+      ],
+      "symbol": "momme (textile)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq31",
+          "name": "surface density"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd51",
+        "expression": "L-2·M"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:enzyme_unit",
+      "@type": "Unit",
+      "name": "enzyme unit",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:enzyme_unit"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAB600"
+        }
+      ],
+      "symbol": "U",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq44",
+          "name": "catalytic activity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd26",
+        "expression": "T-1·N"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:international_acre_foot",
+      "@type": "Unit",
+      "name": "acre-foot (international)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:international_acre_foot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAD948"
+        }
+      ],
+      "symbol": "acre-ft",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:metre_mercury",
+      "@type": "Unit",
+      "name": "metre of mercury",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:metre_mercury"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "iec-62720",
+          "value": "0112/2///62720#UAE135"
+        }
+      ],
+      "symbol": "mHg",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_acceptable",
+          "name": "non-SI but acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq15",
+          "name": "pressure"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd14",
+        "expression": "L-1·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:faraday",
+      "@type": "Unit",
+      "name": "faraday",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:faraday"
+        }
+      ],
+      "symbol": "faraday",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq22",
+          "name": "electric charge"
+        },
+        {
+          "@id": "https://unitsml.org/quantity/NISTq23",
+          "name": "amount of electricity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd17",
+        "expression": "T·I"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:cubic_mile",
+      "@type": "Unit",
+      "name": "cubic mile",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:cubic_mile"
+        }
+      ],
+      "symbol": "mi³",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq10",
+          "name": "volume"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd10",
+        "expression": "L3"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:foot_poundal",
+      "@type": "Unit",
+      "name": "foot poundal",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:foot_poundal"
+        }
+      ],
+      "symbol": "ft·pdl",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq17",
+          "name": "energy"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd15",
+        "expression": "L2·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:foot_to_the_fourth_power",
+      "@type": "Unit",
+      "name": "foot to the fourth power",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:foot_to_the_fourth_power"
+        }
+      ],
+      "symbol": "ft⁴",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq155",
+          "name": "area moment of inertia"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd57",
+        "expression": "L4"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:kip_per_square_inch",
+      "@type": "Unit",
+      "name": "kip per square inch",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:kip_per_square_inch"
+        }
+      ],
+      "symbol": "ksi",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq15",
+          "name": "pressure"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd14",
+        "expression": "L-1·M·T-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:ohm_centimeter",
+      "@type": "Unit",
+      "name": "ohm centimeter",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:ohm_centimeter"
+        }
+      ],
+      "symbol": "Ω·cm",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:resistivity",
+          "name": "electrical resistivity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:resistivity",
+        "expression": "L3·M·T-3·I-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:ohm_circular_mil_per_foot",
+      "@type": "Unit",
+      "name": "ohm circular-mil per foot",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:ohm_circular_mil_per_foot"
+        }
+      ],
+      "symbol": "Ω·cmil/ft",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:resistivity",
+          "name": "electrical resistivity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:resistivity",
+        "expression": "L3·M·T-3·I-2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:perm_inch_0c",
+      "@type": "Unit",
+      "name": "perm inch (0 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:perm_inch_0c"
+        }
+      ],
+      "symbol": "perm inch (0 °C)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:vapor_permeance",
+          "name": "vapor permeance"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd3",
+        "expression": "T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:perm_inch_23c",
+      "@type": "Unit",
+      "name": "perm inch (23 °C)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:perm_inch_23c"
+        }
+      ],
+      "symbol": "perm inch (23 °C)",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/q:vapor_permeance",
+          "name": "vapor permeance"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd3",
+        "expression": "T"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:us_survey_square_mile",
+      "@type": "Unit",
+      "name": "square mile (based on US survey foot)",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:us_survey_square_mile"
+        }
+      ],
+      "symbol": "mi²",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq8",
+          "name": "area"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd8",
+        "expression": "L2"
+      }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/unit/u:revolution_per_minute",
+      "@type": "Unit",
+      "name": "revolution per minute",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "u:revolution_per_minute"
+        }
+      ],
+      "symbol": "rpm",
+      "rootUnit": true,
+      "scaleReference": {
+        "@id": "https://unitsml.org/scale/continuous_ratio"
+      },
+      "unitSystemReference": [
+        {
+          "@id": "https://unitsml.org/unit-system/non-SI_not_acceptable",
+          "name": "non-SI and not acceptable"
+        }
+      ],
+      "quantityReference": [
+        {
+          "@id": "https://unitsml.org/quantity/NISTq113",
+          "name": "angular frequency"
+        },
+        {
+          "@id": "https://unitsml.org/quantity/NISTq57",
+          "name": "angular velocity"
+        }
+      ],
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd24",
+        "expression": "T-1"
       }
     }
   ]

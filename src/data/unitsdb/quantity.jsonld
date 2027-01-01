@@ -215,6 +215,26 @@
         {
           "@id": "https://unitsml.org/unit/u:solar_radius",
           "name": "solar radius"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:international_chain",
+          "name": "chain (international)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:international_furlong",
+          "name": "furlong (international)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:french_gauge",
+          "name": "French gauge"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:big_point",
+          "name": "big point"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:charriere_gauge",
+          "name": "Charrière gauge"
         }
       ]
     },
@@ -432,6 +452,46 @@
         {
           "@id": "https://unitsml.org/unit/u:pinch",
           "name": "pinch"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:us_liquid_barrel",
+          "name": "barrel (US liquid)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:uk_bushel",
+          "name": "bushel (UK)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:uk_peck",
+          "name": "peck (UK)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:freight_ton",
+          "name": "freight ton"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:us_dry_barrel",
+          "name": "barrel (US dry)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:us_dry_gallon",
+          "name": "gallon (US dry)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:cord",
+          "name": "cord"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:register_ton",
+          "name": "ton, register"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:international_acre_foot",
+          "name": "acre-foot (international)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:cubic_mile",
+          "name": "cubic mile"
         }
       ]
     },
@@ -987,6 +1047,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu9.u3e-1/1",
           "name": "radian per second"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:revolution_per_minute",
+          "name": "revolution per minute"
         }
       ]
     },
@@ -1156,6 +1220,14 @@
         {
           "@id": "https://unitsml.org/unit/NISTu154",
           "name": "bel"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:decibel_volt",
+          "name": "dBV"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:decibel_microvolt",
+          "name": "dBμV"
         }
       ]
     },
@@ -1667,6 +1739,10 @@
           "name": "poundal"
         },
         {
+          "@id": "https://unitsml.org/unit/NISTu237",
+          "name": "kip"
+        },
+        {
           "@id": "https://unitsml.org/unit/NISTu238",
           "name": "ton-force (2000 lb)"
         },
@@ -1685,6 +1761,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu73",
           "name": "kilopond"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:ounce_force",
+          "name": "ounce (avoirdupois)-force"
         }
       ]
     },
@@ -2405,6 +2485,18 @@
         {
           "@id": "https://unitsml.org/unit/NISTu96",
           "name": "kilogram-force per square millimeter"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:metre_water",
+          "name": "conventional metre of water"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:metre_mercury",
+          "name": "metre of mercury"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:kip_per_square_inch",
+          "name": "kip per square inch"
         }
       ]
     },
@@ -2607,6 +2699,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu208",
           "name": "inch to the fourth power"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:foot_to_the_fourth_power",
+          "name": "foot to the fourth power"
         }
       ]
     },
@@ -2958,7 +3054,7 @@
       "quantityType": "derived",
       "dimensionReference": {
         "@id": "https://unitsml.org/dimension/NISTd54",
-        "expression": "L2·M·T2·I2"
+        "expression": "L2·M-1·T2·I2"
       },
       "measuredBy": [
         {
@@ -3107,7 +3203,7 @@
       "quantityType": "derived",
       "dimensionReference": {
         "@id": "https://unitsml.org/dimension/NISTd76",
-        "expression": "M·T4·I2"
+        "expression": "M-1·T4·I2"
       },
       "measuredBy": [
         {
@@ -3243,6 +3339,26 @@
         {
           "@id": "https://unitsml.org/unit/NISTu69",
           "name": "watt hour"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:mean_calorie",
+          "name": "calorie (mean)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:calorie_15c",
+          "name": "calorie (15 °C)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:calorie_20c",
+          "name": "calorie (20 °C)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:quad",
+          "name": "quad"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:foot_poundal",
+          "name": "foot poundal"
         }
       ]
     },
@@ -3479,6 +3595,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu351",
           "name": "byte"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:octet",
+          "name": "octet"
         }
       ]
     },
@@ -4501,10 +4621,6 @@
           "name": "scruple"
         },
         {
-          "@id": "https://unitsml.org/unit/NISTu237",
-          "name": "kip"
-        },
-        {
           "@id": "https://unitsml.org/unit/NISTu241",
           "name": "unified atomic mass unit"
         },
@@ -4555,6 +4671,22 @@
         {
           "@id": "https://unitsml.org/unit/u:solar_mass",
           "name": "solar mass"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:uk_quarter",
+          "name": "quarter (UK)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:us_assay_ton",
+          "name": "ton, assay (US)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:pfund",
+          "name": "pfund"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:momme_pearl",
+          "name": "Momme (pearl)"
         }
       ]
     },
@@ -4858,6 +4990,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu54",
           "name": "ampere hour"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:faraday",
+          "name": "faraday"
         }
       ]
     },
@@ -4899,6 +5035,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu54",
           "name": "ampere hour"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:faraday",
+          "name": "faraday"
         }
       ]
     },
@@ -5121,6 +5261,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu51",
           "name": "abmho"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:mho",
+          "name": "mho"
         }
       ]
     },
@@ -5226,6 +5370,14 @@
         {
           "@id": "https://unitsml.org/unit/u:julian_year",
           "name": "Julian year"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:month",
+          "name": "month"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:common_year",
+          "name": "common year"
         }
       ]
     },
@@ -5263,6 +5415,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu58",
           "name": "maxwell"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:unit_pole",
+          "name": "unit pole"
         }
       ]
     },
@@ -5292,6 +5448,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu27p10'3.u1e-2/1",
           "name": "kilogram per square meter"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:momme_textile",
+          "name": "Momme (textile)"
         }
       ]
     },
@@ -5706,6 +5866,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu30",
           "name": "katal"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:enzyme_unit",
+          "name": "enzyme unit"
         }
       ]
     },
@@ -6236,6 +6400,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu9.u3e-1/1",
           "name": "radian per second"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:revolution_per_minute",
+          "name": "revolution per minute"
         }
       ]
     },
@@ -6686,6 +6854,14 @@
         {
           "@id": "https://unitsml.org/unit/u:candela_1979",
           "name": "candela (1979)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:hefner_kerze",
+          "name": "Hefner-Kerze"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:international_candle",
+          "name": "international candle"
         }
       ]
     },
@@ -7115,6 +7291,10 @@
         {
           "@id": "https://unitsml.org/unit/u:acre",
           "name": "acre"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:us_survey_square_mile",
+          "name": "square mile (based on US survey foot)"
         }
       ]
     },
@@ -7482,6 +7662,10 @@
         {
           "@id": "https://unitsml.org/unit/NISTu381",
           "name": "dBm"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:decibel_watt",
+          "name": "dBW"
         }
       ]
     },
@@ -7843,6 +8027,162 @@
         "@id": "https://unitsml.org/dimension/d:currency",
         "expression": "—"
       }
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:thermal_insulance",
+      "@type": "Quantity",
+      "name": "thermal insulance",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:thermal_insulance"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:thermal_insulance",
+        "expression": "M-1·T3·Theta"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:clo",
+          "name": "clo"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:vapor_permeability",
+      "@type": "Quantity",
+      "name": "vapor permeability",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:vapor_permeability"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:vapor_permeability",
+        "expression": "L-1·T"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:perm_0c",
+          "name": "perm (0 °C)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:perm_23c",
+          "name": "perm (23 °C)"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:radiant_exposure",
+      "@type": "Quantity",
+      "name": "radiant exposure",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:radiant_exposure"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd37",
+        "expression": "M·T-2"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:langley",
+          "name": "langley"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:optical_power",
+      "@type": "Quantity",
+      "name": "optical power",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:optical_power"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd29",
+        "expression": "L-1"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:dioptre",
+          "name": "dioptre"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:resistivity",
+      "@type": "Quantity",
+      "name": "electrical resistivity",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:resistivity"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/d:resistivity",
+        "expression": "L3·M·T-3·I-2"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:ohm_centimeter",
+          "name": "ohm centimeter"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:ohm_circular_mil_per_foot",
+          "name": "ohm circular-mil per foot"
+        }
+      ]
+    },
+    {
+      "@context": "https://unitsml.org/unitsdb/context.jsonld",
+      "@id": "https://unitsml.org/quantity/q:vapor_permeance",
+      "@type": "Quantity",
+      "name": "vapor permeance",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "unitsml",
+          "value": "q:vapor_permeance"
+        }
+      ],
+      "quantityType": "derived",
+      "dimensionReference": {
+        "@id": "https://unitsml.org/dimension/NISTd3",
+        "expression": "T"
+      },
+      "measuredBy": [
+        {
+          "@id": "https://unitsml.org/unit/u:perm_inch_0c",
+          "name": "perm inch (0 °C)"
+        },
+        {
+          "@id": "https://unitsml.org/unit/u:perm_inch_23c",
+          "name": "perm inch (23 °C)"
+        }
+      ]
     }
   ]
 }

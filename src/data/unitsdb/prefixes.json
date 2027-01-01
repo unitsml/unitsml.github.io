@@ -31,6 +31,10 @@
       {
         "type": "unitsml",
         "id": "p:deci"
+      },
+      {
+        "type": "ucum",
+        "id": "d"
       }
     ],
     "references": [
@@ -77,6 +81,10 @@
       {
         "type": "unitsml",
         "id": "p:pico"
+      },
+      {
+        "type": "ucum",
+        "id": "p"
       }
     ],
     "references": [
@@ -129,6 +137,10 @@
       {
         "type": "unitsml",
         "id": "p:femto"
+      },
+      {
+        "type": "ucum",
+        "id": "f"
       }
     ],
     "references": [
@@ -175,6 +187,10 @@
       {
         "type": "unitsml",
         "id": "p:atto"
+      },
+      {
+        "type": "ucum",
+        "id": "a"
       }
     ],
     "references": [
@@ -247,6 +263,10 @@
       {
         "type": "unitsml",
         "id": "p:centi"
+      },
+      {
+        "type": "ucum",
+        "id": "c"
       }
     ],
     "references": [
@@ -293,6 +313,10 @@
       {
         "type": "unitsml",
         "id": "p:zepto"
+      },
+      {
+        "type": "ucum",
+        "id": "z"
       }
     ],
     "references": [
@@ -339,6 +363,10 @@
       {
         "type": "unitsml",
         "id": "p:yocto"
+      },
+      {
+        "type": "ucum",
+        "id": "y"
       }
     ],
     "references": [
@@ -447,6 +475,10 @@
       {
         "type": "unitsml",
         "id": "p:milli"
+      },
+      {
+        "type": "ucum",
+        "id": "m"
       }
     ],
     "references": [
@@ -545,6 +577,10 @@
       {
         "type": "unitsml",
         "id": "p:micro"
+      },
+      {
+        "type": "ucum",
+        "id": "u"
       }
     ],
     "references": [
@@ -597,6 +633,10 @@
       {
         "type": "unitsml",
         "id": "p:nano"
+      },
+      {
+        "type": "ucum",
+        "id": "n"
       }
     ],
     "references": [
@@ -679,6 +719,10 @@
       {
         "type": "unitsml",
         "id": "p:deka"
+      },
+      {
+        "type": "ucum",
+        "id": "da"
       }
     ],
     "references": [
@@ -725,6 +769,10 @@
       {
         "type": "unitsml",
         "id": "p:tera"
+      },
+      {
+        "type": "ucum",
+        "id": "T"
       }
     ],
     "references": [
@@ -771,6 +819,10 @@
       {
         "type": "unitsml",
         "id": "p:peta"
+      },
+      {
+        "type": "ucum",
+        "id": "P"
       }
     ],
     "references": [
@@ -817,6 +869,10 @@
       {
         "type": "unitsml",
         "id": "p:exa"
+      },
+      {
+        "type": "ucum",
+        "id": "E"
       }
     ],
     "references": [
@@ -869,6 +925,10 @@
       {
         "type": "unitsml",
         "id": "p:hecto"
+      },
+      {
+        "type": "ucum",
+        "id": "h"
       }
     ],
     "references": [
@@ -915,6 +975,10 @@
       {
         "type": "unitsml",
         "id": "p:zetta"
+      },
+      {
+        "type": "ucum",
+        "id": "Z"
       }
     ],
     "references": [
@@ -961,6 +1025,10 @@
       {
         "type": "unitsml",
         "id": "p:yotta"
+      },
+      {
+        "type": "ucum",
+        "id": "Y"
       }
     ],
     "references": [
@@ -1244,6 +1312,10 @@
       {
         "type": "unitsml",
         "id": "p:kilo"
+      },
+      {
+        "type": "ucum",
+        "id": "k"
       }
     ],
     "references": [
@@ -1331,6 +1403,10 @@
       {
         "type": "unitsml",
         "id": "p:mega"
+      },
+      {
+        "type": "ucum",
+        "id": "M"
       }
     ],
     "references": [
@@ -1377,6 +1453,10 @@
       {
         "type": "unitsml",
         "id": "p:giga"
+      },
+      {
+        "type": "ucum",
+        "id": "G"
       }
     ],
     "references": [
@@ -1423,6 +1503,10 @@
       {
         "type": "unitsml",
         "id": "p:kibi"
+      },
+      {
+        "type": "ucum",
+        "id": "Ki"
       }
     ],
     "references": [
@@ -1464,6 +1548,10 @@
       {
         "type": "unitsml",
         "id": "p:mebi"
+      },
+      {
+        "type": "ucum",
+        "id": "Mi"
       }
     ],
     "references": [
@@ -1505,6 +1593,10 @@
       {
         "type": "unitsml",
         "id": "p:gibi"
+      },
+      {
+        "type": "ucum",
+        "id": "Gi"
       }
     ],
     "references": [
@@ -1546,6 +1638,10 @@
       {
         "type": "unitsml",
         "id": "p:tebi"
+      },
+      {
+        "type": "ucum",
+        "id": "Ti"
       }
     ],
     "references": [
