@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "https://github.com/unitsml/unitsdb",
-    "ref": "v2.2.13",
-    "version": "2.2.13",
+    "ref": "v2.2.14",
+    "version": "2.2.14",
     "schema_version": "2.3.0",
     "schema_site": "https://schema.unitsml.org",
-    "generated": "2026-12-31"
+    "generated": "2027-01-01"
   },
   "stats": {
     "units": 498,

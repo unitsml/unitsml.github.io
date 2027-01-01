@@ -860,7 +860,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -980,7 +980,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -1395,7 +1395,7 @@
         "unit": {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "min"
+          "symbol": "′"
         },
         "prefix": null
       }
@@ -1500,7 +1500,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -1605,7 +1605,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -1752,7 +1752,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -2003,7 +2003,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -2359,7 +2359,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -2569,7 +2569,7 @@
         "unit": {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "min"
+          "symbol": "′"
         },
         "prefix": null
       }
@@ -2674,7 +2674,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -3378,7 +3378,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -3494,7 +3494,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -4207,7 +4207,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -4925,7 +4925,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -5406,7 +5406,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -6453,7 +6453,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -7081,7 +7081,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -7802,7 +7802,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -9031,7 +9031,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -9375,7 +9375,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -9762,7 +9762,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -10123,7 +10123,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -11234,7 +11234,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -12059,7 +12059,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -12490,7 +12490,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -12698,7 +12698,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -13021,7 +13021,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -13381,7 +13381,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -14364,7 +14364,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -14473,7 +14473,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -14592,7 +14592,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -15178,7 +15178,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -15420,7 +15420,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -18393,7 +18393,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -21303,7 +21303,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -21888,7 +21888,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -22003,7 +22003,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -22142,7 +22142,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -22258,7 +22258,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -23307,7 +23307,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -24148,12 +24148,12 @@
       }
     ],
     "symbols": {
-      "unicode": "s",
-      "ascii": "s",
-      "html": "s",
-      "latex": "\\ensuremath{\\mathrm{s}}",
-      "id": "s",
-      "mathml": "<mi mathvariant='normal'>s</mi>"
+      "unicode": "″",
+      "ascii": "\"",
+      "html": "&#8243;",
+      "latex": "\\ensuremath{\\mathrm{''}}",
+      "id": "dprime_s",
+      "mathml": "<mi mathvariant='normal'>&#8243;</mi>"
     },
     "identifiers": [
       {
@@ -24264,12 +24264,12 @@
       }
     ],
     "symbols": {
-      "unicode": "s",
-      "ascii": "s",
-      "html": "s",
-      "latex": "\\ensuremath{\\mathrm{s}}",
-      "id": "s",
-      "mathml": "<mi mathvariant='normal'>s</mi>"
+      "unicode": "″",
+      "ascii": "\"",
+      "html": "&#8243;",
+      "latex": "\\ensuremath{\\mathrm{''}}",
+      "id": "dprime_s",
+      "mathml": "<mi mathvariant='normal'>&#8243;</mi>"
     },
     "identifiers": [
       {
@@ -24353,12 +24353,12 @@
       }
     ],
     "symbols": {
-      "unicode": "s",
-      "ascii": "s",
-      "html": "s",
-      "latex": "\\ensuremath{\\mathrm{s}}",
-      "id": "s",
-      "mathml": "<mi mathvariant='normal'>s</mi>"
+      "unicode": "″",
+      "ascii": "\"",
+      "html": "&#8243;",
+      "latex": "\\ensuremath{\\mathrm{''}}",
+      "id": "dprime_s",
+      "mathml": "<mi mathvariant='normal'>&#8243;</mi>"
     },
     "identifiers": [
       {
@@ -24545,7 +24545,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       },
@@ -25623,7 +25623,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -30255,7 +30255,7 @@
         "unit": {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "min"
+          "symbol": "′"
         },
         "prefix": null
       }
@@ -30360,7 +30360,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -30381,12 +30381,12 @@
       }
     ],
     "symbols": {
-      "unicode": "min",
-      "ascii": "min",
-      "html": "min",
-      "latex": "\\ensuremath{\\mathrm{min}}",
-      "id": "min",
-      "mathml": "<mi mathvariant='normal'>min</mi>"
+      "unicode": "′",
+      "ascii": "'",
+      "html": "&#8242;",
+      "latex": "\\ensuremath{\\mathrm{'}}",
+      "id": "prime_min",
+      "mathml": "<mi mathvariant='normal'>&#8242;</mi>"
     },
     "identifiers": [
       {
@@ -30564,7 +30564,7 @@
         "unit": {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "min"
+          "symbol": "′"
         },
         "prefix": null
       }
@@ -30968,7 +30968,7 @@
         "unit": {
           "id": "NISTu36",
           "name": "minute",
-          "symbol": "min"
+          "symbol": "′"
         },
         "prefix": null
       }
@@ -32672,7 +32672,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -37428,7 +37428,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -37542,7 +37542,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -38341,7 +38341,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -38687,7 +38687,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }
@@ -38793,7 +38793,7 @@
         "unit": {
           "id": "NISTu3",
           "name": "second",
-          "symbol": "s"
+          "symbol": "″"
         },
         "prefix": null
       }

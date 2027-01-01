@@ -1279,17 +1279,17 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1960",
         "name": "second (1960)",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1967",
         "name": "second (1967)",
-        "symbol": "s"
+        "symbol": "″"
       }
     ],
     "unit_count": 3,
@@ -1400,17 +1400,17 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1960",
         "name": "second (1960)",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1967",
         "name": "second (1967)",
-        "symbol": "s"
+        "symbol": "″"
       }
     ],
     "unit_count": 3,
@@ -9145,17 +9145,17 @@
       {
         "id": "NISTu3",
         "name": "second",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1960",
         "name": "second (1960)",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "u:second_1967",
         "name": "second (1967)",
-        "symbol": "s"
+        "symbol": "″"
       },
       {
         "id": "NISTu338",
@@ -9195,7 +9195,7 @@
       {
         "id": "NISTu36",
         "name": "minute",
-        "symbol": "min"
+        "symbol": "′"
       },
       {
         "id": "NISTu37",
